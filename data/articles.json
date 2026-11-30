@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-11-30T03:16:49.193Z",
+  "generatedAt": "2026-11-30T04:02:54.071Z",
   "days": 30,
-  "count": 578,
+  "count": 552,
   "articles": [
     {
       "source": "TechRadar",
@@ -34,17 +34,6 @@
       "description": "The biggest price drops on the best Apple devices",
       "image": "https://cdn.mos.cms.futurecdn.net/3FVATpS8KM4fBFMHDkmuNW-2560-80.jpg",
       "category": "耳機",
-      "articleType": "其他"
-    },
-    {
-      "source": "Engadget",
-      "title": "Don't ditch your old home audio system — modernize it instead - Engadget",
-      "url": "https://www.engadget.com/2326733/dont-ditch-old-home-audio-system-modernize-instead/",
-      "publishedAt": "2026-11-29T21:15:00.000Z",
-      "author": "Harish Jonnalagadda",
-      "description": "Bringing older speakers online is a great way to extend their life.",
-      "image": "https://www.engadget.com/img/gallery/dont-ditch-your-old-home-audio-system-modernize-it-instead/l-intro-1795106796.jpg",
-      "category": "喇叭",
       "articleType": "其他"
     },
     {
@@ -1511,17 +1500,6 @@
       "articleType": "評測"
     },
     {
-      "source": "BGR",
-      "title": "Tidal Just Went Further Than Spotify Ever Has On AI-Generated Music - BGR",
-      "url": "https://www.bgr.com/2328627/tidal-went-further-than-spotify-ai-generated-music/",
-      "publishedAt": "2026-11-25T20:47:00.000Z",
-      "author": "Joshua Hawkins",
-      "description": "Almost half the music submitted to Tidal over a three-month period was made entirely by AI. The company is now taking drastic action.",
-      "image": "https://www.bgr.com/img/gallery/tidal-just-went-further-than-spotify-ever-has-on-ai-generated-music/l-intro-1795636824.jpg",
-      "category": "其他音訊",
-      "articleType": "其他"
-    },
-    {
       "source": "SoundGuys",
       "title": "Apple AirPods Max 2 review: Whatever happened to thinking different?",
       "url": "https://www.soundguys.com/apple-airpods-max-2-review-155613/",
@@ -1655,17 +1633,6 @@
     },
     {
       "source": "TechRadar",
-      "title": "Bose vs Sony vs Sennheiser tested: I compared the latest wireless headphones for audio quality, noise cancellation and comfort — there’s a clear winner for me",
-      "url": "https://www.techradar.com/audio/wireless-headphones/i-compared-the-sony-wh-1000xm6-bose-quietcomfort-ultra-headphones-2-and-sennheiser-momentum-5-after-hours-of-testing-this-is-the-pair-id-spend-my-money-on",
-      "publishedAt": "2026-11-25T14:00:00.000Z",
-      "author": "Harry Padoan",
-      "description": "I pitted three exceptional pairs of wireless headphones against one another, with Sony, Bose, and Sennheiser all vying for supremacy.",
-      "image": "https://cdn.mos.cms.futurecdn.net/fv7nUByqLbutqsyt3pUvba-2560-80.jpg",
-      "category": "耳機",
-      "articleType": "評測"
-    },
-    {
-      "source": "TechRadar",
       "title": "Forget Bluetooth: Bose's cheap Noise Cancelling Wired Earbuds wowed me for excellent ANC without the fuss",
       "url": "https://www.techradar.com/audio/headphones/forget-bluetooth-i-tried-boses-noise-cancelling-wired-earbuds-and-theyre-the-easiest-cheapest-route-to-class-leading-noise-cancellation-in-2026",
       "publishedAt": "2026-11-25T14:00:00.000Z",
@@ -1674,6 +1641,17 @@
       "image": "https://cdn.mos.cms.futurecdn.net/83yaKSzzAevF5fkkQaEggi-2560-80.jpg",
       "category": "耳機",
       "articleType": "其他"
+    },
+    {
+      "source": "TechRadar",
+      "title": "Bose vs Sony vs Sennheiser tested: I compared the latest wireless headphones for audio quality, noise cancellation and comfort — there’s a clear winner for me",
+      "url": "https://www.techradar.com/audio/wireless-headphones/i-compared-the-sony-wh-1000xm6-bose-quietcomfort-ultra-headphones-2-and-sennheiser-momentum-5-after-hours-of-testing-this-is-the-pair-id-spend-my-money-on",
+      "publishedAt": "2026-11-25T14:00:00.000Z",
+      "author": "Harry Padoan",
+      "description": "I pitted three exceptional pairs of wireless headphones against one another, with Sony, Bose, and Sennheiser all vying for supremacy.",
+      "image": "https://cdn.mos.cms.futurecdn.net/fv7nUByqLbutqsyt3pUvba-2560-80.jpg",
+      "category": "耳機",
+      "articleType": "評測"
     },
     {
       "source": "What Hi-Fi?",
@@ -2744,23 +2722,23 @@
     },
     {
       "source": "TechRadar",
-      "title": "Xiaomi Clip review: simply the best open earbuds you can buy, and I've tested scores of them",
-      "url": "https://www.techradar.com/audio/earbuds-airpods/xiaomi-clip-review",
-      "publishedAt": "2026-11-22T11:00:00.000Z",
-      "author": "",
-      "description": "The Xiaomi Clip are the best open earbuds you can buy right now (if, indeed, you can buy them), offering great value and a range of impressive perks",
-      "image": "https://cdn.mos.cms.futurecdn.net/iHtTVMvcNu8A5H3KWzC5M5-2545-80.jpg",
-      "category": "耳機",
-      "articleType": "評測"
-    },
-    {
-      "source": "TechRadar",
       "title": "I put the best headphones from Apple, Technics, Bowers & Wilkins and Nothing in group test to find my ultimate winner — and the result may surprise you",
       "url": "https://www.techradar.com/audio/wireless-headphones/i-tested-four-of-the-best-wireless-noise-canceling-headphones-in-2026-and-theres-only-one-pair-id-buy-on-black-friday",
       "publishedAt": "2026-11-22T11:00:00.000Z",
       "author": "Becky Scarrott",
       "description": "With Black Friday's incoming discounts, is it worth opting for a mid-range set of cans that may drop to budget money? Not for me…",
       "image": "https://cdn.mos.cms.futurecdn.net/ZEiwbp8MzwAuQEaiRGeRNn-2560-80.jpg",
+      "category": "耳機",
+      "articleType": "評測"
+    },
+    {
+      "source": "TechRadar",
+      "title": "Xiaomi Clip review: simply the best open earbuds you can buy, and I've tested scores of them",
+      "url": "https://www.techradar.com/audio/earbuds-airpods/xiaomi-clip-review",
+      "publishedAt": "2026-11-22T11:00:00.000Z",
+      "author": "",
+      "description": "The Xiaomi Clip are the best open earbuds you can buy right now (if, indeed, you can buy them), offering great value and a range of impressive perks",
+      "image": "https://cdn.mos.cms.futurecdn.net/iHtTVMvcNu8A5H3KWzC5M5-2545-80.jpg",
       "category": "耳機",
       "articleType": "評測"
     },
@@ -2809,17 +2787,6 @@
       "articleType": "其他"
     },
     {
-      "source": "BGR",
-      "title": "Here's How Spotify's SongDNA Is The Rabbit Hole For Better Music Discovery - BGR",
-      "url": "https://www.bgr.com/2318180/spotify-songdna-is-rabbit-hole-for-better-music-discovery/",
-      "publishedAt": "2026-11-22T03:17:00.000Z",
-      "author": "Ethan Stinson",
-      "description": "Curious to learn more about the music that you're listening to on Spotify? The app's SongDNA feature will help you understand the songs.",
-      "image": "https://www.bgr.com/img/gallery/heres-how-spotifys-songdna-is-the-rabbit-hole-for-better-music-discovery/l-intro-1794856305.jpg",
-      "category": "其他音訊",
-      "articleType": "其他"
-    },
-    {
       "source": "TechRadar",
       "title": "How to watch New Wave online — stream music documentary from anywhere",
       "url": "https://www.techradar.com/entertainment/tv-shows/how-to-watch-new-wave-online-stream-music-documentary-from-anywhere",
@@ -2828,17 +2795,6 @@
       "description": "The show explores the ten years between 1977 and 1987, and how influential they were in the birth of the New Wave music scene",
       "image": "https://cdn.mos.cms.futurecdn.net/ZrJrukdJtKx9sGsvQgAK2J-1402-80.png",
       "category": "其他音訊",
-      "articleType": "其他"
-    },
-    {
-      "source": "BGR",
-      "title": "The 5 Most Common Problems With Smart Speakers (And How To Fix Them) - BGR",
-      "url": "https://www.bgr.com/2321141/common-problems-with-smart-speakers-fix/",
-      "publishedAt": "2026-11-22T00:17:00.000Z",
-      "author": "Nichols deCourville",
-      "description": "Your smart speaker ignoring you or talking too much doesn't have to be something you live with. There are fixes for these and other common problems.",
-      "image": "https://www.bgr.com/img/gallery/the-5-most-common-problems-with-smart-speakers-and-how-to-fix-them/l-intro-1795030006.jpg",
-      "category": "喇叭",
       "articleType": "其他"
     },
     {
@@ -3546,17 +3502,6 @@
       "articleType": "其他"
     },
     {
-      "source": "BGR",
-      "title": "Amazon Echo Time Review: Less Audio, More Visual - BGR",
-      "url": "https://www.bgr.com/2321333/amazon-echo-time-review/",
-      "publishedAt": "2026-11-19T01:00:00.000Z",
-      "author": "Christian de Looper",
-      "description": "Amazon's Echo Time is rather pricey for an Alexa-powered smart clock, but the touchscreen does open it up to features you won't find on an Echo Dot.",
-      "image": "https://www.bgr.com/img/gallery/amazon-echo-time-review-less-audio-more-visual/l-intro-1795045853.jpg",
-      "category": "其他音訊",
-      "articleType": "評測"
-    },
-    {
       "source": "TechRadar",
       "title": "I can’t recommend Sonos enough for multi-room audio and home theatre — and that goes double with up to 30% off in its official Australian Black Friday sale",
       "url": "https://www.techradar.com/audio/multi-room/i-cant-recommend-sonos-enough-for-multi-room-audio-and-home-theatre-and-that-goes-double-with-up-to-30-percent-off-in-its-official-australian-black-friday-sale",
@@ -4129,17 +4074,6 @@
       "articleType": "其他"
     },
     {
-      "source": "BGR",
-      "title": "Who Needs A Bluetooth Tracker For Their Luggage? - BGR",
-      "url": "https://www.bgr.com/2315226/who-needs-bluetooth-tracker-luggage/",
-      "publishedAt": "2026-11-16T02:17:00.000Z",
-      "author": "Suzanne Bonnett",
-      "description": "Bluetooth trackers are great for keeping tabs on all manner of everyday items, but does it also make sense to put one in your luggage?",
-      "image": "https://www.bgr.com/img/gallery/who-needs-a-bluetooth-tracker-for-their-luggage/l-intro-1794510073.jpg",
-      "category": "其他音訊",
-      "articleType": "其他"
-    },
-    {
       "source": "TechRadar",
       "title": "Merlin's beard: are those AirPods? Nope, but they look close enough, and offer some key extra features",
       "url": "https://www.techradar.com/audio/earbuds-airpods/one-of-our-favorite-cheap-earbuds-brands-just-launched-airpods-pro-3-rivals-costing-half-as-much-as-apples-buds-but-with-decent-battery-life",
@@ -4214,17 +4148,6 @@
       "description": "How to watch Rugby League World Cup final 2026 live streams from anywhere. Australia vs New Zealand free coverage, TV channels and broadcast details.",
       "image": "https://cdn.mos.cms.futurecdn.net/9JFwajTk8zqwpgiXYS2K7k-1920-80.jpg",
       "category": "串流播放器",
-      "articleType": "其他"
-    },
-    {
-      "source": "BGR",
-      "title": "5 Android Tablets That Still Have A Headphone Jack In 2026 - BGR",
-      "url": "https://www.bgr.com/2313192/android-tablets-with-headphone-jack-available-now/",
-      "publishedAt": "2026-11-14T23:47:00.000Z",
-      "author": "Andrew Morrisey",
-      "description": "Despite a trend toward wireless connections, some Android tablets still have a headphone jack in 2026. Among them are models from TCL, Samsung, and Lenovo.",
-      "image": "https://www.bgr.com/img/gallery/5-android-tablets-that-still-have-a-headphone-jack-in-2026/l-intro-1794400517.jpg",
-      "category": "耳機",
       "articleType": "其他"
     },
     {
@@ -4369,17 +4292,6 @@
       "image": "https://cdn.mos.cms.futurecdn.net/ThcT7JXM4nmphwiVgut4wN-2560-80.jpg",
       "category": "耳機",
       "articleType": "其他"
-    },
-    {
-      "source": "BGR",
-      "title": "I Tested AirPods' Live Translation In Japan – Here's How It Actually Worked - BGR",
-      "url": "https://www.bgr.com/2310629/apple-airpods-live-translation-test-japan/",
-      "publishedAt": "2026-11-13T16:17:00.000Z",
-      "author": "Connor Jewiss",
-      "description": "Apple's Live Translation isn't perfect or instant, like in sci-fi. But it worked in the real world, and without embarrassing mistakes.",
-      "image": "https://www.bgr.com/img/gallery/i-tested-airpods-live-translation-in-japan-heres-how-it-actually-worked/l-intro-1793997428.jpg",
-      "category": "耳機",
-      "articleType": "評測"
     },
     {
       "source": "SoundGuys",
@@ -4621,17 +4533,6 @@
       "description": "Know a music-lover and looking for a Secret Santa gift — or a bigger 'main' present? Whether they're into wired audio or the newest of the new, here's my selection",
       "image": "https://cdn.mos.cms.futurecdn.net/Whf3YPPHKus4VJ6UUp2oeL-2560-80.jpg",
       "category": "耳機",
-      "articleType": "其他"
-    },
-    {
-      "source": "BGR",
-      "title": "7 Of The Best Home Speakers With HDMI eARC Support - BGR",
-      "url": "https://www.bgr.com/2309291/best-home-speakers-with-hdmi-earc/",
-      "publishedAt": "2026-11-12T15:02:00.000Z",
-      "author": "Phaedra Corrente",
-      "description": "Optimizing your home audio setup means next-level immersion in gaming, sporting events, and cinema. These speakers offer HDMI eARC for lossless formats.",
-      "image": "https://www.bgr.com/img/gallery/7-of-the-best-home-speakers-with-hdmi-earc-support/l-intro-1793983877.jpg",
-      "category": "喇叭",
       "articleType": "其他"
     },
     {
@@ -4943,17 +4844,6 @@
       "articleType": "其他"
     },
     {
-      "source": "BGR",
-      "title": "5 Reasons Why Users Ditch Their Bose Headphones - BGR",
-      "url": "https://www.bgr.com/2308149/reasons-people-ditch-bose-headphones/",
-      "publishedAt": "2026-11-10T14:17:00.000Z",
-      "author": "Nichols deCourville",
-      "description": "Bose headphones aren't cheap, and some owners don't feel like they got their money's worth. Here are the most common complaints around the brand.",
-      "image": "https://www.bgr.com/img/gallery/5-reasons-why-users-ditch-their-bose-headphones/l-intro-1793901103.jpg",
-      "category": "耳機",
-      "articleType": "其他"
-    },
-    {
       "source": "What Hi-Fi?",
       "title": "Meet the Dolby Atmos soundbar that looks like a cushion",
       "url": "https://www.whathifi.com/tv-home-cinema/soundbars/this-dolby-atmos-soundbar-is-designed-to-fit-in-with-your-homeware-but-i-see-a-problem",
@@ -4998,17 +4888,6 @@
       "articleType": "其他"
     },
     {
-      "source": "BGR",
-      "title": "CMF Speaker M Review: Sounds So Good, I Bought One Myself - BGR",
-      "url": "https://www.bgr.com/2311677/cmf-speaker-m-review/",
-      "publishedAt": "2026-11-10T13:45:00.000Z",
-      "author": "Connor Jewiss",
-      "description": "CMF by Nothing introduced its first portable Bluetooth speakers, and the medium-sized Speaker M provides plenty of great features for the price.",
-      "image": "https://www.bgr.com/img/gallery/cmf-speaker-m-review-sounds-so-good-i-bought-another/l-intro-1794265958.jpg",
-      "category": "喇叭",
-      "articleType": "評測"
-    },
-    {
       "source": "What Hi-Fi?",
       "title": "Sony’s PlayStation Pulse Elevate speakers delayed indefinitely due to production issue",
       "url": "https://www.whathifi.com/speakers/wireless-speakers/sonys-playstation-pulse-elevate-speakers-delayed-indefinitely-due-to-production-issue",
@@ -5039,28 +4918,6 @@
       "description": "Can Acoustic Energy continue its stellar run?",
       "image": "https://cdn.mos.cms.futurecdn.net/ArjeUAkuaBzD5feaGwPhs-1456-80.jpg",
       "category": "喇叭",
-      "articleType": "其他"
-    },
-    {
-      "source": "BGR",
-      "title": "How Long Do Owners Say JBL Speakers Last? - BGR",
-      "url": "https://www.bgr.com/2309874/how-long-owners-say-jbl-speakers-last-lifespan/",
-      "publishedAt": "2026-11-09T17:17:00.000Z",
-      "author": "Nala Ortiz",
-      "description": "JBL sells a wide range of speakers, and their lifespans vary. Owners have shared how long theirs have lasted and what needed attention first.",
-      "image": "https://www.bgr.com/img/gallery/how-long-do-owners-say-jbl-speakers-last/l-intro-1794000314.jpg",
-      "category": "喇叭",
-      "articleType": "其他"
-    },
-    {
-      "source": "BGR",
-      "title": "3 Audio Accessories That Can Improve Your Roku Setup - BGR",
-      "url": "https://www.bgr.com/2307552/accessories-improve-roku-audio-setup/",
-      "publishedAt": "2026-11-09T16:47:00.000Z",
-      "author": "Michael Bizzaco",
-      "description": "The Roku wireless speakers, Soundcore Space 2 headphones, and Polk Audio Signa S2 Soundbar are some recommended accessories for better audio on your Roku TV.",
-      "image": "https://www.bgr.com/img/gallery/3-audio-accessories-that-can-improve-your-roku-setup/l-intro-1793873614.jpg",
-      "category": "耳機",
       "articleType": "其他"
     },
     {
@@ -5262,17 +5119,6 @@
       "articleType": "其他"
     },
     {
-      "source": "BGR",
-      "title": "7 Useful Apps That Can Control Your Home Audio System - BGR",
-      "url": "https://www.bgr.com/2305032/useful-apps-can-control-home-audio-system/",
-      "publishedAt": "2026-11-07T15:02:00.000Z",
-      "author": "Asad Khan",
-      "description": "There are several useful apps available that can help you control your home audio system. Among the most useful are Google Home, Bose, and Yamaha MusicCast.",
-      "image": "https://www.bgr.com/img/gallery/7-useful-apps-that-can-control-your-home-audio-system/l-intro-1793633629.jpg",
-      "category": "其他音訊",
-      "articleType": "其他"
-    },
-    {
       "source": "SoundGuys",
       "title": "3 Bluetooth speakers I'd buy instead of those CMF Milk Cartons",
       "url": "https://www.soundguys.com/cmf-speaker-alternatives-165924/",
@@ -5361,17 +5207,6 @@
       "articleType": "其他"
     },
     {
-      "source": "BGR",
-      "title": "How Long Do Anker Soundcore Speakers Last On A Full Charge? - BGR",
-      "url": "https://www.bgr.com/2303670/how-long-anker-soundcore-speakers-last-full-charge/",
-      "publishedAt": "2026-11-06T17:17:00.000Z",
-      "author": "Marinel Sigue",
-      "description": "Anker Soundcore speakers come with several built-in features and are designed to handle both pool and beach activities with no problem.",
-      "image": "https://www.bgr.com/img/gallery/how-long-do-anker-soundcore-speakers-last-on-a-full-charge/l-intro-1793625402.jpg",
-      "category": "喇叭",
-      "articleType": "其他"
-    },
-    {
       "source": "What Hi-Fi?",
       "title": "Our experts pick out the best early Black Friday deals on five-star AV receivers, beginner-friendly turntables and Award-winning 4K projectors",
       "url": "https://www.whathifi.com/av/our-experts-pick-out-the-best-early-black-friday-deals-on-five-star-av-receivers-beginner-friendly-turntables-and-award-winning-4k-projectors",
@@ -5414,17 +5249,6 @@
       "image": "https://cdn.mos.cms.futurecdn.net/vrXHGKZJZKczvzCLVqEXVF-2560-80.jpg",
       "category": "耳機",
       "articleType": "新聞"
-    },
-    {
-      "source": "BGR",
-      "title": "Consumer Reports Calls This Premium Soundbar One Of The Best In Its Class - BGR",
-      "url": "https://www.bgr.com/2303594/consumer-reports-best-premium-soundbar-lg-sound-suite-h7/",
-      "publishedAt": "2026-11-06T14:47:00.000Z",
-      "author": "Gaurav Shukla",
-      "description": "The LG Sound Suite H7 may seem pricey at $1,000, but it delivers excellent audio in a 9.1.6 channel setup. There's Dolby Atmos and DTS:X for surround sound.",
-      "image": "https://www.bgr.com/img/gallery/consumer-reports-calls-this-premium-soundbar-one-of-the-best-in-its-class/l-intro-1793618369.jpg",
-      "category": "Soundbar",
-      "articleType": "其他"
     },
     {
       "source": "SoundGuys",
@@ -5603,17 +5427,6 @@
       "articleType": "其他"
     },
     {
-      "source": "BGR",
-      "title": "This Obscure Headphone Brand Is Owned By Rapper 50 Cent - BGR",
-      "url": "https://www.bgr.com/2302355/headphone-brand-owned-by-rapper-50-cent/",
-      "publishedAt": "2026-11-05T15:47:00.000Z",
-      "author": "Ethan Stinson",
-      "description": "50 Cent’s SMS Audio, founded in 2011, sells earbuds, Street by 50 headphones, and KidzSafe products via G-Unit Brands, but it’s more style than sound.",
-      "image": "https://www.bgr.com/img/gallery/this-obscure-headphone-brand-is-owned-by-rapper-50-cent/l-intro-1793373336.jpg",
-      "category": "耳機",
-      "articleType": "其他"
-    },
-    {
       "source": "SoundGuys",
       "title": "Amazon cuts $50 off the TCL S45H Dolby Atmos sound bar",
       "url": "https://www.soundguys.com/tcl-s45h-2-0-sound-bar-deal-165880/",
@@ -5724,17 +5537,6 @@
       "articleType": "其他"
     },
     {
-      "source": "BGR",
-      "title": "Sony Is Expanding A Beloved Retro Audio Brand Even Further - BGR",
-      "url": "https://www.bgr.com/2306971/sony-walkman-new-retro-audio-gadgets-price-release-date/",
-      "publishedAt": "2026-11-04T20:17:00.000Z",
-      "author": "Nichols deCourville",
-      "description": "The Walkman has come a long way since the '70s. Sony's new models are ultra-premium, and its next announcement could lean even further into nostalgia.",
-      "image": "https://www.bgr.com/img/gallery/sony-is-expanding-a-beloved-retro-audio-brand-even-further/l-intro-1793819333.jpg",
-      "category": "其他音訊",
-      "articleType": "新聞"
-    },
-    {
       "source": "TechRadar",
       "title": "I love Leak's heritage looks and make no mistake, in some ways this modern network music player is a lion hiding in sheep's clothing, it just needs a touch more dynamic potency",
       "url": "https://www.techradar.com/audio/audio-streaming/leak-trustream-may-look-like-a-1960s-radio-but-its-thoroughly-modern-and-gifted-network-music-player-albeit-one-that-sounds-a-tad-toothy-at-the-top",
@@ -5755,17 +5557,6 @@
       "image": "https://cdn.mos.cms.futurecdn.net/ufg7vA4cVQQ5qaK6d7SrrJ-2000-80.jpg",
       "category": "耳機",
       "articleType": "新聞"
-    },
-    {
-      "source": "BGR",
-      "title": "5 Disadvantages Of Switching From AirPods To Samsung Galaxy Buds - BGR",
-      "url": "https://www.bgr.com/2295427/disadvantage-switching-airpods-to-samsung-galaxy-buds/",
-      "publishedAt": "2026-11-04T17:17:00.000Z",
-      "author": "Nichols deCourville",
-      "description": "Switching from AirPods to Galaxy Buds may mean losing Apple’s auto-switching, Find My tracking, longer ANC battery life, and heart rate tracking.",
-      "image": "https://www.bgr.com/img/gallery/5-disadvantages-of-switching-from-airpods-to-samsung-galaxy-buds/l-intro-1792771824.jpg",
-      "category": "耳機",
-      "articleType": "其他"
     },
     {
       "source": "What Hi-Fi?",
@@ -5812,17 +5603,6 @@
       "articleType": "其他"
     },
     {
-      "source": "BGR",
-      "title": "2 Controversial Privacy Features Are Now In Beta For The Latest Apple Watches - Should You Worry? - BGR",
-      "url": "https://www.bgr.com/2306371/apple-watch-controversial-new-feature-audio-intelligence/",
-      "publishedAt": "2026-11-04T14:10:01.000Z",
-      "author": "José Adorno",
-      "description": "Apple is testing out two controversial new features that sound like they could be a privacy nightmare, but is there really cause for concern?",
-      "image": "https://www.bgr.com/img/gallery/2-controversial-privacy-features-are-now-in-beta-for-the-latest-apple-watches-should-you-worry/l-intro-1793801272.jpg",
-      "category": "其他音訊",
-      "articleType": "其他"
-    },
-    {
       "source": "What Hi-Fi?",
       "title": "Sony's newest 4K Blu-ray player could be leaving some markets – and it may be your last chance to buy in the UK",
       "url": "https://www.whathifi.com/tv-home-cinema/blu-ray-players/sonys-newest-4k-blu-ray-player-could-be-leaving-some-markets-and-it-may-be-your-last-chance-to-buy-in-the-uk",
@@ -5865,17 +5645,6 @@
       "image": "https://cdn.mos.cms.futurecdn.net/XKRAzXiuaB29rABfKzLk8f-2560-80.jpg",
       "category": "喇叭",
       "articleType": "評測"
-    },
-    {
-      "source": "BGR",
-      "title": "How To Build Your Own Speakers (And When It's Actually Worth It) - BGR",
-      "url": "https://www.bgr.com/2301132/how-to-build-own-speakers-is-it-worth-it/",
-      "publishedAt": "2026-11-03T18:17:00.000Z",
-      "author": "Christian Wait",
-      "description": "DIY speakers can’t beat budget picks under $100, but for mid-range builds, a $400 kit can rival $1,000 speakers, and here’s what tools and parts you need.",
-      "image": "https://www.bgr.com/img/gallery/how-to-build-your-own-speakers-and-when-its-actually-worth-it/l-intro-1793291256.jpg",
-      "category": "喇叭",
-      "articleType": "其他"
     },
     {
       "source": "SoundGuys",
@@ -6054,17 +5823,6 @@
       "articleType": "其他"
     },
     {
-      "source": "BGR",
-      "title": "4 Affordable Skullcandy Headphones You Should Try - BGR",
-      "url": "https://www.bgr.com/2300194/affordable-skullcandy-headphones-for-music-lovers/",
-      "publishedAt": "2026-11-03T03:17:00.000Z",
-      "author": "Michael Bizzaco",
-      "description": "The audio market is vast, but if you want a pair of Skullcandy headphones with a reasonable price tag, we've got you covered.",
-      "image": "https://www.bgr.com/img/gallery/4-affordable-skullcandy-headphones-you-should-try/l-intro-1793213441.jpg",
-      "category": "耳機",
-      "articleType": "其他"
-    },
-    {
       "source": "What Hi-Fi?",
       "title": "We have Rega's new budget turntable, a premium CD player and a nifty Dolby Atmos soundbar system in our test rooms this month",
       "url": "https://www.whathifi.com/av/we-have-regas-new-budget-turntable-a-premium-cd-player-and-a-nifty-dolby-atmos-soundbar-system-in-our-test-rooms-this-month",
@@ -6164,17 +5922,6 @@
       "articleType": "其他"
     },
     {
-      "source": "BGR",
-      "title": "5 Major Audio Brands You Might Not Realize Are Owned By American Companies - BGR",
-      "url": "https://www.bgr.com/2293665/major-audio-brands-owned-by-american-companies/",
-      "publishedAt": "2026-11-02T14:17:00.000Z",
-      "author": "Asad Kashif",
-      "description": "Popular audio brands like Bose, Klipsch, and Schiit are owned by U.S.-based entities, but the complicated ownership structures might not make it as evident.",
-      "image": "https://www.bgr.com/img/gallery/5-major-audio-brands-you-might-not-realize-are-owned-by-american-companies/l-intro-1792617490.jpg",
-      "category": "其他音訊",
-      "articleType": "其他"
-    },
-    {
       "source": "TechRadar",
       "title": "Spotify is reportedly pushing ahead with its AI remixing feature in early 2027 — but some users are labelling it as 'horrible' and 'gross'",
       "url": "https://www.techradar.com/audio/spotify/who-wants-this-spotifys-ai-powered-remix-and-covers-feature-is-tipped-for-a-february-launch-but-it-could-cost-you-usd5-extra-and-users-arent-happy",
@@ -6205,17 +5952,6 @@
       "description": "Album art without the storage headaches",
       "image": "https://cdn.mos.cms.futurecdn.net/itLLsaVEN82XW4QDEJxvvd-820-80.jpg",
       "category": "黑膠／唱盤",
-      "articleType": "其他"
-    },
-    {
-      "source": "BGR",
-      "title": "Beats 360 Vs. AirPods Max: Which Over-Ear Apple Headphones Should You Pick? - BGR",
-      "url": "https://www.bgr.com/2300088/beats-360-vs-airpods-max-which-best-headphones/",
-      "publishedAt": "2026-11-02T11:47:00.000Z",
-      "author": "Connor Jewiss",
-      "description": "The Beats 360 and the AirPods Max 2 are Apple's latest over-ear offerings. While the 360 is considerably cheaper, it also offers weaker ANC and sound quality.",
-      "image": "https://www.bgr.com/img/gallery/beats-360-vs-airpods-max-which-over-ear-apple-headphones-should-you-pick/l-intro-1792754765.jpg",
-      "category": "耳機",
       "articleType": "其他"
     },
     {
@@ -6260,17 +5996,6 @@
       "description": "How to watch Blue Planet 3 for free from anywhere, including the full episode schedule and international streaming options for the David Attenborough series.",
       "image": "https://cdn.mos.cms.futurecdn.net/hB2bwPf94o6fS5jyC9E7KZ-1920-80.jpg",
       "category": "串流播放器",
-      "articleType": "其他"
-    },
-    {
-      "source": "BGR",
-      "title": "Here's How Much A YouTube Music Subscription Cost In 2018 Vs. 2026 - BGR",
-      "url": "https://www.bgr.com/2299792/youtube-music-subscription-cost-2018-vs-2026/",
-      "publishedAt": "2026-11-01T16:17:00.000Z",
-      "author": "Ethan Stinson",
-      "description": "YouTube Music offered a $10 monthly subscription back in 2018, but it has since raised its price to $11.99 a month and an annual option that is $119.99.",
-      "image": "https://www.bgr.com/img/gallery/heres-how-much-a-youtube-music-subscription-cost-in-2018-vs-2026/l-intro-1793204191.jpg",
-      "category": "其他音訊",
       "articleType": "其他"
     },
     {
@@ -6349,17 +6074,6 @@
       "image": "https://cdn.mos.cms.futurecdn.net/dASuxSt8NubHWUZ9UXm43L-2560-80.jpg",
       "category": "耳機",
       "articleType": "評測"
-    },
-    {
-      "source": "BGR",
-      "title": "5 Useful Bose Headphone Settings You Need To Manually Enable - BGR",
-      "url": "https://www.bgr.com/2297520/useful-bose-headphone-settings-manually-enable/",
-      "publishedAt": "2026-10-31T03:17:00.000Z",
-      "author": "Joshua Hawkins",
-      "description": "Wind Block, Remember My Mode, EQ, Self Voice, and the volume strip shortcut are 5 Bose settings worth adjusting on your QuietComfort Ultra headphones.",
-      "image": "https://www.bgr.com/img/gallery/5-useful-bose-headphone-settings-you-need-to-manually-enable/l-intro-1793041878.jpg",
-      "category": "耳機",
-      "articleType": "其他"
     }
   ]
 }
