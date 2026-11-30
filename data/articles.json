@@ -1,8 +1,19 @@
 {
-  "generatedAt": "2026-11-30T01:01:39.083Z",
+  "generatedAt": "2026-11-30T01:45:48.612Z",
   "days": 30,
-  "count": 580,
+  "count": 581,
   "articles": [
+    {
+      "source": "TechRadar",
+      "title": "I’ve found the best AirPods 3 Pro deal of Cyber Monday — get in fast to nab them for an Aussie all-time low price",
+      "url": "https://www.techradar.com/audio/earbuds-airpods/ive-found-the-best-airpods-3-pro-deal-of-cyber-monday-get-in-fast-to-nab-them-for-an-aussie-all-time-low-price",
+      "publishedAt": "2026-11-30T01:17:56.000Z",
+      "author": "Max Langridge",
+      "description": "Waiting for a better Black Friday deal is a gamble — but this AU$279 AirPods Pro 3 deal proves it can pay off",
+      "image": "https://cdn.mos.cms.futurecdn.net/zzsGpSFoDmpiAXasBoTsUm-2000-80.jpg",
+      "category": "耳機",
+      "articleType": "其他"
+    },
     {
       "source": "Engadget",
       "title": "The pros and cons of using Bose headphones - Engadget",
@@ -23,6 +34,17 @@
       "description": "The biggest price drops on the best Apple devices",
       "image": "https://cdn.mos.cms.futurecdn.net/3FVATpS8KM4fBFMHDkmuNW-2560-80.jpg",
       "category": "耳機",
+      "articleType": "其他"
+    },
+    {
+      "source": "Engadget",
+      "title": "Don't ditch your old home audio system — modernize it instead - Engadget",
+      "url": "https://www.engadget.com/2326733/dont-ditch-old-home-audio-system-modernize-instead/",
+      "publishedAt": "2026-11-29T21:15:00.000Z",
+      "author": "Harish Jonnalagadda",
+      "description": "Bringing older speakers online is a great way to extend their life.",
+      "image": "https://www.engadget.com/img/gallery/dont-ditch-your-old-home-audio-system-modernize-it-instead/l-intro-1795106796.jpg",
+      "category": "喇叭",
       "articleType": "其他"
     },
     {
@@ -3940,17 +3962,6 @@
       "image": "https://www.engadget.com/img/gallery/neurable-one-review-brain-scanning-headphones-keep-an-eye-on-your-focus/l-intro-1794848419.jpg",
       "category": "耳機",
       "articleType": "評測"
-    },
-    {
-      "source": "TechRadar",
-      "title": "No, it's not Black Friday yet, but some of these headphones and earbuds are still at their lowest ever prices",
-      "url": "https://www.techradar.com/seasonal-sales/no-its-not-black-friday-yet-so-why-am-i-seeing-some-of-the-best-noise-cancelling-headphones-deals-ever-plus-earbuds-at-their-lowest-seen-prices",
-      "publishedAt": "2026-11-17T12:13:21.000Z",
-      "author": "Becky Scarrott",
-      "description": "Black Friday headphones and earbuds deals are happening in mid November, and I suppose really I'm OK with that…",
-      "image": "https://cdn.mos.cms.futurecdn.net/YL8TS4R2PEASEzzyKin8SK-1920-80.jpg",
-      "category": "耳機",
-      "articleType": "其他"
     },
     {
       "source": "What Hi-Fi?",
