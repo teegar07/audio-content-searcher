@@ -1,8 +1,52 @@
 {
-  "generatedAt": "2026-12-01T10:33:58.337Z",
+  "generatedAt": "2026-12-01T11:40:10.468Z",
   "days": 30,
-  "count": 609,
+  "count": 612,
   "articles": [
+    {
+      "source": "What Hi-Fi?",
+      "title": "This incredible half-price Cyber Monday headphone deal is still live – five-star headphones with over £150 off",
+      "url": "https://www.whathifi.com/headphones/wireless-headphones/sennheiser-momentum-4-half-price-deal",
+      "publishedAt": "2026-12-01T11:22:35.000Z",
+      "author": "Daniel Furn",
+      "description": "Get 60 hours of battery life thanks to one of Cyber Monday's best deals",
+      "image": "https://cdn.mos.cms.futurecdn.net/cw2NC6hQC4BEt6xZWvxXGW-1000-80.jpg",
+      "category": "耳機",
+      "articleType": "其他"
+    },
+    {
+      "source": "What Hi-Fi?",
+      "title": "I’ve been testing Beats’ fun, modular 360 wireless headphones – but does their sound quality impress as much as the stylish design?",
+      "url": "https://www.whathifi.com/headphones/wireless-headphones/beats-360",
+      "publishedAt": "2026-12-01T11:07:01.000Z",
+      "author": "",
+      "description": "Modular design, muscular bass",
+      "image": "https://cdn.mos.cms.futurecdn.net/zEPhtXv9P3qPHPYnzhGXVk-1920-80.jpg",
+      "category": "耳機",
+      "articleType": "其他"
+    },
+    {
+      "source": "Tom's Guide",
+      "title": "Apple launches new (RED) products for the first time in 3 years, including AirPods Max 2, HomePod mini 2 and Apple Watch Series 12",
+      "url": "https://www.tomsguide.com/audio/airpods/apple-launches-new-red-products-for-the-first-time-in-3-years-including-airpods-max-2-homepod-mini-2-and-apple-watch-series-12",
+      "publishedAt": "2026-12-01T10:38:55.000Z",
+      "author": "Jeff Parsons",
+      "description": "Proceeds from sales will go towards fighting AIDS",
+      "image": "https://cdn.mos.cms.futurecdn.net/PRjFreRR75frMQJ8hFiBA7-2560-80.jpg",
+      "category": "耳機",
+      "articleType": "新聞"
+    },
+    {
+      "source": "What Hi-Fi?",
+      "title": "Rega's moving magnet phono stage promises a \"detailed, accurate and natural musical performance\" for your vinyl",
+      "url": "https://www.whathifi.com/hi-fi/phono-preamps/regas-new-phono-stage-is-built-to-bring-out-the-best-from-the-brands-established-range-of-moving-magnet-cartridges",
+      "publishedAt": "2026-12-01T10:36:21.000Z",
+      "author": "Harry McKerrell",
+      "description": "The Aos MM acts as a counterpart to the Aos MC",
+      "image": "https://cdn.mos.cms.futurecdn.net/z2ipiBFx7vCE7Hc6cLEhf6-1800-80.jpg",
+      "category": "黑膠／唱盤",
+      "articleType": "其他"
+    },
     {
       "source": "The Verge",
       "title": "Ikea’s new Bluetooth speaker looks like a curvy sculpture wrapped in shiny chrome",
@@ -693,17 +737,6 @@
       "author": "Becky Scarrott",
       "description": "TechRadar's guide to all of the best earbuds in this short but sweet sale!",
       "image": "https://cdn.mos.cms.futurecdn.net/HsTP5mb5r482sykB3rWAz5-1920-80.jpg",
-      "category": "耳機",
-      "articleType": "其他"
-    },
-    {
-      "source": "TechRadar",
-      "title": "Currys Cyber Monday sale 2026: I've found the 22 best deals on laptops, TVs, appliances, headphones, and more today",
-      "url": "https://www.techradar.com/uk/seasonal-sales/currys-cyber-monday-sale-2026-ive-found-the-22-best-deals-on-laptops-tvs-appliances-headphones-and-more-today",
-      "publishedAt": "2026-11-30T09:20:02.000Z",
-      "author": "Alex Whitelock",
-      "description": "Save up to 40% on leading brands this Cyber Monday",
-      "image": "https://cdn.mos.cms.futurecdn.net/oAhydYv7NjDMNL7dYSxtZc-1920-80.jpg",
       "category": "耳機",
       "articleType": "其他"
     },
