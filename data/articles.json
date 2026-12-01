@@ -1,8 +1,19 @@
 {
-  "generatedAt": "2026-12-01T09:48:07.231Z",
+  "generatedAt": "2026-12-01T10:33:58.337Z",
   "days": 30,
-  "count": 608,
+  "count": 609,
   "articles": [
+    {
+      "source": "The Verge",
+      "title": "Ikea’s new Bluetooth speaker looks like a curvy sculpture wrapped in shiny chrome",
+      "url": "https://www.theverge.com/tech/1046778/ikea-kulturell-bluetooth-speaker-billy-kallax-shelf",
+      "publishedAt": "2026-12-01T10:00:00.000Z",
+      "author": "Andrew Liszewski",
+      "description": "The Kulturell fits inside the storage cubes of Ikea’s Kallax bookshelf.",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/ikea2.jpg?quality=90&strip=all&crop=0%2C10.740836125969%2C100%2C78.518327748063&w=1200",
+      "category": "喇叭",
+      "articleType": "其他"
+    },
     {
       "source": "The Verge",
       "title": "Bose’s latest QuietComfort Headphones are still nearly half off for Cyber Monday",
