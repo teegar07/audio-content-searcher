@@ -1,8 +1,19 @@
 {
-  "generatedAt": "2026-12-02T15:54:03.962Z",
+  "generatedAt": "2026-12-02T16:39:23.367Z",
   "days": 30,
-  "count": 627,
+  "count": 626,
   "articles": [
+    {
+      "source": "SoundGuys",
+      "title": "Baseus BC2s LDAC clip-on earbuds match their lowest price at $37.99",
+      "url": "https://www.soundguys.com/baseus-bc2s-deal-167211/",
+      "publishedAt": "2026-12-02T16:18:43.000Z",
+      "author": "Matt Horne",
+      "description": "Save $22 on the Baseus BC2s clip-on earbuds on Amazon. They weigh 4.8g, support LDAC, and last up to 40 hours with the case.",
+      "image": "https://www.soundguys.com/wp-content/uploads/2026/12/Baseus-BC2s-Clip-On-Earbuds-Featured-2.jpg",
+      "category": "耳機",
+      "articleType": "其他"
+    },
     {
       "source": "What Hi-Fi?",
       "title": "3 new vinyl movie soundtracks I can’t wait to spin at home this month",
@@ -517,17 +528,6 @@
       "author": "Matt Horne",
       "description": "The Soundcore Space A40 earbuds drop to $51.99 on Amazon, 35% off. Get adaptive ANC, LDAC hi-res audio, and up to 50 hours with the case.",
       "image": "https://www.soundguys.com/wp-content/uploads/2022/10/space-a40-one-earbud-scaled.jpg",
-      "category": "耳機",
-      "articleType": "其他"
-    },
-    {
-      "source": "Engadget",
-      "title": "Our favorite headphones are down $112 for Cyber Monday - Engadget",
-      "url": "https://www.engadget.com/2331420/sony-wh-1000xm6-cyber-monday-headphone-deal/",
-      "publishedAt": "2026-11-30T20:08:08.000Z",
-      "author": "Jules Wang",
-      "description": "Sony's best noise-canceling headphones yet are on sale today. Here's how to get an even better deal and which cheaper alternatives are worth considering.",
-      "image": "https://www.engadget.com/img/gallery/our-favorite-headphones-are-down-112-for-cyber-monday/l-intro-1796066438.jpg",
       "category": "耳機",
       "articleType": "其他"
     },
@@ -6888,17 +6888,6 @@
       "image": "https://cdn.mos.cms.futurecdn.net/M9AyhuLHhRvehBWiKjV99d-1920-80.jpg",
       "category": "Soundbar",
       "articleType": "評測"
-    },
-    {
-      "source": "SoundGuys",
-      "title": "Save $50 on Bose QuietComfort Earbuds with this Amazon deal",
-      "url": "https://www.soundguys.com/bose-quietcomfort-earbuds-deal-165791/",
-      "publishedAt": "2026-11-02T16:13:20.000Z",
-      "author": "Matt Horne",
-      "description": "Get 28% off the Bose QuietComfort Earbuds and score Bose ANC, wireless charging, and an IPX4 fitness-friendly design.",
-      "image": "https://www.soundguys.com/wp-content/uploads/2025/07/Bose-QuietComfort-Ultra-Earbuds-2nd-Gen_33-scaled-e1752516099574.jpg",
-      "category": "耳機",
-      "articleType": "其他"
     }
   ]
 }
