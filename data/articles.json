@@ -1,8 +1,19 @@
 {
-  "generatedAt": "2026-12-02T16:39:23.367Z",
+  "generatedAt": "2026-12-02T17:22:20.114Z",
   "days": 30,
-  "count": 626,
+  "count": 624,
   "articles": [
+    {
+      "source": "What Hi-Fi?",
+      "title": "From MiniDisc to vinyl to CD – What Hi-Fi? readers argue the case for their favourite physical music format",
+      "url": "https://www.whathifi.com/hi-fi/while-cds-are-great-if-im-going-to-actually-break-out-physical-media-it-is-records-what-hi-fi-readers-argue-the-case-for-their-favourite-physical-music-format",
+      "publishedAt": "2026-12-02T17:04:52.000Z",
+      "author": "Kashfia Kabir",
+      "description": "There was plenty of nostalgia and affection for formats of yesteryear, too",
+      "image": "https://cdn.mos.cms.futurecdn.net/fR4XkTknm5bSPkBHfrjWnJ-1920-80.png",
+      "category": "黑膠／唱盤",
+      "articleType": "其他"
+    },
     {
       "source": "SoundGuys",
       "title": "Baseus BC2s LDAC clip-on earbuds match their lowest price at $37.99",
@@ -6855,39 +6866,6 @@
       "image": "https://www.soundguys.com/wp-content/uploads/2026/11/Acer-OHR703-ANC-Headphones-Press-Image.jpg",
       "category": "耳機",
       "articleType": "其他"
-    },
-    {
-      "source": "TechRadar",
-      "title": "It's prepping time: 'Be Ready' with these wind-up radios that won't break the bank",
-      "url": "https://www.techradar.com/audio/dab-radios/3-cheap-reliable-hand-crank-radios-still-available-that-arent-just-for-preppers-hear-emergency-broadcasts-if-the-power-grid-fails",
-      "publishedAt": "2026-11-02T17:00:00.000Z",
-      "author": "Tom Bedford",
-      "description": "The UK government has given the green-light on survivalist prepping, and so you'll need a hand-cranked radio like one of these three.",
-      "image": "https://cdn.mos.cms.futurecdn.net/tFyt3oqK7g6pXHTKtPVyAQ-922-80.jpg",
-      "category": "其他音訊",
-      "articleType": "其他"
-    },
-    {
-      "source": "TechRadar",
-      "title": "Best Buy has launched some early Black Friday deals — I've found sales on Apple, cheap TVs, appliances, headphones, Fitbits, and more",
-      "url": "https://www.techradar.com/seasonal-sales/best-buy-launches-early-black-friday-deals-apple-cheap-tvs-appliances-headphones-fitbits-and-more",
-      "publishedAt": "2026-11-02T16:54:08.000Z",
-      "author": "Alex Whitelock",
-      "description": "The retailer's Holiday savings start now, including price match guarantees.",
-      "image": "https://cdn.mos.cms.futurecdn.net/VBp2bBCjdv9RkPzQv4uBGR-2560-80.jpg",
-      "category": "耳機",
-      "articleType": "新聞"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "What Hi-Fi? Awards 2026: we tested more than 20 soundbars to find these 7 Dolby Atmos winners",
-      "url": "https://www.whathifi.com/tv-home-cinema/soundbars/what-hi-fi-awards-2026-we-tested-more-than-20-soundbars-to-find-these-7-dolby-atmos-winners",
-      "publishedAt": "2026-11-02T16:43:16.000Z",
-      "author": "Robyn Quick",
-      "description": "The best bars on the market, chosen by our experts",
-      "image": "https://cdn.mos.cms.futurecdn.net/M9AyhuLHhRvehBWiKjV99d-1920-80.jpg",
-      "category": "Soundbar",
-      "articleType": "評測"
     }
   ]
 }
