@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-02T17:22:20.114Z",
+  "generatedAt": "2026-12-02T18:06:46.132Z",
   "days": 30,
-  "count": 624,
+  "count": 622,
   "articles": [
     {
       "source": "What Hi-Fi?",
@@ -122,17 +122,6 @@
       "description": "How to see your Spotify Wrapped in 1... 2...",
       "image": "https://cdn.mos.cms.futurecdn.net/DHXPkjue8EjHPH44eybr5X-2000-80.jpg",
       "category": "串流播放器",
-      "articleType": "其他"
-    },
-    {
-      "source": "The Verge",
-      "title": "Spotify Wrapped 2026 tells you how musically promiscuous you are",
-      "url": "https://www.theverge.com/entertainment/1048520/spotify-wrapped-2026",
-      "publishedAt": "2026-12-02T13:00:00.000Z",
-      "author": "Terrence O'Brien",
-      "description": "Listening Age has also returned.",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Spotify_26W_PR_Summary_Share.jpg?quality=90&strip=all&crop=0%2C3.4677214751943%2C100%2C93.064557049611&w=1200",
-      "category": "其他音訊",
       "articleType": "其他"
     },
     {
@@ -2546,17 +2535,6 @@
     },
     {
       "source": "TechRadar",
-      "title": "Bose vs Sony vs Sennheiser tested: I compared the latest wireless headphones for audio quality, noise cancellation and comfort — there’s a clear winner for me",
-      "url": "https://www.techradar.com/audio/wireless-headphones/i-compared-the-sony-wh-1000xm6-bose-quietcomfort-ultra-headphones-2-and-sennheiser-momentum-5-after-hours-of-testing-this-is-the-pair-id-spend-my-money-on",
-      "publishedAt": "2026-11-25T14:00:00.000Z",
-      "author": "Harry Padoan",
-      "description": "I pitted three exceptional pairs of wireless headphones against one another, with Sony, Bose, and Sennheiser all vying for supremacy.",
-      "image": "https://cdn.mos.cms.futurecdn.net/fv7nUByqLbutqsyt3pUvba-2560-80.jpg",
-      "category": "耳機",
-      "articleType": "評測"
-    },
-    {
-      "source": "TechRadar",
       "title": "Forget Bluetooth: Bose's cheap Noise Cancelling Wired Earbuds wowed me for excellent ANC without the fuss",
       "url": "https://www.techradar.com/audio/headphones/forget-bluetooth-i-tried-boses-noise-cancelling-wired-earbuds-and-theyre-the-easiest-cheapest-route-to-class-leading-noise-cancellation-in-2026",
       "publishedAt": "2026-11-25T14:00:00.000Z",
@@ -2565,6 +2543,17 @@
       "image": "https://cdn.mos.cms.futurecdn.net/83yaKSzzAevF5fkkQaEggi-2560-80.jpg",
       "category": "耳機",
       "articleType": "其他"
+    },
+    {
+      "source": "TechRadar",
+      "title": "Bose vs Sony vs Sennheiser tested: I compared the latest wireless headphones for audio quality, noise cancellation and comfort — there’s a clear winner for me",
+      "url": "https://www.techradar.com/audio/wireless-headphones/i-compared-the-sony-wh-1000xm6-bose-quietcomfort-ultra-headphones-2-and-sennheiser-momentum-5-after-hours-of-testing-this-is-the-pair-id-spend-my-money-on",
+      "publishedAt": "2026-11-25T14:00:00.000Z",
+      "author": "Harry Padoan",
+      "description": "I pitted three exceptional pairs of wireless headphones against one another, with Sony, Bose, and Sennheiser all vying for supremacy.",
+      "image": "https://cdn.mos.cms.futurecdn.net/fv7nUByqLbutqsyt3pUvba-2560-80.jpg",
+      "category": "耳機",
+      "articleType": "評測"
     },
     {
       "source": "What Hi-Fi?",
@@ -6854,17 +6843,6 @@
       "description": "A glimpse at the latest hi-fi and home cinema products that we're currently reviewing",
       "image": "https://cdn.mos.cms.futurecdn.net/gZszFNiae4F3joRqsqQ3hm-1920-80.png",
       "category": "Soundbar",
-      "articleType": "其他"
-    },
-    {
-      "source": "SoundGuys",
-      "title": "Acer OHR703 noise canceling headphones return to their 2026 low",
-      "url": "https://www.soundguys.com/acer-ohr703-headphones-deal-165795/",
-      "publishedAt": "2026-11-02T17:17:48.000Z",
-      "author": "Matt Horne",
-      "description": "Acer OHR703 headphones drop to $45.99 on Amazon with ANC, LDAC, Bluetooth 6.0, and up to 160 hours of battery life.",
-      "image": "https://www.soundguys.com/wp-content/uploads/2026/11/Acer-OHR703-ANC-Headphones-Press-Image.jpg",
-      "category": "耳機",
       "articleType": "其他"
     }
   ]
