@@ -1,8 +1,19 @@
 {
-  "generatedAt": "2026-12-02T14:54:25.024Z",
+  "generatedAt": "2026-12-02T15:25:39.738Z",
   "days": 30,
   "count": 624,
   "articles": [
+    {
+      "source": "Tom's Guide",
+      "title": "Spotify Wrapped 2026 introduces Audio Twin, Listening Place, Sound Status and Time Machine — here’s what they mean",
+      "url": "https://www.tomsguide.com/entertainment/music-streaming/spotify-wrapped-2026-features-explained",
+      "publishedAt": "2026-12-02T14:56:37.000Z",
+      "author": "Nikita Achanta",
+      "description": "Are you in a committed relationship with your music? And what environment suits your taste the most?",
+      "image": "https://cdn.mos.cms.futurecdn.net/MV5Q3T2RbYJ8QWEsaijBoZ-2000-80.jpg",
+      "category": "串流播放器",
+      "articleType": "其他"
+    },
     {
       "source": "What Hi-Fi?",
       "title": "Hi-fi beginner? These Elac speakers are some of the cheapest standmounters we recommend – and won five Awards in a row",
@@ -22,17 +33,6 @@
       "author": "Joe Svetlik",
       "description": "You'll find them in \"most\" of its stores",
       "image": "https://cdn.mos.cms.futurecdn.net/SFbpsXuq2qYsjhjpJCgoV8-2165-80.jpg",
-      "category": "其他音訊",
-      "articleType": "其他"
-    },
-    {
-      "source": "TechRadar",
-      "title": "'The current visuals are great. They just need to finalize porting old UI to the new one': Microsoft is set to revamp Windows 11 desktop, but users would rather jarring old menus were modernized",
-      "url": "https://www.techradar.com/computing/windows/windows-11-is-rumored-to-get-a-fresh-coat-of-paint-for-the-desktop-and-big-search-overhaul-is-now-imminent",
-      "publishedAt": "2026-12-02T13:57:32.000Z",
-      "author": "Darren Allan",
-      "description": "'Streamlined' search revamp is coming next week, and a new look for the desktop is rumored for 2027.",
-      "image": "https://cdn.mos.cms.futurecdn.net/vUENLgpmE9SAJMUqFSigSF-2000-80.jpg",
       "category": "其他音訊",
       "articleType": "其他"
     },
