@@ -1,8 +1,52 @@
 {
-  "generatedAt": "2026-12-02T15:25:39.738Z",
+  "generatedAt": "2026-12-02T15:54:03.962Z",
   "days": 30,
-  "count": 624,
+  "count": 627,
   "articles": [
+    {
+      "source": "What Hi-Fi?",
+      "title": "3 new vinyl movie soundtracks I can’t wait to spin at home this month",
+      "url": "https://www.whathifi.com/hi-fi/vinyl/3-new-vinyl-movie-soundtracks-i-cant-wait-to-spin-at-home-this-month",
+      "publishedAt": "2026-12-02T15:48:32.000Z",
+      "author": "Robyn Quick",
+      "description": "From sci-fi to stop-motion",
+      "image": "https://cdn.mos.cms.futurecdn.net/PpRS5i3xM9eQLqhx7aKhUW-946-80.jpg",
+      "category": "黑膠／唱盤",
+      "articleType": "其他"
+    },
+    {
+      "source": "What Hi-Fi?",
+      "title": "Is it a question mark? Is it a worm mid-wriggle? No, it's IKEA's latest Bluetooth speaker!",
+      "url": "https://www.whathifi.com/speakers/wireless-speakers/is-it-a-question-mark-is-it-a-worm-mid-wriggle-no-its-ikeas-latest-budget-bluetooth-speaker",
+      "publishedAt": "2026-12-02T15:46:20.000Z",
+      "author": "Harry McKerrell",
+      "description": "IKEA lifts the lid on the distinctive Kulturell speaker",
+      "image": "https://cdn.mos.cms.futurecdn.net/yHEJWc6MFMgEXTgRcJ5i3c-1080-80.jpg",
+      "category": "喇叭",
+      "articleType": "其他"
+    },
+    {
+      "source": "What Hi-Fi?",
+      "title": "10 of the best The Rolling Stones songs to test your hi-fi system",
+      "url": "https://www.whathifi.com/streaming-entertainment/10-of-the-best-the-rolling-stones-songs-to-test-your-hi-fi-system",
+      "publishedAt": "2026-12-02T15:43:28.000Z",
+      "author": "Ioan Hazell",
+      "description": "Wild horses couldn't drag us away from these tracks",
+      "image": "https://cdn.mos.cms.futurecdn.net/NvJ79Ydix2EAd8q6EWEuxb-973-80.jpg",
+      "category": "串流播放器",
+      "articleType": "其他"
+    },
+    {
+      "source": "SoundGuys",
+      "title": "JBL Charge 6 falls to $139.95 with 30% off on Amazon",
+      "url": "https://www.soundguys.com/jbl-charge-6-speaker-deal-3-167206/",
+      "publishedAt": "2026-12-02T15:37:01.000Z",
+      "author": "Matt Horne",
+      "description": "JBL's Charge 6 is $60 off on Amazon. It's IP68 rated, plays for up to 28 hours, and doubles as a power bank for your phone.",
+      "image": "https://www.soundguys.com/wp-content/uploads/2025/02/Charge-6-17-scaled.jpeg",
+      "category": "喇叭",
+      "articleType": "其他"
+    },
     {
       "source": "Tom's Guide",
       "title": "Spotify Wrapped 2026 introduces Audio Twin, Listening Place, Sound Status and Time Machine — here’s what they mean",
@@ -4937,7 +4981,7 @@
       "url": "https://www.whathifi.com/streaming-entertainment/how-to-watch-im-a-celebrity-get-me-out-of-here-2026-free",
       "publishedAt": "2026-11-15T15:00:00.000Z",
       "author": "Krishi Chowdhary",
-      "description": "Leomie Anderson becomes the first celebrity to leave the jungle",
+      "description": "Ade Adepitan becomes the second celebrity to leave the jungle",
       "image": "https://cdn.mos.cms.futurecdn.net/wW3sVBxVFun3TTDRBhE4jR-830-80.jpg",
       "category": "串流播放器",
       "articleType": "其他"
@@ -6853,17 +6897,6 @@
       "author": "Matt Horne",
       "description": "Get 28% off the Bose QuietComfort Earbuds and score Bose ANC, wireless charging, and an IPX4 fitness-friendly design.",
       "image": "https://www.soundguys.com/wp-content/uploads/2025/07/Bose-QuietComfort-Ultra-Earbuds-2nd-Gen_33-scaled-e1752516099574.jpg",
-      "category": "耳機",
-      "articleType": "其他"
-    },
-    {
-      "source": "SoundGuys",
-      "title": "Sony WH-1000XM6 return to all-time low with $81 off",
-      "url": "https://www.soundguys.com/deal-sony-wh-1000xm6-165788/",
-      "publishedAt": "2026-11-02T15:30:06.000Z",
-      "author": "Matt Horne",
-      "description": "The Sony WH-1000XM6 flagship ANC headphones just dropped 18% off RRP, bringing premium sound and strong noise canceling for less.",
-      "image": "https://www.soundguys.com/wp-content/uploads/2025/05/sony-wh-1000xm6-hero.jpg",
       "category": "耳機",
       "articleType": "其他"
     }
