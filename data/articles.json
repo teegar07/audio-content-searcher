@@ -1,8 +1,195 @@
 {
-  "generatedAt": "2026-12-02T00:50:11.077Z",
+  "generatedAt": "2026-12-02T14:54:25.024Z",
   "days": 30,
-  "count": 617,
+  "count": 624,
   "articles": [
+    {
+      "source": "What Hi-Fi?",
+      "title": "Hi-fi beginner? These Elac speakers are some of the cheapest standmounters we recommend – and won five Awards in a row",
+      "url": "https://www.whathifi.com/speakers/hi-fi-speakers/elac-debut-b52-deal-december-2026",
+      "publishedAt": "2026-12-02T14:25:38.000Z",
+      "author": "Daniel Furn",
+      "description": "Superb starter hi-fi speakers, still at their Cyber Monday price",
+      "image": "https://cdn.mos.cms.futurecdn.net/TzbQsDg9bgcYEWUxvXstDe-1920-80.jpg",
+      "category": "喇叭",
+      "articleType": "新聞"
+    },
+    {
+      "source": "What Hi-Fi?",
+      "title": "The physical media resurgence continues! Blu-rays are returning to this major retailer two years after it stopped selling them",
+      "url": "https://www.whathifi.com/tv-home-cinema/blu-ray-players/the-physical-media-resurgence-continues-blu-rays-are-returning-to-this-major-retailer-two-years-after-it-stopped-selling-them",
+      "publishedAt": "2026-12-02T14:04:56.000Z",
+      "author": "Joe Svetlik",
+      "description": "You'll find them in \"most\" of its stores",
+      "image": "https://cdn.mos.cms.futurecdn.net/SFbpsXuq2qYsjhjpJCgoV8-2165-80.jpg",
+      "category": "其他音訊",
+      "articleType": "其他"
+    },
+    {
+      "source": "TechRadar",
+      "title": "'The current visuals are great. They just need to finalize porting old UI to the new one': Microsoft is set to revamp Windows 11 desktop, but users would rather jarring old menus were modernized",
+      "url": "https://www.techradar.com/computing/windows/windows-11-is-rumored-to-get-a-fresh-coat-of-paint-for-the-desktop-and-big-search-overhaul-is-now-imminent",
+      "publishedAt": "2026-12-02T13:57:32.000Z",
+      "author": "Darren Allan",
+      "description": "'Streamlined' search revamp is coming next week, and a new look for the desktop is rumored for 2027.",
+      "image": "https://cdn.mos.cms.futurecdn.net/vUENLgpmE9SAJMUqFSigSF-2000-80.jpg",
+      "category": "其他音訊",
+      "articleType": "其他"
+    },
+    {
+      "source": "Tom's Guide",
+      "title": "I just got my Spotify Wrapped 2026 — here’s what I predicted vs. what showed up, and the stats I’m most shocked by",
+      "url": "https://www.tomsguide.com/entertainment/music-streaming/spotify-wrapped-2026-what-i-predicted-and-what-i-got",
+      "publishedAt": "2026-12-02T13:21:35.000Z",
+      "author": "Nikita Achanta",
+      "description": "Another year of surprises",
+      "image": "https://cdn.mos.cms.futurecdn.net/JqsWvxvpkqAaohmWXdNYzm-2000-80.jpg",
+      "category": "串流播放器",
+      "articleType": "其他"
+    },
+    {
+      "source": "Tom's Guide",
+      "title": "Spotify Wrapped 2026 not showing up? Try this quick fix right now",
+      "url": "https://www.tomsguide.com/entertainment/music-streaming/spotify-wrapped-2026-not-showing-up-try-this-quick-fix-right-now",
+      "publishedAt": "2026-12-02T13:09:42.000Z",
+      "author": "Erin Bashford",
+      "description": "How to see your Spotify Wrapped in 1... 2...",
+      "image": "https://cdn.mos.cms.futurecdn.net/DHXPkjue8EjHPH44eybr5X-2000-80.jpg",
+      "category": "串流播放器",
+      "articleType": "其他"
+    },
+    {
+      "source": "The Verge",
+      "title": "Spotify Wrapped 2026 tells you how musically promiscuous you are",
+      "url": "https://www.theverge.com/entertainment/1048520/spotify-wrapped-2026",
+      "publishedAt": "2026-12-02T13:00:00.000Z",
+      "author": "Terrence O'Brien",
+      "description": "Listening Age has also returned.",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Spotify_26W_PR_Summary_Share.jpg?quality=90&strip=all&crop=0%2C3.4677214751943%2C100%2C93.064557049611&w=1200",
+      "category": "其他音訊",
+      "articleType": "其他"
+    },
+    {
+      "source": "Engadget",
+      "title": "Spotify Wrapped 2026 will reveal an 'Audio Twin' that shares your musical tastes - Engadget",
+      "url": "https://www.engadget.com/2333246/spotify-wrapped-2026-will-reveal-an-audio-twin-that-shares-your-musical-tastes/",
+      "publishedAt": "2026-12-02T13:00:00.000Z",
+      "author": "Steve Dent",
+      "description": "Spotify Wrapped has arrived on schedule to help you reflect on the music you listened to in 2026.",
+      "image": "https://www.engadget.com/img/gallery/spotify-wrapped-2026-will-reveal-an-audio-twin-that-shares-your-musical-tastes/l-intro-1796204036.jpg",
+      "category": "其他音訊",
+      "articleType": "其他"
+    },
+    {
+      "source": "TechRadar",
+      "title": "Can't find your Spotify Wrapped 2026? These tried-and-tested fixes to help it to show up",
+      "url": "https://www.techradar.com/audio/spotify/spotify-wrapped-2026-not-working-try-these-3-fixes-to-help-it-show-up",
+      "publishedAt": "2026-12-02T13:00:00.000Z",
+      "author": "Mark Wilson",
+      "description": "Spotify Wrapped 2026 is rolling out now, but what if you can't see your recap? Try these potential fixes to help you join the party.",
+      "image": "https://cdn.mos.cms.futurecdn.net/z8roqBoyBfedvkhv4ZryzT-2000-80.jpg",
+      "category": "其他音訊",
+      "articleType": "評測"
+    },
+    {
+      "source": "TechRadar",
+      "title": "My 5 favorite Spotify Wrapped 2026 features in this year's recap — from Time Machine to Sound Status",
+      "url": "https://www.techradar.com/audio/spotify/spotify-wrapped-2026-is-live-heres-how-to-find-it-and-my-5-favorite-new-features",
+      "publishedAt": "2026-12-02T13:00:00.000Z",
+      "author": "David Nield",
+      "description": "Spotify users, you now have the opportunity to look back on the year that was, and remember what you listened to.",
+      "image": "https://cdn.mos.cms.futurecdn.net/TdCLwWkepvudMpMuAnF8Jj-2560-80.jpg",
+      "category": "其他音訊",
+      "articleType": "其他"
+    },
+    {
+      "source": "Tom's Guide",
+      "title": "Spotify Wrapped 2026 just dropped — here’s where to find yours",
+      "url": "https://www.tomsguide.com/entertainment/music-streaming/spotify-wrapped-2026-just-dropped-heres-where-to-find-yours-and-how-to-make-it-appear-if-its-missing",
+      "publishedAt": "2026-12-02T12:41:57.000Z",
+      "author": "Kaycee Hill",
+      "description": "Spotify Wrapped 2026 is officially here. Find out where to view your personalized listening stats right now, plus quick fixes if it is missing from your app.",
+      "image": "https://cdn.mos.cms.futurecdn.net/GWSDVNBnqyh77QHSc6zEMd-2000-80.jpg",
+      "category": "串流播放器",
+      "articleType": "其他"
+    },
+    {
+      "source": "TechRadar",
+      "title": "IKEA introduces its new Kulturell Bluetooth speaker that 'flows like a sound wave' and 'has something from the 1970s'",
+      "url": "https://www.techradar.com/audio/wireless-bluetooth-speakers/sound-wave-question-mark-or-fishing-hook-the-new-ikea-kulturell-bluetooth-speaker-comes-with-a-distinctive-shape-and-spotify-tap-support",
+      "publishedAt": "2026-12-02T11:36:26.000Z",
+      "author": "David Nield",
+      "description": "IKEA has a new Bluetooth speaker for your consideration, designed in partnership with Johanna Jelinek.",
+      "image": "https://cdn.mos.cms.futurecdn.net/jqpdxsh8Y8nSxdfpwV4fem-2000-80.jpg",
+      "category": "喇叭",
+      "articleType": "其他"
+    },
+    {
+      "source": "TechRadar",
+      "title": "How much would you pay for open-back, audiophile-grade headphones? Grado wants to make sure it's covered every price",
+      "url": "https://www.techradar.com/audio/headphones/our-favorite-open-back-headphone-maker-just-added-to-its-budget-line-well-depending-on-how-you-define-budget-with-a-rare-mid-range-set-of-on-ears",
+      "publishedAt": "2026-12-02T11:30:00.000Z",
+      "author": "Tom Bedford",
+      "description": "Meet the Grado Signature S350, sitting in the massive gap between the audiophile brand's budget pick and its mid-range option.",
+      "image": "https://cdn.mos.cms.futurecdn.net/cnzxBKF6USXtUZxYqCnCV8-1451-80.jpg",
+      "category": "耳機",
+      "articleType": "其他"
+    },
+    {
+      "source": "Tom's Guide",
+      "title": "When is Spotify Wrapped 2026? Everything we know and when to expect your results",
+      "url": "https://www.tomsguide.com/entertainment/music-streaming/when-is-spotify-wrapped-2026-everything-we-know-and-when-to-expect-your-results",
+      "publishedAt": "2026-12-02T11:11:25.000Z",
+      "author": "Jeff Parsons",
+      "description": "Get ready for your Spotify retrospective",
+      "image": "https://cdn.mos.cms.futurecdn.net/L4JXRRDrGg6AjcFQZcLv3V-2000-80.jpg",
+      "category": "串流播放器",
+      "articleType": "其他"
+    },
+    {
+      "source": "What Hi-Fi?",
+      "title": "Upgrading your separates? Growing your vinyl and CD collections? What’s your 2027 hi-fi resolution?",
+      "url": "https://www.whathifi.com/hi-fi/upgrading-your-separates-growing-your-vinyl-and-cd-collections-whats-your-2027-hi-fi-resolution",
+      "publishedAt": "2026-12-02T10:55:09.000Z",
+      "author": "Alastair Stevenson",
+      "description": "Our editor’s is to stop listening to Baby Metal during high-end demos…",
+      "image": "https://cdn.mos.cms.futurecdn.net/jmNtn34MpnkpvdC5mRikzK-1920-80.jpg",
+      "category": "黑膠／唱盤",
+      "articleType": "其他"
+    },
+    {
+      "source": "What Hi-Fi?",
+      "title": "Pro-Ject's colourful muaic systems are designed to take the hassle out of separates hi-fi",
+      "url": "https://www.whathifi.com/hi-fi/pro-jects-colourful-music-systems-are-designed-to-take-the-hassle-out-of-separates-hi-fi",
+      "publishedAt": "2026-12-02T10:47:16.000Z",
+      "author": "Harry McKerrell",
+      "description": "One traditional, one wireless",
+      "image": "https://cdn.mos.cms.futurecdn.net/fRzFADbaGAuA8Md9iPKjfF-2560-80.png",
+      "category": "其他音訊",
+      "articleType": "其他"
+    },
+    {
+      "source": "What Hi-Fi?",
+      "title": "I thought Cyber Monday was over - but these 9 hi-fi and home cinema deals are still live",
+      "url": "https://www.whathifi.com/headphones/cyber-monday-2026-deals-still-live",
+      "publishedAt": "2026-12-02T10:14:17.000Z",
+      "author": "Daniel Furn",
+      "description": "All the best expert-approved deals still live",
+      "image": "https://cdn.mos.cms.futurecdn.net/Jn4KRfgUzkBeewNvGTuqfc-2560-80.jpg",
+      "category": "耳機",
+      "articleType": "其他"
+    },
+    {
+      "source": "SoundGuys",
+      "title": "3 earbuds I'd buy instead of the AirPods Pro 3",
+      "url": "https://www.soundguys.com/airpods-pro-3-alternatives-167115/",
+      "publishedAt": "2026-12-02T10:00:19.000Z",
+      "author": "Dave Carr",
+      "description": "Here are three AirPods Pro 3 alternatives I'd buy instead, whether you're looking to save money or get more out of your new earbuds.",
+      "image": "https://www.soundguys.com/wp-content/uploads/2026/11/3-AirPods-Pro-3-alternatives-2-scaled.jpeg",
+      "category": "耳機",
+      "articleType": "新聞"
+    },
     {
       "source": "Tom's Guide",
       "title": "Samsung Galaxy S27 Ultra shown off on video — and it looks a lot like the iPhone 18 Pro Max",
@@ -474,17 +661,6 @@
       "description": "Save $90 on the Skullcandy Crusher 720 headphones on Amazon. Get sensory bass, THX Spatial Audio, and 65-hour battery at a new low.",
       "image": "https://www.soundguys.com/wp-content/uploads/2026/11/Skullcandy-Crusher-720-Featured-2.jpg",
       "category": "耳機",
-      "articleType": "其他"
-    },
-    {
-      "source": "The Verge",
-      "title": "Apple Music Replay 2026 arrives with a look at your entire listening history",
-      "url": "https://www.theverge.com/tech/1046601/apple-music-replay-2026-all-time",
-      "publishedAt": "2026-11-30T16:02:48.000Z",
-      "author": "Emma Roth",
-      "description": "The yearly recaps have begun.",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/apple-music-all-time.jpg?quality=90&strip=all&crop=0%2C3.4824111300451%2C100%2C93.03517773991&w=1200",
-      "category": "其他音訊",
       "articleType": "其他"
     },
     {
@@ -3595,8 +3771,8 @@
       "url": "https://www.whathifi.com/streaming-entertainment/how-to-watch-australia-vs-england-t20i-series-2026",
       "publishedAt": "2026-11-20T20:00:00.000Z",
       "author": "Krishi Chowdhary",
-      "description": "England look to wrap up the series after back-to-back thrashings of Australia",
-      "image": "https://cdn.mos.cms.futurecdn.net/hxDGC4EnBBwnTUT8LMebYc-2560-80.jpg",
+      "description": "England have proved too strong for Australia's second-string side",
+      "image": "https://cdn.mos.cms.futurecdn.net/j7KrCUEFdmDPdqdgPKSRaA-2560-80.jpg",
       "category": "串流播放器",
       "articleType": "其他"
     },
@@ -6689,105 +6865,6 @@
       "description": "The Sony WH-1000XM6 flagship ANC headphones just dropped 18% off RRP, bringing premium sound and strong noise canceling for less.",
       "image": "https://www.soundguys.com/wp-content/uploads/2025/05/sony-wh-1000xm6-hero.jpg",
       "category": "耳機",
-      "articleType": "其他"
-    },
-    {
-      "source": "Tom's Guide",
-      "title": "Jimmy Fallon thinks these headphones that turn into a speaker are legendary, and he’s not far off",
-      "url": "https://www.tomsguide.com/audio/tdm-neo-review",
-      "publishedAt": "2026-11-02T14:47:22.000Z",
-      "author": "",
-      "description": "Twisting along to the music",
-      "image": "https://cdn.mos.cms.futurecdn.net/DyBi3oUk6QM3eYtKwXGj3A-1920-80.jpg",
-      "category": "耳機",
-      "articleType": "評測"
-    },
-    {
-      "source": "TechRadar",
-      "title": "The new and improved version of my favorite Bose headphones just fell to a record-low price",
-      "url": "https://www.techradar.com/audio/headphones/the-new-and-four-star-rated-bose-quietcomfort-headphones-are-already-down-to-a-record-low-price-ahead-of-black-friday",
-      "publishedAt": "2026-11-02T14:47:20.000Z",
-      "author": "James Pickard",
-      "description": "With the QuietComfort Headphones (2nd Gen) on the way, Bose has just discounted several of its older models at Amazon, but which ones are actually worth buying?",
-      "image": "https://cdn.mos.cms.futurecdn.net/rVQCU3eksMz2b5SsP28qBN-2500-80.jpg",
-      "category": "耳機",
-      "articleType": "其他"
-    },
-    {
-      "source": "BGR",
-      "title": "5 Major Audio Brands You Might Not Realize Are Owned By American Companies - BGR",
-      "url": "https://www.bgr.com/2293665/major-audio-brands-owned-by-american-companies/",
-      "publishedAt": "2026-11-02T14:17:00.000Z",
-      "author": "Asad Kashif",
-      "description": "Popular audio brands like Bose, Klipsch, and Schiit are owned by U.S.-based entities, but the complicated ownership structures might not make it as evident.",
-      "image": "https://www.bgr.com/img/gallery/5-major-audio-brands-you-might-not-realize-are-owned-by-american-companies/l-intro-1792617490.jpg",
-      "category": "其他音訊",
-      "articleType": "其他"
-    },
-    {
-      "source": "TechRadar",
-      "title": "Spotify is reportedly pushing ahead with its AI remixing feature in early 2027 — but some users are labelling it as 'horrible' and 'gross'",
-      "url": "https://www.techradar.com/audio/spotify/who-wants-this-spotifys-ai-powered-remix-and-covers-feature-is-tipped-for-a-february-launch-but-it-could-cost-you-usd5-extra-and-users-arent-happy",
-      "publishedAt": "2026-11-02T12:45:01.000Z",
-      "author": "David Nield",
-      "description": "Spotify wants to plug more AI tools into your Premium subscription, but you're going to have to pay extra for them.",
-      "image": "https://cdn.mos.cms.futurecdn.net/vdFBZfBeD5GsGZtvKZfhPA-2560-80.jpg",
-      "category": "其他音訊",
-      "articleType": "新聞"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "These elegant high-end floorstanders impressed us with their sophisticated and unfussy performance",
-      "url": "https://www.whathifi.com/speakers/hi-fi-speakers/sonus-faber-olympica-g3-iii",
-      "publishedAt": "2026-11-02T12:42:52.000Z",
-      "author": "",
-      "description": "Sonus Faber’s Olympica G3 III are elegant high-end floorstanders that prove capable and unfussy in use.",
-      "image": "https://cdn.mos.cms.futurecdn.net/rrzfhz4ESnPaEYF9GKfGQR-2560-80.jpg",
-      "category": "喇叭",
-      "articleType": "其他"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "This device lets you flick through your digital music collection like it's vinyl on a shelf",
-      "url": "https://www.whathifi.com/streaming-entertainment/music-streaming/this-device-lets-you-flick-through-your-digital-music-collection-like-its-vinyl-on-a-shelf",
-      "publishedAt": "2026-11-02T12:17:24.000Z",
-      "author": "Joe Svetlik",
-      "description": "Album art without the storage headaches",
-      "image": "https://cdn.mos.cms.futurecdn.net/itLLsaVEN82XW4QDEJxvvd-820-80.jpg",
-      "category": "黑膠／唱盤",
-      "articleType": "其他"
-    },
-    {
-      "source": "BGR",
-      "title": "Beats 360 Vs. AirPods Max: Which Over-Ear Apple Headphones Should You Pick? - BGR",
-      "url": "https://www.bgr.com/2300088/beats-360-vs-airpods-max-which-best-headphones/",
-      "publishedAt": "2026-11-02T11:47:00.000Z",
-      "author": "Connor Jewiss",
-      "description": "The Beats 360 and the AirPods Max 2 are Apple's latest over-ear offerings. While the 360 is considerably cheaper, it also offers weaker ANC and sound quality.",
-      "image": "https://www.bgr.com/img/gallery/beats-360-vs-airpods-max-which-over-ear-apple-headphones-should-you-pick/l-intro-1792754765.jpg",
-      "category": "耳機",
-      "articleType": "其他"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "How to watch Paris Masters 2026: live stream ATP 1000 Tennis for free from anywhere",
-      "url": "https://www.whathifi.com/streaming-entertainment/how-to-watch-paris-masters-2026",
-      "publishedAt": "2026-11-02T09:14:29.000Z",
-      "author": "Krishi Chowdhary",
-      "description": "Sinner's absence opens the door for new contenders as the race to Turin heats up",
-      "image": "https://cdn.mos.cms.futurecdn.net/7jPMiTDJ9dUYQStdxgKGdb-2560-80.jpg",
-      "category": "串流播放器",
-      "articleType": "其他"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "Retro-inspired JBL speakers, Musical Fidelity’s new CD player, an 8th Gen iPad Mini and more",
-      "url": "https://www.whathifi.com/av/retro-inspired-jbl-speakers-musical-fidelitys-new-cd-player-an-8th-gen-ipad-mini-with-a-sonic-surprise-and-more",
-      "publishedAt": "2026-11-02T07:00:00.000Z",
-      "author": "Andy Madden",
-      "description": "All the key happenings in the worlds of hi-fi and home cinema",
-      "image": "https://cdn.mos.cms.futurecdn.net/FPSSMUxAjAHKvxArCi4PJ6-1920-80.jpg",
-      "category": "喇叭",
       "articleType": "其他"
     }
   ]
