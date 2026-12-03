@@ -1,8 +1,41 @@
 {
-  "generatedAt": "2026-12-02T18:06:46.132Z",
+  "generatedAt": "2026-12-03T00:52:14.657Z",
   "days": 30,
-  "count": 622,
+  "count": 623,
   "articles": [
+    {
+      "source": "SoundGuys",
+      "title": "This TOZO HT3 deal gets you noise canceling headphones under $35",
+      "url": "https://www.soundguys.com/tozo-ht3-deal-167224/",
+      "publishedAt": "2026-12-02T19:17:40.000Z",
+      "author": "Matt Horne",
+      "description": "The TOZO HT3 noise canceling headphones are $16 off on Amazon, bringing adaptive ANC and a 90-hour battery down to $33.96.",
+      "image": "https://www.soundguys.com/wp-content/uploads/2026/12/TOZO-HT3-Featured-1.jpg",
+      "category": "耳機",
+      "articleType": "其他"
+    },
+    {
+      "source": "The Verge",
+      "title": "This big and bold Bose Bluetooth speaker is $120 off right now",
+      "url": "https://www.theverge.com/gadgets/1048776/bose-soundlink-max-lego-fortnite-battle-bus-deal-sale",
+      "publishedAt": "2026-12-02T18:52:33.000Z",
+      "author": "Brad Bourque",
+      "description": "Take big Bose sound to go.",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/bose-soundlink-max-roundup.png?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "category": "喇叭",
+      "articleType": "其他"
+    },
+    {
+      "source": "Engadget",
+      "title": "Sony has integrated newfangled Walkman tech into its latest external DAC - Engadget",
+      "url": "https://www.engadget.com/2333839/sony-has-integrated-newfangled-walkman-tech-into-its-latest-external-dac/",
+      "publishedAt": "2026-12-02T18:26:13.000Z",
+      "author": "Lawrence Bonk",
+      "description": "The device has a 3.5mm headphone jack and a gold-plated USB-C plug.",
+      "image": "https://www.engadget.com/img/gallery/sony-has-integrated-newfangled-walkman-tech-into-its-latest-external-dac/l-intro-1796235920.jpg",
+      "category": "耳機",
+      "articleType": "其他"
+    },
     {
       "source": "What Hi-Fi?",
       "title": "From MiniDisc to vinyl to CD – What Hi-Fi? readers argue the case for their favourite physical music format",
@@ -320,17 +353,6 @@
       "description": "The Exposure CDAC clocks in at £4700",
       "image": "https://cdn.mos.cms.futurecdn.net/tTgAGxg7mwHHS5Zc4XyeCR-1602-80.jpg",
       "category": "DAC／擴大機",
-      "articleType": "其他"
-    },
-    {
-      "source": "The Verge",
-      "title": "Mercedes-Benz is partnering with Meta to better integrate smart glasses with your car",
-      "url": "https://www.theverge.com/tech/1048085/meta-mercedes-benz-partnership-ai-glasses-audio-integration",
-      "publishedAt": "2026-12-01T15:58:17.000Z",
-      "author": "Andrew Liszewski",
-      "description": "Meta’s smart glasses and Mercedes-Benz’s vehicles will soon play nice together.",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/merc.jpg?quality=90&strip=all&crop=0,10.75214828329,100,78.49570343342",
-      "category": "其他音訊",
       "articleType": "其他"
     },
     {
@@ -2535,17 +2557,6 @@
     },
     {
       "source": "TechRadar",
-      "title": "Forget Bluetooth: Bose's cheap Noise Cancelling Wired Earbuds wowed me for excellent ANC without the fuss",
-      "url": "https://www.techradar.com/audio/headphones/forget-bluetooth-i-tried-boses-noise-cancelling-wired-earbuds-and-theyre-the-easiest-cheapest-route-to-class-leading-noise-cancellation-in-2026",
-      "publishedAt": "2026-11-25T14:00:00.000Z",
-      "author": "Becky Scarrott",
-      "description": "Are they discounted for Black Friday? No — here's why I don't care",
-      "image": "https://cdn.mos.cms.futurecdn.net/83yaKSzzAevF5fkkQaEggi-2560-80.jpg",
-      "category": "耳機",
-      "articleType": "其他"
-    },
-    {
-      "source": "TechRadar",
       "title": "Bose vs Sony vs Sennheiser tested: I compared the latest wireless headphones for audio quality, noise cancellation and comfort — there’s a clear winner for me",
       "url": "https://www.techradar.com/audio/wireless-headphones/i-compared-the-sony-wh-1000xm6-bose-quietcomfort-ultra-headphones-2-and-sennheiser-momentum-5-after-hours-of-testing-this-is-the-pair-id-spend-my-money-on",
       "publishedAt": "2026-11-25T14:00:00.000Z",
@@ -2554,6 +2565,17 @@
       "image": "https://cdn.mos.cms.futurecdn.net/fv7nUByqLbutqsyt3pUvba-2560-80.jpg",
       "category": "耳機",
       "articleType": "評測"
+    },
+    {
+      "source": "TechRadar",
+      "title": "Forget Bluetooth: Bose's cheap Noise Cancelling Wired Earbuds wowed me for excellent ANC without the fuss",
+      "url": "https://www.techradar.com/audio/headphones/forget-bluetooth-i-tried-boses-noise-cancelling-wired-earbuds-and-theyre-the-easiest-cheapest-route-to-class-leading-noise-cancellation-in-2026",
+      "publishedAt": "2026-11-25T14:00:00.000Z",
+      "author": "Becky Scarrott",
+      "description": "Are they discounted for Black Friday? No — here's why I don't care",
+      "image": "https://cdn.mos.cms.futurecdn.net/83yaKSzzAevF5fkkQaEggi-2560-80.jpg",
+      "category": "耳機",
+      "articleType": "其他"
     },
     {
       "source": "What Hi-Fi?",
@@ -6832,17 +6854,6 @@
       "description": "The audio market is vast, but if you want a pair of Skullcandy headphones with a reasonable price tag, we've got you covered.",
       "image": "https://www.bgr.com/img/gallery/4-affordable-skullcandy-headphones-you-should-try/l-intro-1793213441.jpg",
       "category": "耳機",
-      "articleType": "其他"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "We have Rega's new budget turntable, a premium CD player and a nifty Dolby Atmos soundbar system in our test rooms this month",
-      "url": "https://www.whathifi.com/av/we-have-regas-new-budget-turntable-a-premium-cd-player-and-a-nifty-dolby-atmos-soundbar-system-in-our-test-rooms-this-month",
-      "publishedAt": "2026-11-02T18:13:09.000Z",
-      "author": "Kashfia Kabir",
-      "description": "A glimpse at the latest hi-fi and home cinema products that we're currently reviewing",
-      "image": "https://cdn.mos.cms.futurecdn.net/gZszFNiae4F3joRqsqQ3hm-1920-80.png",
-      "category": "Soundbar",
       "articleType": "其他"
     }
   ]
