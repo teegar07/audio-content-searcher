@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-03T19:21:36.235Z",
+  "generatedAt": "2026-12-03T20:04:29.011Z",
   "days": 30,
-  "count": 621,
+  "count": 620,
   "articles": [
     {
       "source": "SoundGuys",
@@ -6822,17 +6822,6 @@
       "image": "https://cdn.mos.cms.futurecdn.net/42QQuHQt849Kj3gUiAkAfm-356-80.jpg",
       "category": "其他音訊",
       "articleType": "新聞"
-    },
-    {
-      "source": "TechRadar",
-      "title": "Wharfedale Denton 1S review: further proof that usually, a truly great set of passive stereo speakers can only be outdone by a set from the very same company…",
-      "url": "https://www.techradar.com/audio/speakers/wharfedale-denton-1s-review",
-      "publishedAt": "2026-11-03T20:00:00.000Z",
-      "author": "",
-      "description": "Once again, Wharfedale is its own tribute act…",
-      "image": "https://cdn.mos.cms.futurecdn.net/XKRAzXiuaB29rABfKzLk8f-2560-80.jpg",
-      "category": "喇叭",
-      "articleType": "評測"
     }
   ]
 }
