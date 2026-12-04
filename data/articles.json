@@ -1,8 +1,30 @@
 {
-  "generatedAt": "2026-12-04T11:02:56.042Z",
+  "generatedAt": "2026-12-04T11:31:55.033Z",
   "days": 30,
-  "count": 624,
+  "count": 625,
   "articles": [
+    {
+      "source": "What Hi-Fi?",
+      "title": "Every way to listen to the GTA VI soundtrack away from your gaming set-up",
+      "url": "https://www.whathifi.com/streaming-entertainment/music-streaming/every-way-to-listen-to-the-gta-vi-soundtrack-away-from-your-gaming-set-up",
+      "publishedAt": "2026-12-04T11:15:54.000Z",
+      "author": "Robyn Quick",
+      "description": "Experience the sounds of Vice City however you want",
+      "image": "https://cdn.mos.cms.futurecdn.net/LsEYVEaTGUcnvZrTTH4GVV-2560-80.jpg",
+      "category": "串流播放器",
+      "articleType": "其他"
+    },
+    {
+      "source": "TechRadar",
+      "title": "Beauty and a Beat: if you’re looking for cheap wired earbuds this Christmas, Justin Bieber would love you to wait just two days",
+      "url": "https://www.techradar.com/audio/earbuds-airpods/even-justin-bieber-is-cashing-in-on-the-wired-earbuds-trend-meet-the-usd25-skylrk-wired-frog-in-ear-buds-with-built-in-leds",
+      "publishedAt": "2026-12-04T11:03:39.000Z",
+      "author": "Tom Bedford",
+      "description": "Not the viral AI frog buds, but frog earbuds all the same: meet Justin Bieber’s new SKYLRK wired in-ears, coming for $25 — just in time for Christmas",
+      "image": "https://cdn.mos.cms.futurecdn.net/4XTfec9yJVUa2Z6DCCVJvC-614-80.jpg",
+      "category": "耳機",
+      "articleType": "其他"
+    },
     {
       "source": "Tom's Guide",
       "title": "Yoto Player 4th Gen review: All the right refinements for a first-class kids' audio player",
@@ -2777,17 +2799,6 @@
     },
     {
       "source": "TechRadar",
-      "title": "Bose vs Sony vs Sennheiser tested: I compared the latest wireless headphones for audio quality, noise cancellation and comfort — there’s a clear winner for me",
-      "url": "https://www.techradar.com/audio/wireless-headphones/i-compared-the-sony-wh-1000xm6-bose-quietcomfort-ultra-headphones-2-and-sennheiser-momentum-5-after-hours-of-testing-this-is-the-pair-id-spend-my-money-on",
-      "publishedAt": "2026-11-25T14:00:00.000Z",
-      "author": "Harry Padoan",
-      "description": "I pitted three exceptional pairs of wireless headphones against one another, with Sony, Bose, and Sennheiser all vying for supremacy.",
-      "image": "https://cdn.mos.cms.futurecdn.net/fv7nUByqLbutqsyt3pUvba-2560-80.jpg",
-      "category": "耳機",
-      "articleType": "評測"
-    },
-    {
-      "source": "TechRadar",
       "title": "Forget Bluetooth: Bose's cheap Noise Cancelling Wired Earbuds wowed me for excellent ANC without the fuss",
       "url": "https://www.techradar.com/audio/headphones/forget-bluetooth-i-tried-boses-noise-cancelling-wired-earbuds-and-theyre-the-easiest-cheapest-route-to-class-leading-noise-cancellation-in-2026",
       "publishedAt": "2026-11-25T14:00:00.000Z",
@@ -2796,6 +2807,17 @@
       "image": "https://cdn.mos.cms.futurecdn.net/83yaKSzzAevF5fkkQaEggi-2560-80.jpg",
       "category": "耳機",
       "articleType": "其他"
+    },
+    {
+      "source": "TechRadar",
+      "title": "Bose vs Sony vs Sennheiser tested: I compared the latest wireless headphones for audio quality, noise cancellation and comfort — there’s a clear winner for me",
+      "url": "https://www.techradar.com/audio/wireless-headphones/i-compared-the-sony-wh-1000xm6-bose-quietcomfort-ultra-headphones-2-and-sennheiser-momentum-5-after-hours-of-testing-this-is-the-pair-id-spend-my-money-on",
+      "publishedAt": "2026-11-25T14:00:00.000Z",
+      "author": "Harry Padoan",
+      "description": "I pitted three exceptional pairs of wireless headphones against one another, with Sony, Bose, and Sennheiser all vying for supremacy.",
+      "image": "https://cdn.mos.cms.futurecdn.net/fv7nUByqLbutqsyt3pUvba-2560-80.jpg",
+      "category": "耳機",
+      "articleType": "評測"
     },
     {
       "source": "What Hi-Fi?",
@@ -6855,17 +6877,6 @@
       "image": "https://cdn.mos.cms.futurecdn.net/gmdF4qZFXQieKNvh8T56Tm-2560-80.jpg",
       "category": "喇叭",
       "articleType": "其他"
-    },
-    {
-      "source": "TechRadar",
-      "title": "Sony's new $6,000 hi-res audio Walkman has already been totally overshadowed by a mystery 'new, yet original' release",
-      "url": "https://www.techradar.com/audio/portable-media-players/sony-launches-two-new-elite-walkman-devices-then-teases-a-retro-inspired-third-walkman-adjacent-release-which-im-far-more-excited-about",
-      "publishedAt": "2026-11-04T11:13:21.000Z",
-      "author": "Tom Bedford",
-      "description": "The Sony Walkman NW-WM1ZM3 and NW-WM1AM3 both offer premium audio experiences, but it's an upcoming third product that's stealing everyone's attention.",
-      "image": "https://cdn.mos.cms.futurecdn.net/42QQuHQt849Kj3gUiAkAfm-356-80.jpg",
-      "category": "其他音訊",
-      "articleType": "新聞"
     }
   ]
 }
