@@ -1,8 +1,52 @@
 {
-  "generatedAt": "2026-12-03T22:05:37.169Z",
+  "generatedAt": "2026-12-04T10:37:04.263Z",
   "days": 30,
-  "count": 620,
+  "count": 624,
   "articles": [
+    {
+      "source": "Tom's Guide",
+      "title": "Yoto Player 4th Gen review: All the right refinements for a first-class kids' audio player",
+      "url": "https://www.tomsguide.com/audio/speakers/yoto-player-4th-gen-review-all-the-right-refinements-for-a-first-class-kids-audio-player",
+      "publishedAt": "2026-12-04T10:30:00.000Z",
+      "author": "",
+      "description": "The best screen-free kids audio player just got better",
+      "image": "https://cdn.mos.cms.futurecdn.net/PzwTd73SqTgQCPHtyc7bj4-2560-80.jpg",
+      "category": "喇叭",
+      "articleType": "評測"
+    },
+    {
+      "source": "TechRadar",
+      "title": "Rayman Legends Retold composer shares how he decided which parts of the score to update, says he was ‘thinking that the music would be quirky like usual Rayman’ but the audio director wanted ‘darker’ — ‘I really wasn’t expecting that’",
+      "url": "https://www.techradar.com/gaming/rayman-legends-retold-composer-reveals-the-inspiration-for-ubisofts-remake-and-how-the-audio-director-wanted-something-darker-i-was-thinking-that-the-music-would-be-quirky-like-usual-rayman",
+      "publishedAt": "2026-12-04T10:00:00.000Z",
+      "author": "Demi Williams",
+      "description": "Rayman Legends Retold composer Grant Kirkhope has shared how he found inspiration for Ubisoft's upcoming remake.",
+      "image": "https://cdn.mos.cms.futurecdn.net/DSwkGiPCsec9VHuQdv8w5c-2560-80.jpg",
+      "category": "其他音訊",
+      "articleType": "其他"
+    },
+    {
+      "source": "What Hi-Fi?",
+      "title": "Clearaudio Compact Phono review",
+      "url": "https://www.whathifi.com/hi-fi/phono-preamps/clearaudio-compact-phono",
+      "publishedAt": "2026-12-04T09:00:00.000Z",
+      "author": "",
+      "description": "Compact in name and nature",
+      "image": "https://cdn.mos.cms.futurecdn.net/j2aSormqKTtBot5M85PwBj-1920-80.jpg",
+      "category": "黑膠／唱盤",
+      "articleType": "評測"
+    },
+    {
+      "source": "TechRadar",
+      "title": "Mercedes is bringing AI glasses into the driving experience, but not every state is on board",
+      "url": "https://www.techradar.com/vehicle-tech/car-infotainment/people-dont-always-want-their-phone-calls-coming-through-every-speaker-mercedes-teams-up-with-meta-to-bring-ai-smart-glasses-into-its-cars",
+      "publishedAt": "2026-12-03T22:30:00.000Z",
+      "author": "Leon Poultney",
+      "description": "Mercedes-Benz will roll out a Meta integration to its MB.OS system",
+      "image": "https://cdn.mos.cms.futurecdn.net/ZP7xd2dN9SgAyttwHeNS8Z-1920-80.jpg",
+      "category": "喇叭",
+      "articleType": "其他"
+    },
     {
       "source": "SoundGuys",
       "title": "Shokz OpenFit 2 open-ear earbuds get a 22% discount on Amazon",
@@ -192,11 +236,11 @@
     },
     {
       "source": "What Hi-Fi?",
-      "title": "Forget Black Friday – Sony’s award-winning WH-1000XM4C over-ear headphones just dropped to under AU$300",
+      "title": "The Sony WH-1000XM4C are ‘musical, comfortable and have solid ANC’ — and they’re now below AU$300",
       "url": "https://www.whathifi.com/headphones/wireless-headphones/forget-black-friday-sonys-award-winning-wh-1000xm4c-over-ear-headphones-just-dropped-to-under-aud300",
       "publishedAt": "2026-12-03T04:02:36.000Z",
       "author": "Max Langridge",
-      "description": "These 5-star cans are a perfect and practical Christmas gift for music lovers of all kinds",
+      "description": "These Award-winning, 5-star cans are a perfect and practical Christmas gift for music lovers of all kinds",
       "image": "https://cdn.mos.cms.futurecdn.net/XpMLNsSY8A45H4f84wdd59-1920-80.jpg",
       "category": "耳機",
       "articleType": "其他"
