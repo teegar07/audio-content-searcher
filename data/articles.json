@@ -1,8 +1,162 @@
 {
-  "generatedAt": "2026-12-04T11:31:55.033Z",
+  "generatedAt": "2026-12-05T00:37:34.305Z",
   "days": 30,
-  "count": 625,
+  "count": 627,
   "articles": [
+    {
+      "source": "BGR",
+      "title": "5 Headphones Under $50 That Make Great Holiday Gifts - BGR",
+      "url": "https://www.bgr.com/2336955/headphones-under-50-holiday-gifts/",
+      "publishedAt": "2026-12-04T23:47:00.000Z",
+      "author": "Jonathan Sayers",
+      "description": "Even someone who owns expensive headphones can find uses for a spare pair, and there are some surprisingly good options that cost less than $50.",
+      "image": "https://www.bgr.com/img/gallery/5-headphones-under-50-that-make-great-holiday-gifts/l-intro-1796426498.jpg",
+      "category": "耳機",
+      "articleType": "其他"
+    },
+    {
+      "source": "Engadget",
+      "title": "YouTube is cutting off AI music from subscription revenue - Engadget",
+      "url": "https://www.engadget.com/2336963/youtube-is-cutting-off-ai-music-from-subscription-revenue/",
+      "publishedAt": "2026-12-04T23:38:51.000Z",
+      "author": "Ian Carlos Campbell",
+      "description": "YouTube isn't banning AI music, but it is taking a step down that path.",
+      "image": "https://www.engadget.com/img/gallery/youtube-is-cutting-off-ai-music-from-subscription-revenue/l-intro-1796426973.jpg",
+      "category": "其他音訊",
+      "articleType": "其他"
+    },
+    {
+      "source": "BGR",
+      "title": "HomePod Mini 2 Review: A Great Smart Speaker Held Back By A Software Update - BGR",
+      "url": "https://www.bgr.com/2336876/homepod-mini-2-review/",
+      "publishedAt": "2026-12-04T22:04:09.000Z",
+      "author": "Connor Jewiss",
+      "description": "Apple's HomePod mini 2 isn't much of an upgrade over the original right now, but the new model will be much more compelling when Siri AI finally arrives.",
+      "image": "https://www.bgr.com/img/gallery/homepod-mini-2-review-a-great-smart-speaker-held-back-by-a-software-update/l-intro-1796421653.jpg",
+      "category": "喇叭",
+      "articleType": "評測"
+    },
+    {
+      "source": "What Hi-Fi?",
+      "title": "\"It’s the stuff you always dreamed of owning\" – looking back at this 30-year-old Bang & Olufsen CD design that remains a hi-fi icon today",
+      "url": "https://www.whathifi.com/hi-fi/cd-players/its-the-stuff-you-always-dreamed-of-owning-looking-back-at-this-30-year-old-bang-and-olufsen-cd-design-that-remains-a-hi-fi-icon-today",
+      "publishedAt": "2026-12-04T17:57:37.000Z",
+      "author": "Kashfia Kabir",
+      "description": "The Beosound 9000 CD changer launched in 1996, but it looks just as futuristic and cutting-edge today",
+      "image": "https://cdn.mos.cms.futurecdn.net/RzoFMKDHET3xPwPSSfFvfi-1920-80.png",
+      "category": "其他音訊",
+      "articleType": "新聞"
+    },
+    {
+      "source": "The Verge",
+      "title": "Apple’s latest entry-level AirPods are on sale for just $99 today",
+      "url": "https://www.theverge.com/gadgets/1050460/apple-airpods-5-earbuds-cyber-week-2026-deal-sale",
+      "publishedAt": "2026-12-04T17:53:03.000Z",
+      "author": "Brandon Widder",
+      "description": "Let’s just hope swipe controls aren’t your thing.",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/268737_AirPods_5_AKrales_0125.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "category": "耳機",
+      "articleType": "其他"
+    },
+    {
+      "source": "What Hi-Fi?",
+      "title": "Our experts pick the best deals on five-star stereo speakers, Award-winning systems and easy-to-use turntables",
+      "url": "https://www.whathifi.com/av/deals-of-the-week-4-december-2026",
+      "publishedAt": "2026-12-04T16:18:16.000Z",
+      "author": "Daniel Furn",
+      "description": "A great week for hi-fi fans",
+      "image": "https://cdn.mos.cms.futurecdn.net/zLzwNhkcCE34cidXPUTYrf-1920-80.jpg",
+      "category": "喇叭",
+      "articleType": "其他"
+    },
+    {
+      "source": "BGR",
+      "title": "What Causes That Annoying Crackling Sound On Your AirPods? - BGR",
+      "url": "https://www.bgr.com/2331720/what-crackling-sound-ruining-airpods/",
+      "publishedAt": "2026-12-04T16:17:00.000Z",
+      "author": "Asad Kashif",
+      "description": "Since their debut in 2019, AirPods Pro earbuds have been plagued by an annoying crackling sound. The culprit is usually the Active Noise Cancellation feature.",
+      "image": "https://www.bgr.com/img/gallery/what-causes-that-annoying-crackling-sound-on-your-airpods/l-intro-1796078832.jpg",
+      "category": "耳機",
+      "articleType": "新聞"
+    },
+    {
+      "source": "What Hi-Fi?",
+      "title": "Wondering what 2027 will bring? Dual has just shared a sneak peek of an upcoming phono stage",
+      "url": "https://www.whathifi.com/hi-fi/phono-preamps/wondering-what-2027-will-bring-dual-has-just-shared-a-sneak-peek-of-an-upcoming-phono-stage",
+      "publishedAt": "2026-12-04T16:09:59.000Z",
+      "author": "Ioan Hazell",
+      "description": "The CP 707 is expected to go on sale in the first half of the year",
+      "image": "https://cdn.mos.cms.futurecdn.net/VvjYsak3ee9jPjEZMpg43n-2126-80.jpg",
+      "category": "黑膠／唱盤",
+      "articleType": "其他"
+    },
+    {
+      "source": "Tom's Guide",
+      "title": "These audiophile headphones are the only pair you'll ever need — provided you have the cash",
+      "url": "https://www.tomsguide.com/audio/over-ear-headphones/hedd-audio-heddphone-dx-review",
+      "publishedAt": "2026-12-04T15:46:22.000Z",
+      "author": "",
+      "description": "The HEDDphone DX offer tons of bass and smooth sound, but you’ll need deep pockets.",
+      "image": "https://cdn.mos.cms.futurecdn.net/TrjYyCPVUajuuUAaXsMH9D-1920-80.jpg",
+      "category": "耳機",
+      "articleType": "評測"
+    },
+    {
+      "source": "What Hi-Fi?",
+      "title": "Strange Timez: this Gorillaz-themed cassette boombox has a CB mic for singing over the top",
+      "url": "https://www.whathifi.com/hi-fi/portable-music-players/strange-timez-this-gorillaz-themed-cassette-boombox-has-a-cb-mic-for-singing-over-the-top",
+      "publishedAt": "2026-12-04T15:00:00.000Z",
+      "author": "Joe Svetlik",
+      "description": "It also comes with a copy of the band’s debut album on cassette",
+      "image": "https://cdn.mos.cms.futurecdn.net/bLEVWG7VWHr96ET2mMCTaR-1765-80.jpg",
+      "category": "其他音訊",
+      "articleType": "新聞"
+    },
+    {
+      "source": "TechRadar",
+      "title": "We Are Rewind and Gorillaz team up and go retro with the GB-001-GZ cassette boombox — and it comes with a CB-style mic",
+      "url": "https://www.techradar.com/audio/portable-media-players/limited-edition-gorillaz-cassette-boombox-lands-to-mark-bands-debut-geep-inspired-we-are-rewind-tape-player-packs-cb-style-mic-and-the-2001-album",
+      "publishedAt": "2026-12-04T15:00:00.000Z",
+      "author": "David Nield",
+      "description": "Celebrate the 25th anniversary of the debut Gorillaz album with this rather striking cassette boombox.",
+      "image": "https://cdn.mos.cms.futurecdn.net/ZcgdGYZBikRa9ukkHLTtem-2000-80.jpg",
+      "category": "其他音訊",
+      "articleType": "新聞"
+    },
+    {
+      "source": "What Hi-Fi?",
+      "title": "After floorstanding speakers? This five-star Q Acoustics pair is the best value deal available right now",
+      "url": "https://www.whathifi.com/speakers/hi-fi-speakers/qacoustics-3050i-deal-december-2026",
+      "publishedAt": "2026-12-04T13:59:15.000Z",
+      "author": "Daniel Furn",
+      "description": "This still-live Cyber Monday deal gets you the 3050i for nearly half price",
+      "image": "https://cdn.mos.cms.futurecdn.net/zUSp93BpQmgWacNaVE67ei-790-80.jpg",
+      "category": "喇叭",
+      "articleType": "其他"
+    },
+    {
+      "source": "What Hi-Fi?",
+      "title": "These powered bookshelf speakers feature HDMI and Bluetooth for a competitive price",
+      "url": "https://www.whathifi.com/speakers/hi-fi-speakers/these-powered-bookshelf-speakers-feature-hdmi-and-bluetooth-for-a-competitive-price",
+      "publishedAt": "2026-12-04T13:36:00.000Z",
+      "author": "Ioan Hazell",
+      "description": "The Fluance Ri71 are available for £399 / $500",
+      "image": "https://cdn.mos.cms.futurecdn.net/EtLpFAUFsvjJxmoNAcKWp-2560-80.jpg",
+      "category": "喇叭",
+      "articleType": "其他"
+    },
+    {
+      "source": "What Hi-Fi?",
+      "title": "James T. Russell, the father of the CD, has died aged 95",
+      "url": "https://www.whathifi.com/hi-fi/cd-players/james-t-russell-the-father-of-the-cd-has-died-aged-95",
+      "publishedAt": "2026-12-04T11:51:03.000Z",
+      "author": "Joe Svetlik",
+      "description": "The US physicist whose innovations paved the way for CD and DVD technology died peacefully at home",
+      "image": "https://cdn.mos.cms.futurecdn.net/qACQA9mwbJfHshnu4jaFV-1182-80.jpg",
+      "category": "其他音訊",
+      "articleType": "其他"
+    },
     {
       "source": "What Hi-Fi?",
       "title": "Every way to listen to the GTA VI soundtrack away from your gaming set-up",
@@ -5245,7 +5399,7 @@
       "url": "https://www.whathifi.com/streaming-entertainment/how-to-watch-im-a-celebrity-get-me-out-of-here-2026-free",
       "publishedAt": "2026-11-15T15:00:00.000Z",
       "author": "Krishi Chowdhary",
-      "description": "Mariella becomes Sharky's new deputy as Jack Skipper is voted out",
+      "description": "Mariella Forsythe and Claire Sweeney become the latest celebrities to leave",
       "image": "https://cdn.mos.cms.futurecdn.net/wW3sVBxVFun3TTDRBhE4jR-830-80.jpg",
       "category": "串流播放器",
       "articleType": "其他"
@@ -6744,138 +6898,6 @@
       "description": "According to Call of Duty: Modern Warfare 4 composer Jason Graves, this is the first time a Modern Warfare multiplayer mode has received a full score.",
       "image": "https://cdn.mos.cms.futurecdn.net/sjUdKgSpXB5TBkD9xuZyGo-2560-80.png",
       "category": "其他音訊",
-      "articleType": "其他"
-    },
-    {
-      "source": "SoundGuys",
-      "title": "Lossless Bluetooth just got a lot closer, but your current earbuds won't get it",
-      "url": "https://www.soundguys.com/lossless-bluetooth-just-got-a-lot-closer-but-your-current-earbuds-wont-get-it-165896/",
-      "publishedAt": "2026-11-04T23:09:30.000Z",
-      "author": "Adam Birney",
-      "description": "Bluetooth HDT is official, paving the way for standardized lossless Bluetooth audio in 2027. Here’s what it means.",
-      "image": "https://www.soundguys.com/wp-content/uploads/2025/07/Bose-QuietComfort-Ultra-Earbuds-2nd-Gen_32-scaled.jpg",
-      "category": "耳機",
-      "articleType": "其他"
-    },
-    {
-      "source": "BGR",
-      "title": "Sony Is Expanding A Beloved Retro Audio Brand Even Further - BGR",
-      "url": "https://www.bgr.com/2306971/sony-walkman-new-retro-audio-gadgets-price-release-date/",
-      "publishedAt": "2026-11-04T20:17:00.000Z",
-      "author": "Nichols deCourville",
-      "description": "The Walkman has come a long way since the '70s. Sony's new models are ultra-premium, and its next announcement could lean even further into nostalgia.",
-      "image": "https://www.bgr.com/img/gallery/sony-is-expanding-a-beloved-retro-audio-brand-even-further/l-intro-1793819333.jpg",
-      "category": "其他音訊",
-      "articleType": "新聞"
-    },
-    {
-      "source": "TechRadar",
-      "title": "I love Leak's heritage looks and make no mistake, in some ways this modern network music player is a lion hiding in sheep's clothing, it just needs a touch more dynamic potency",
-      "url": "https://www.techradar.com/audio/audio-streaming/leak-trustream-may-look-like-a-1960s-radio-but-its-thoroughly-modern-and-gifted-network-music-player-albeit-one-that-sounds-a-tad-toothy-at-the-top",
-      "publishedAt": "2026-11-04T20:00:00.000Z",
-      "author": "",
-      "description": "For the TruStream, Leak has hidden a whole lot of cutting-edge digital audio functionality in what looks like a piece of audio equipment launched in the 60s",
-      "image": "https://cdn.mos.cms.futurecdn.net/ZL4Tru3YjXVK2E8QzeGPqW-2560-80.jpg",
-      "category": "串流播放器",
-      "articleType": "新聞"
-    },
-    {
-      "source": "Tom's Guide",
-      "title": "Bose just launched a huge Amazon holiday sale — save up to 53% on headphones, earbuds and speakers",
-      "url": "https://www.tomsguide.com/audio/11-best-bose-holiday-deals-on-amazon-save-up-to-53-percent-on-best-selling-headphones-earbuds-and-speakers",
-      "publishedAt": "2026-11-04T17:53:35.000Z",
-      "author": "Olivia Halevy",
-      "description": "Amazon is knocking up to 53% off Bose speakers and headphones ahead of Black Friday. Check out my favorite picks from the sale.",
-      "image": "https://cdn.mos.cms.futurecdn.net/ufg7vA4cVQQ5qaK6d7SrrJ-2000-80.jpg",
-      "category": "耳機",
-      "articleType": "新聞"
-    },
-    {
-      "source": "BGR",
-      "title": "5 Disadvantages Of Switching From AirPods To Samsung Galaxy Buds - BGR",
-      "url": "https://www.bgr.com/2295427/disadvantage-switching-airpods-to-samsung-galaxy-buds/",
-      "publishedAt": "2026-11-04T17:17:00.000Z",
-      "author": "Nichols deCourville",
-      "description": "Switching from AirPods to Galaxy Buds may mean losing Apple’s auto-switching, Find My tracking, longer ANC battery life, and heart rate tracking.",
-      "image": "https://www.bgr.com/img/gallery/5-disadvantages-of-switching-from-airpods-to-samsung-galaxy-buds/l-intro-1792771824.jpg",
-      "category": "耳機",
-      "articleType": "其他"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "I'm a deals writer – here are the Award winners I'm watching this Black Friday",
-      "url": "https://www.whathifi.com/seasonal-sales/im-a-deals-writer-here-are-the-award-winners-im-watching-this-black-friday",
-      "publishedAt": "2026-11-04T16:49:06.000Z",
-      "author": "Daniel Furn",
-      "description": "The What Hi-Fi? Award winners I'm keeping an eye on for a Black Friday bargain",
-      "image": "https://cdn.mos.cms.futurecdn.net/XEy8WDzS5wCEPLsvxcrAJf-1920-80.jpg",
-      "category": "其他音訊",
-      "articleType": "其他"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "“Buying into 4K Blu-ray is a no-brainer”: 10 years ago, we said that physical media beats streaming, and we stand by it",
-      "url": "https://www.whathifi.com/streaming-entertainment/buying-into-4k-blu-ray-is-a-no-brainer-10-years-ago-we-said-that-physical-media-beats-streaming-and-we-stand-by-it",
-      "publishedAt": "2026-11-04T15:27:21.000Z",
-      "author": "Robyn Quick",
-      "description": "A nostalgic look back at a new era for home cinema",
-      "image": "https://cdn.mos.cms.futurecdn.net/sTcHF56dqzSJw22qWPajbe-961-80.png",
-      "category": "串流播放器",
-      "articleType": "其他"
-    },
-    {
-      "source": "SoundGuys",
-      "title": "JLab Go Air Pop Plus deal brings budget earbuds to $24.99",
-      "url": "https://www.soundguys.com/jlab-go-air-pop-plus-deal-165869/",
-      "publishedAt": "2026-11-04T14:55:51.000Z",
-      "author": "Matt Horne",
-      "description": "These JLab Go Air Pop Plus earbuds are 22% off on Amazon, with up to 9 hours per charge and Bluetooth multipoint support.",
-      "image": "https://www.soundguys.com/wp-content/uploads/2022/05/jlab-go-air-pop-one-bud-out-scaled.jpg",
-      "category": "耳機",
-      "articleType": "其他"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "KEF dominates the speaker systems category in the What Hi-Fi? Awards 2026",
-      "url": "https://www.whathifi.com/hi-fi/stereo-systems/kef-dominates-the-speaker-systems-category-in-the-what-hi-fi-awards-2026",
-      "publishedAt": "2026-11-04T14:32:00.000Z",
-      "author": "Ketan Bharadia",
-      "description": "All-in-one systems used to be something of a sonic compromise – not any more",
-      "image": "https://cdn.mos.cms.futurecdn.net/M49D2otXe8eRivbyTVHjjA-2560-80.jpg",
-      "category": "喇叭",
-      "articleType": "其他"
-    },
-    {
-      "source": "BGR",
-      "title": "2 Controversial Privacy Features Are Now In Beta For The Latest Apple Watches - Should You Worry? - BGR",
-      "url": "https://www.bgr.com/2306371/apple-watch-controversial-new-feature-audio-intelligence/",
-      "publishedAt": "2026-11-04T14:10:01.000Z",
-      "author": "José Adorno",
-      "description": "Apple is testing out two controversial new features that sound like they could be a privacy nightmare, but is there really cause for concern?",
-      "image": "https://www.bgr.com/img/gallery/2-controversial-privacy-features-are-now-in-beta-for-the-latest-apple-watches-should-you-worry/l-intro-1793801272.jpg",
-      "category": "其他音訊",
-      "articleType": "其他"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "Sony's newest 4K Blu-ray player could be leaving some markets – and it may be your last chance to buy in the UK",
-      "url": "https://www.whathifi.com/tv-home-cinema/blu-ray-players/sonys-newest-4k-blu-ray-player-could-be-leaving-some-markets-and-it-may-be-your-last-chance-to-buy-in-the-uk",
-      "publishedAt": "2026-11-04T13:59:03.000Z",
-      "author": "Robyn Quick",
-      "description": "Another nail in the coffin?",
-      "image": "https://cdn.mos.cms.futurecdn.net/96D2YtDGLqYBCdcJbRVj9J-1067-80.jpg",
-      "category": "其他音訊",
-      "articleType": "其他"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "Separates too costly? This Award-winning active speaker has excellent connectivity and insightful sound – and it's £150 off",
-      "url": "https://www.whathifi.com/speakers/separates-too-costly-this-award-winning-active-speaker-has-excellent-connectivity-and-insightful-sound-and-its-gbp150-off",
-      "publishedAt": "2026-11-04T12:44:03.000Z",
-      "author": "Daniel Furn",
-      "description": "This Fyne Audio speaker lives up to its brand name",
-      "image": "https://cdn.mos.cms.futurecdn.net/gmdF4qZFXQieKNvh8T56Tm-2560-80.jpg",
-      "category": "喇叭",
       "articleType": "其他"
     }
   ]
