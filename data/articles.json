@@ -1,8 +1,96 @@
 {
-  "generatedAt": "2026-12-05T04:11:31.193Z",
+  "generatedAt": "2026-12-05T23:51:25.720Z",
   "days": 30,
-  "count": 627,
+  "count": 615,
   "articles": [
+    {
+      "source": "BGR",
+      "title": "Which Bluetooth Speakers Are Equivalent To The Anker Soundcore Mini? - BGR",
+      "url": "https://www.bgr.com/2330080/bluetooth-speakers-equivalent-to-anker-soundcore-mini/",
+      "publishedAt": "2026-12-05T20:17:00.000Z",
+      "author": "Michael Bizzaco",
+      "description": "If you want an alternative to the Anker Soundcore Mini, these Bluetooth speakers offer comparable features, sound quality, and portability.",
+      "image": "https://www.bgr.com/img/gallery/which-bluetooth-speakers-are-equivalent-to-the-anker-soundcore-mini/l-intro-1795894874.jpg",
+      "category": "喇叭",
+      "articleType": "其他"
+    },
+    {
+      "source": "Engadget",
+      "title": "What you should look for when buying workout headphones - Engadget",
+      "url": "https://www.engadget.com/2331684/workout-headphones-buying-guide/",
+      "publishedAt": "2026-12-05T19:00:00.000Z",
+      "author": "Jackson Chen",
+      "description": "AirPods may not be the most secure choice for your daily run.",
+      "image": "https://www.engadget.com/img/gallery/what-you-should-look-for-when-buying-workout-headphones/l-intro-1795901655.jpg",
+      "category": "耳機",
+      "articleType": "其他"
+    },
+    {
+      "source": "TechRadar",
+      "title": "‘The audio director wanted Rayman to be more of a teenager than a kid for this game’ — Rayman Legends Retold composer explains how he made the remake’s score ‘mature’ while capturing the ‘spirit’ of the original",
+      "url": "https://www.techradar.com/gaming/rayman-legends-retold-composer-says-he-tried-to-retain-the-spirit-of-the-original-score-but-also-tried-to-make-it-more-mature-the-audio-director-wanted-rayman-to-be-more-of-a-teenager-than-a-kid-for-this-game",
+      "publishedAt": "2026-12-05T14:00:00.000Z",
+      "author": "Demi Williams",
+      "description": "Rayman Legends Retold composer Grant Kirkhope has explained how he modernized the remake's soundtrack while keeping the \"spirit\" of the original game.",
+      "image": "https://cdn.mos.cms.futurecdn.net/VWDLMmUwVjUW9pn996sQ6c-2560-80.jpg",
+      "category": "其他音訊",
+      "articleType": "其他"
+    },
+    {
+      "source": "TechRadar",
+      "title": "JBL Cove M1 review: refined looks, but this speaker still loves a snappy and energetic bassline",
+      "url": "https://www.techradar.com/audio/wireless-bluetooth-speakers/jbls-cove-m1-is-a-demure-looking-multi-room-smart-speaker-but-dont-let-it-fool-you-it-still-brings-that-jbl-bass",
+      "publishedAt": "2026-12-05T12:00:00.000Z",
+      "author": "",
+      "description": "The JBL Cove M1 sees the boombox brand ditch its loud designs and flashy logos and set sights on the mutli-room home listening market",
+      "image": "https://cdn.mos.cms.futurecdn.net/Kv6RtsyfnkwcvuHLKxbUi4-2560-80.jpg",
+      "category": "喇叭",
+      "articleType": "評測"
+    },
+    {
+      "source": "TechRadar",
+      "title": "‘The brand of horror we’re exploring here is very psychological’ — The Division 2 Echoes of Central Park composer explains how he channeled the tone of the DLC in the soundtrack and ‘fear as a motivating force’",
+      "url": "https://www.techradar.com/gaming/the-division-2-echoes-of-central-park-composer-explains-how-he-balanced-the-grounded-tactical-action-of-the-division-with-a-degree-of-psychological-horror-and-mystery-i-wanted-there-to-be-a-persistent-sense-of-uncertainty-in-the-music",
+      "publishedAt": "2026-12-05T11:00:00.000Z",
+      "author": "Demi Williams",
+      "description": "The Division 2: Echoes of Central Park composer has explained how he implemented and explored horror within the game's existing \"grounded, tactical action.\"",
+      "image": "https://cdn.mos.cms.futurecdn.net/mJaKFahLFWXVHJVbP5nAZb-1920-80.jpg",
+      "category": "其他音訊",
+      "articleType": "其他"
+    },
+    {
+      "source": "BGR",
+      "title": "The Common Mistake That's Wearing Out Your Headphones Faster - BGR",
+      "url": "https://www.bgr.com/2333252/common-mistake-cause-headphones-break-faster/",
+      "publishedAt": "2026-12-05T10:17:00.000Z",
+      "author": "Phaedra Corrente",
+      "description": "Wired headphones come in all sorts of styles, sizes, and price ranges, but they do all share one noteworthy vulnerability: cable damage.",
+      "image": "https://www.bgr.com/img/gallery/the-common-mistake-thats-wearing-out-your-headphones-faster/l-intro-1796204404.jpg",
+      "category": "耳機",
+      "articleType": "其他"
+    },
+    {
+      "source": "What Hi-Fi?",
+      "title": "Is the iPhone Duo better than a Pro for music and movies? I spent 6 weeks finding out",
+      "url": "https://www.whathifi.com/smartphones-tablets/apple-iphone-duo",
+      "publishedAt": "2026-12-05T08:00:00.000Z",
+      "author": "",
+      "description": "The perfect phone for portable movie fans?",
+      "image": "https://cdn.mos.cms.futurecdn.net/aZPWUJviBnnBcrg4B4LgpB-1920-80.jpg",
+      "category": "其他音訊",
+      "articleType": "其他"
+    },
+    {
+      "source": "Tom's Guide",
+      "title": "I've been testing the new Xiaomi Clip earbuds for 2 months and I finally have a verdict on the budget open earbuds",
+      "url": "https://www.tomsguide.com/audio/earbuds/xiaomi-clip-review",
+      "publishedAt": "2026-12-05T05:15:00.000Z",
+      "author": "",
+      "description": "A few pros and a lot of cons",
+      "image": "https://cdn.mos.cms.futurecdn.net/rvzcHGcGZRzkLMJHDoDDok-1920-80.jpg",
+      "category": "耳機",
+      "articleType": "評測"
+    },
     {
       "source": "BGR",
       "title": "5 Headphones Under $50 That Make Great Holiday Gifts - BGR",
@@ -46,17 +134,6 @@
       "image": "https://cdn.mos.cms.futurecdn.net/RzoFMKDHET3xPwPSSfFvfi-1920-80.png",
       "category": "其他音訊",
       "articleType": "新聞"
-    },
-    {
-      "source": "The Verge",
-      "title": "Apple’s latest entry-level AirPods are on sale for just $99 today",
-      "url": "https://www.theverge.com/gadgets/1050460/apple-airpods-5-earbuds-cyber-week-2026-deal-sale",
-      "publishedAt": "2026-12-04T17:53:03.000Z",
-      "author": "Brandon Widder",
-      "description": "Let’s just hope swipe controls aren’t your thing.",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/268737_AirPods_5_AKrales_0125.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-      "category": "耳機",
-      "articleType": "其他"
     },
     {
       "source": "What Hi-Fi?",
@@ -444,17 +521,6 @@
       "articleType": "其他"
     },
     {
-      "source": "Engadget",
-      "title": "Sony has integrated newfangled Walkman tech into its latest external DAC - Engadget",
-      "url": "https://www.engadget.com/2333839/sony-has-integrated-newfangled-walkman-tech-into-its-latest-external-dac/",
-      "publishedAt": "2026-12-02T18:26:13.000Z",
-      "author": "Lawrence Bonk",
-      "description": "The device has a 3.5mm headphone jack and a gold-plated USB-C plug.",
-      "image": "https://www.engadget.com/img/gallery/sony-has-integrated-newfangled-walkman-tech-into-its-latest-external-dac/l-intro-1796235920.jpg",
-      "category": "耳機",
-      "articleType": "其他"
-    },
-    {
       "source": "What Hi-Fi?",
       "title": "From MiniDisc to vinyl to CD – What Hi-Fi? readers argue the case for their favourite physical music format",
       "url": "https://www.whathifi.com/hi-fi/while-cds-are-great-if-im-going-to-actually-break-out-physical-media-it-is-records-what-hi-fi-readers-argue-the-case-for-their-favourite-physical-music-format",
@@ -573,17 +639,6 @@
       "description": "How to see your Spotify Wrapped in 1... 2...",
       "image": "https://cdn.mos.cms.futurecdn.net/DHXPkjue8EjHPH44eybr5X-2000-80.jpg",
       "category": "串流播放器",
-      "articleType": "其他"
-    },
-    {
-      "source": "Engadget",
-      "title": "Spotify Wrapped 2026 will reveal an 'Audio Twin' that shares your musical tastes - Engadget",
-      "url": "https://www.engadget.com/2333246/spotify-wrapped-2026-will-reveal-an-audio-twin-that-shares-your-musical-tastes/",
-      "publishedAt": "2026-12-02T13:00:00.000Z",
-      "author": "Steve Dent",
-      "description": "Spotify Wrapped has arrived on schedule to help you reflect on the music you listened to in 2026.",
-      "image": "https://www.engadget.com/img/gallery/spotify-wrapped-2026-will-reveal-an-audio-twin-that-shares-your-musical-tastes/l-intro-1796204036.jpg",
-      "category": "其他音訊",
       "articleType": "其他"
     },
     {
@@ -2953,17 +3008,6 @@
     },
     {
       "source": "TechRadar",
-      "title": "Bose vs Sony vs Sennheiser tested: I compared the latest wireless headphones for audio quality, noise cancellation and comfort — there’s a clear winner for me",
-      "url": "https://www.techradar.com/audio/wireless-headphones/i-compared-the-sony-wh-1000xm6-bose-quietcomfort-ultra-headphones-2-and-sennheiser-momentum-5-after-hours-of-testing-this-is-the-pair-id-spend-my-money-on",
-      "publishedAt": "2026-11-25T14:00:00.000Z",
-      "author": "Harry Padoan",
-      "description": "I pitted three exceptional pairs of wireless headphones against one another, with Sony, Bose, and Sennheiser all vying for supremacy.",
-      "image": "https://cdn.mos.cms.futurecdn.net/fv7nUByqLbutqsyt3pUvba-2560-80.jpg",
-      "category": "耳機",
-      "articleType": "評測"
-    },
-    {
-      "source": "TechRadar",
       "title": "Forget Bluetooth: Bose's cheap Noise Cancelling Wired Earbuds wowed me for excellent ANC without the fuss",
       "url": "https://www.techradar.com/audio/headphones/forget-bluetooth-i-tried-boses-noise-cancelling-wired-earbuds-and-theyre-the-easiest-cheapest-route-to-class-leading-noise-cancellation-in-2026",
       "publishedAt": "2026-11-25T14:00:00.000Z",
@@ -2972,6 +3016,17 @@
       "image": "https://cdn.mos.cms.futurecdn.net/83yaKSzzAevF5fkkQaEggi-2560-80.jpg",
       "category": "耳機",
       "articleType": "其他"
+    },
+    {
+      "source": "TechRadar",
+      "title": "Bose vs Sony vs Sennheiser tested: I compared the latest wireless headphones for audio quality, noise cancellation and comfort — there’s a clear winner for me",
+      "url": "https://www.techradar.com/audio/wireless-headphones/i-compared-the-sony-wh-1000xm6-bose-quietcomfort-ultra-headphones-2-and-sennheiser-momentum-5-after-hours-of-testing-this-is-the-pair-id-spend-my-money-on",
+      "publishedAt": "2026-11-25T14:00:00.000Z",
+      "author": "Harry Padoan",
+      "description": "I pitted three exceptional pairs of wireless headphones against one another, with Sony, Bose, and Sennheiser all vying for supremacy.",
+      "image": "https://cdn.mos.cms.futurecdn.net/fv7nUByqLbutqsyt3pUvba-2560-80.jpg",
+      "category": "耳機",
+      "articleType": "評測"
     },
     {
       "source": "What Hi-Fi?",
@@ -3478,17 +3533,6 @@
       "image": "https://cdn.mos.cms.futurecdn.net/DZN4hKzZt6FfwbhJi4nGFH-1920-80.jpg",
       "category": "喇叭",
       "articleType": "其他"
-    },
-    {
-      "source": "TechRadar",
-      "title": "Apple Black Friday deals live: cheap AirTags, AirPods Pro 3, iPad 11-in, Apple Watch 12, iPhone Air & more",
-      "url": "https://www.techradar.com/live/news/apple-black-friday-deals-2026-november-24",
-      "publishedAt": "2026-11-24T11:35:02.000Z",
-      "author": "Matt Bolton",
-      "description": "All the big Black Friday Apple sales in one place, including record-low AirPods prices, great cheap iPad deals, MacBook discounts and more",
-      "image": "https://cdn.mos.cms.futurecdn.net/BFvzt5wRmEUo6UdEiunZtM-1920-80.png",
-      "category": "耳機",
-      "articleType": "新聞"
     },
     {
       "source": "SoundGuys",
@@ -5399,7 +5443,7 @@
       "url": "https://www.whathifi.com/streaming-entertainment/how-to-watch-im-a-celebrity-get-me-out-of-here-2026-free",
       "publishedAt": "2026-11-15T15:00:00.000Z",
       "author": "Krishi Chowdhary",
-      "description": "Mariella Forsythe and Claire Sweeney become the latest celebrities to leave",
+      "description": "Another double elimination leaves just five celebrities competing for the jungle crown",
       "image": "https://cdn.mos.cms.futurecdn.net/wW3sVBxVFun3TTDRBhE4jR-830-80.jpg",
       "category": "串流播放器",
       "articleType": "其他"
@@ -6723,182 +6767,6 @@
       "image": "https://www.soundguys.com/wp-content/uploads/2026/11/apple-homepod-mini-2-on-table-scaled.jpg",
       "category": "喇叭",
       "articleType": "評測"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "Our audio experts pick out 2026 Award-winning hi-fi in the early Black Friday sales",
-      "url": "https://www.whathifi.com/speakers/our-audio-experts-pick-out-2026-award-winning-hi-fi-in-the-early-black-friday-sales-top-systems-separates-and-more",
-      "publishedAt": "2026-11-05T16:38:02.000Z",
-      "author": "Daniel Furn",
-      "description": "Award-winning products, Black Friday prices",
-      "image": "https://cdn.mos.cms.futurecdn.net/sGs8M9gDpesTCo4SQyyfDK-1920-80.jpg",
-      "category": "喇叭",
-      "articleType": "其他"
-    },
-    {
-      "source": "SoundGuys",
-      "title": "Sony brought back its original Walkman headphones, but they don't work with Walkmans",
-      "url": "https://www.soundguys.com/sony-mdr-3r-headphones-walkman-compatibility-165719/",
-      "publishedAt": "2026-11-05T16:00:24.000Z",
-      "author": "Dave Carr",
-      "description": "Sony's new MDR-3R headphones revive the original Walkman design, but Sony confirms they won't work with its modern Walkman players.",
-      "image": "https://www.soundguys.com/wp-content/uploads/2026/11/SG_Sony-MDR-3R-USB-C-08.jpg",
-      "category": "耳機",
-      "articleType": "新聞"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "Sony revives its classic 1979 Walkman headphones for modern listeners – with a surprisingly affordable price",
-      "url": "https://www.whathifi.com/headphones/wired-headphones/sony-revives-its-classic-1979-walkman-headphones-for-modern-listeners-with-a-surprisingly-affordable-price",
-      "publishedAt": "2026-11-05T16:00:00.000Z",
-      "author": "Kashfia Kabir",
-      "description": "The new MDR-3R wired on-ears have the same design as the originals, now with a USB-C connection",
-      "image": "https://cdn.mos.cms.futurecdn.net/8BBHntaq7oMXKKhJ333Dme-2560-80.jpg",
-      "category": "耳機",
-      "articleType": "其他"
-    },
-    {
-      "source": "TechRadar",
-      "title": "Want to recreate Max’s fight with Vecna using Kate Bush and a Walkman? Plug in Sony’s MDR-3R wired headphones to look just like the 1979 setup — and yes, there’s a Stranger Things edition",
-      "url": "https://www.techradar.com/audio/headphones/sony-wants-to-take-you-back-to-1979-with-its-newtro-updated-mdr-3-wired-headphones-built-to-match-the-original-walkman-and-theres-even-a-stranger-things-edition",
-      "publishedAt": "2026-11-05T16:00:00.000Z",
-      "author": "Becky Scarrott",
-      "description": "Friends don't lie, and I'm telling you these look exactly like the 1979 set",
-      "image": "https://cdn.mos.cms.futurecdn.net/pAPUYHWoyPA6PgZ8TUrebS-1874-80.png",
-      "category": "耳機",
-      "articleType": "其他"
-    },
-    {
-      "source": "Tom's Guide",
-      "title": "Sony is reviving Stranger Things ‘80s retro hype with new wired headphones — and it’s something you might recognize",
-      "url": "https://www.tomsguide.com/audio/sony-is-reviving-the-stranger-things-80s-retro-hype-one-more-time-with-a-wired-audio-release-and-its-something-you-might-recognize",
-      "publishedAt": "2026-11-05T16:00:00.000Z",
-      "author": "Ashley Thieme",
-      "description": "Grab your Walkman and press play on Kate Bush",
-      "image": "https://cdn.mos.cms.futurecdn.net/kfTGVFtrnct9eS5ZRd8oMG-2560-80.jpg",
-      "category": "耳機",
-      "articleType": "新聞"
-    },
-    {
-      "source": "Tom's Guide",
-      "title": "My new favorite LED light bulb doesn't just change colors, it can also play music — and it's 32% off right now",
-      "url": "https://www.tomsguide.com/home/smart-home/my-new-favorite-led-light-bulb-doesnt-just-change-colors-it-can-also-play-music-and-its-32-percent-off-right-now",
-      "publishedAt": "2026-11-05T15:59:26.000Z",
-      "author": "John Velasco",
-      "description": "It's no gimmick, too",
-      "image": "https://cdn.mos.cms.futurecdn.net/9xsULqpYwPeiChjjtxntrd-2000-80.jpg",
-      "category": "其他音訊",
-      "articleType": "其他"
-    },
-    {
-      "source": "BGR",
-      "title": "This Obscure Headphone Brand Is Owned By Rapper 50 Cent - BGR",
-      "url": "https://www.bgr.com/2302355/headphone-brand-owned-by-rapper-50-cent/",
-      "publishedAt": "2026-11-05T15:47:00.000Z",
-      "author": "Ethan Stinson",
-      "description": "50 Cent’s SMS Audio, founded in 2011, sells earbuds, Street by 50 headphones, and KidzSafe products via G-Unit Brands, but it’s more style than sound.",
-      "image": "https://www.bgr.com/img/gallery/this-obscure-headphone-brand-is-owned-by-rapper-50-cent/l-intro-1793373336.jpg",
-      "category": "耳機",
-      "articleType": "其他"
-    },
-    {
-      "source": "SoundGuys",
-      "title": "Amazon cuts $50 off the TCL S45H Dolby Atmos sound bar",
-      "url": "https://www.soundguys.com/tcl-s45h-2-0-sound-bar-deal-165880/",
-      "publishedAt": "2026-11-05T15:36:33.000Z",
-      "author": "Matt Horne",
-      "description": "This TCL sound bar is 38% off its $129.99 RRP, bringing Dolby Atmos and DTS Virtual:X to a budget TV audio upgrade.",
-      "image": "https://www.soundguys.com/wp-content/uploads/2026/11/TCL-S45H-2.0-Sound-Bar-Press-Image-2.jpg",
-      "category": "其他音訊",
-      "articleType": "其他"
-    },
-    {
-      "source": "SoundGuys",
-      "title": "Nothing Ear deal cuts $40 off these ANC wireless earbuds",
-      "url": "https://www.soundguys.com/nothing-ear-deal-165908/",
-      "publishedAt": "2026-11-05T15:03:43.000Z",
-      "author": "Matt Horne",
-      "description": "Nothing Ear earbuds are back to their all-time low on Amazon at $69, with ANC, LDAC, LHDC, and a standout transparent design.",
-      "image": "https://www.soundguys.com/wp-content/uploads/2021/07/Nothing-Ear-1-in-hand-2-scaled.jpg",
-      "category": "耳機",
-      "articleType": "其他"
-    },
-    {
-      "source": "TechRadar",
-      "title": "Bluetooth 7 gets a massive speed boost that brings hi-res audio and better battery life to your wireless earbuds and headphones",
-      "url": "https://www.techradar.com/audio/bluetooth-7-will-bring-a-major-hi-res-audio-upgrade-in-2027-hdt-support-almost-quadruples-bit-rates-for-wireless-headphones-and-speakers",
-      "publishedAt": "2026-11-05T13:11:52.000Z",
-      "author": "Carrie Marshall",
-      "description": "Bluetooth 7.0 Core has been published, with optional High Data Throughput for Bluetooth LE devices such as headphones and wireless speakers.",
-      "image": "https://cdn.mos.cms.futurecdn.net/K3vj5UbQLnCe4nDZB3YjpQ-2000-80.jpg",
-      "category": "耳機",
-      "articleType": "其他"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "KEF has just added this long-awaited feature to its Award-winning Dolby Atmos soundbar",
-      "url": "https://www.whathifi.com/tv-home-cinema/soundbars/kef-has-just-added-this-long-awaited-feature-to-its-award-winning-dolby-atmos-soundbar",
-      "publishedAt": "2026-11-05T12:40:13.000Z",
-      "author": "Robyn Quick",
-      "description": "Your KEF speakers can now act as rear surrounds",
-      "image": "https://cdn.mos.cms.futurecdn.net/ayH5xQWWSErbuk9NKJUkw5-1029-80.png",
-      "category": "Soundbar",
-      "articleType": "其他"
-    },
-    {
-      "source": "TechRadar",
-      "title": "Call of Duty: Modern Warfare 4 composer says AI won't ever replace 'the emotional depth and creative inspiration of human beings as artists and creators' but is all for tech that helps with 'efficiency' — 'There's a big difference between supporting human creativity and replacing that creative process completely with digital ones and zeros'",
-      "url": "https://www.techradar.com/gaming/nothing-will-ever-replace-the-emotional-depth-and-creative-inspiration-of-human-beings-as-artists-and-creators-call-of-duty-modern-warfare-4-composer-speaks-out-against-ai-in-video-games-says-music-is-not-just-a-bunch-of-notes-strung-together",
-      "publishedAt": "2026-11-05T12:32:29.000Z",
-      "author": "Demi Williams",
-      "description": "Call of Duty: Modern Warfare 4 composer Jason Graves has spoken out against AI taking over human creativity in video games.",
-      "image": "https://cdn.mos.cms.futurecdn.net/RGjVhLvsyRW4VJhizAXt65-1920-80.jpg",
-      "category": "其他音訊",
-      "articleType": "其他"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "I added a seriously impressive subwoofer to Sony's flagship Dolby Atmos soundbar system – and the results are spectacular",
-      "url": "https://www.whathifi.com/tv-home-cinema/surround-sound-systems/i-predicted-sonys-flagship-dolby-atmos-system-could-be-even-better-and-this-upgrade-proves-it",
-      "publishedAt": "2026-11-05T11:02:16.000Z",
-      "author": "Tom Parsons",
-      "description": "One seriously impressive subwoofer makes a great system even better",
-      "image": "https://cdn.mos.cms.futurecdn.net/k7GaxSYBvHdDVsxLsHMUqY-1920-80.jpg",
-      "category": "Soundbar",
-      "articleType": "其他"
-    },
-    {
-      "source": "TechRadar",
-      "title": "Has Samsung learnt something from its ill-fitting Buds 4 Pro? These leaked buds sound like something from the company's historic Gear range, to fix the fit issue and then some",
-      "url": "https://www.techradar.com/audio/earbuds-airpods/samsung-seems-to-have-even-more-earbuds-on-the-way-but-these-hark-back-to-the-companys-forgotten-sports-specific-gear-range",
-      "publishedAt": "2026-11-05T10:56:16.000Z",
-      "author": "Tom Bedford",
-      "description": "The rumored Samsung Galaxy T1 looks set to be a pair of exercise earbuds, like Samsung used to make frequently, solving the Buds 4 Pro's big problem.",
-      "image": "https://cdn.mos.cms.futurecdn.net/BFL2VznUGU6eartbqzTxwd-2000-80.jpg",
-      "category": "耳機",
-      "articleType": "新聞"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "What Hi-Fi? Awards 2026: Rotel tops and tails our list of the finest stereo amps",
-      "url": "https://www.whathifi.com/hi-fi/stereo-amplifiers/what-hi-fi-awards-2026-rotel-tops-and-tails-our-list-of-the-finest-stereo-amps",
-      "publishedAt": "2026-11-05T09:00:00.000Z",
-      "author": "Harry McKerrell",
-      "description": "Arcam and Cyrus also impress",
-      "image": "https://cdn.mos.cms.futurecdn.net/jufWRA3M5AnHHnt8QMJZJZ-1920-80.jpg",
-      "category": "DAC／擴大機",
-      "articleType": "其他"
-    },
-    {
-      "source": "TechRadar",
-      "title": "'I think the best soundtrack of any game is one that inspires and elevates the core ideas of the gameplay' — Call of Duty: Modern Warfare 4 composer says he's 'honored' to have composed 'a score of this scale' for multiplayer, which is typically 'an afterthought'",
-      "url": "https://www.techradar.com/gaming/call-of-duty-modern-warfare-4-composer-says-multiplayer-music-is-usually-an-afterthought-and-cobbled-together-from-existing-campaign-music-this-is-the-first-time-weve-specifically-composed-a-score-of-this-scale-for-multiplayer",
-      "publishedAt": "2026-11-05T08:00:00.000Z",
-      "author": "Demi Williams",
-      "description": "According to Call of Duty: Modern Warfare 4 composer Jason Graves, this is the first time a Modern Warfare multiplayer mode has received a full score.",
-      "image": "https://cdn.mos.cms.futurecdn.net/sjUdKgSpXB5TBkD9xuZyGo-2560-80.png",
-      "category": "其他音訊",
-      "articleType": "其他"
     }
   ]
 }
