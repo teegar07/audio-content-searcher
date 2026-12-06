@@ -1,18 +1,73 @@
 {
-  "generatedAt": "2026-12-06T03:47:49.598Z",
+  "generatedAt": "2026-12-06T23:56:04.861Z",
   "days": 30,
-  "count": 614,
+  "count": 599,
   "articles": [
     {
-      "source": "Engadget",
-      "title": "How to rename a Bluetooth device on your iPhone, iPad and Mac - Engadget",
-      "url": "https://www.engadget.com/2333440/how-to-rename-bluetooth-device-on-iphone-ipad-mac/",
-      "publishedAt": "2026-12-06T01:30:00.000Z",
-      "author": "Thomas Godwin",
-      "description": "Bluetooth devices are more useful when it's immediately clear what each one is. Thankfully, it's easy to rename Bluetooth accessories on your Apple devices.",
-      "image": "https://www.engadget.com/img/gallery/how-to-rename-a-bluetooth-device-on-your-iphone-ipad-and-mac/l-intro-1796223458.jpg",
-      "category": "其他音訊",
+      "source": "BGR",
+      "title": "Looking To Replace Your AirPods? Here Are 5 Options Under $100 - BGR",
+      "url": "https://www.bgr.com/2334898/options-to-replace-airbods-under-100-dollars/",
+      "publishedAt": "2026-12-06T20:47:00.000Z",
+      "author": "José Adorno",
+      "description": "If it's time to replace your AirPods and you're not sure what to get, you might consider these alternatives that cost considerably less.",
+      "image": "https://www.bgr.com/img/gallery/looking-to-replace-your-airpods-here-are-5-options-under-100/l-intro-1796313944.jpg",
+      "category": "耳機",
       "articleType": "其他"
+    },
+    {
+      "source": "What Hi-Fi?",
+      "title": "How to watch Strike season 7 from anywhere – it's *FREE*",
+      "url": "https://www.whathifi.com/streaming-entertainment/how-to-watch/watch-strike-season-7-from-anywhere-its-free",
+      "publishedAt": "2026-12-06T18:00:00.000Z",
+      "author": "Krishi Chowdhary",
+      "description": "Tom Burke and Holliday Grainger return as Strike and Robin for their most dangerous case yet",
+      "image": "https://cdn.mos.cms.futurecdn.net/JCyYTpuK9wvmoiwW3NuxMW-1888-80.jpg",
+      "category": "串流播放器",
+      "articleType": "其他"
+    },
+    {
+      "source": "The Verge",
+      "title": "YouTube is demonetizing AI music",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+      "publishedAt": "2026-12-06T16:21:15.000Z",
+      "author": "Terrence O'Brien",
+      "description": "Google is also launching an AI likeness detection tool for singing voices.",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK467_AI_Music.webp?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "category": "其他音訊",
+      "articleType": "新聞"
+    },
+    {
+      "source": "TechRadar",
+      "title": "I tested Oppo's AirPods Pro rivals, and one fantastic feature bowled me over",
+      "url": "https://www.techradar.com/audio/earbuds-airpods/opp-enco-x4-review",
+      "publishedAt": "2026-12-06T11:00:00.000Z",
+      "author": "",
+      "description": "The Oppo Enco X4 offer a mixed bag, but there's one feature I'd pay good money for.",
+      "image": "https://cdn.mos.cms.futurecdn.net/MFpmRcPYPqqxxiZeRNZktk-2560-80.jpg",
+      "category": "耳機",
+      "articleType": "評測"
+    },
+    {
+      "source": "BGR",
+      "title": "Sony WH-1000XM6 Vs. Sennheiser HDB 630: How Do These Audiophile-Grade Headphones Compare? - BGR",
+      "url": "https://www.bgr.com/2334082/sony-wh-1000xm6-vs-sennheiser-hdb-630-audiophile-headphones-compared/",
+      "publishedAt": "2026-12-06T10:17:00.000Z",
+      "author": "Michael Bizzaco",
+      "description": "The Sony WH-1000XM6 and Sennheiser HDB 630 are only $40 apart, but one lasts twice as long on a charge and the other has better ANC.",
+      "image": "https://www.bgr.com/img/gallery/sony-wh-1000xm6-vs-sennheiser-hdb-630-how-do-these-audiophile-grade-headphones-compare/l-intro-1796242258.jpg",
+      "category": "耳機",
+      "articleType": "其他"
+    },
+    {
+      "source": "Tom's Guide",
+      "title": "I’ve been running with the Shokz OpenRun Air 2 for three weeks, and I think they’re the best value bone conduction headphones yet",
+      "url": "https://www.tomsguide.com/audio/headphones/shokz-openrun-air-2-review",
+      "publishedAt": "2026-12-06T06:45:00.000Z",
+      "author": "",
+      "description": "An excellent option for outdoor workouts",
+      "image": "https://cdn.mos.cms.futurecdn.net/XxS4wexBQNchvYZA5WWZ2o-2560-80.jpg",
+      "category": "耳機",
+      "articleType": "評測"
     },
     {
       "source": "BGR",
@@ -2399,17 +2454,6 @@
       "description": "No drilling, cable management, or furniture schlepping required",
       "image": "https://cdn.mos.cms.futurecdn.net/ppPpDfy2SvHkae3QLWEv4c-2560-80.jpg",
       "category": "其他音訊",
-      "articleType": "其他"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "Want a five-star turntable this Black Friday? One of our favourite Bluetooth record players is back to its joint-lowest price",
-      "url": "https://www.whathifi.com/hi-fi/turntables/want-a-five-star-turntable-this-black-friday-one-of-our-favourite-bluetooth-record-players-is-back-to-its-joint-lowest-price",
-      "publishedAt": "2026-11-26T20:33:47.000Z",
-      "author": "Harry McKerrell",
-      "description": "£399 for the five-star Pro-Ject T1 Evo BT",
-      "image": "https://cdn.mos.cms.futurecdn.net/QvYPouFTom8RqHPT3gAZQ-1920-80.jpg",
-      "category": "黑膠／唱盤",
       "articleType": "其他"
     },
     {
@@ -5432,7 +5476,7 @@
       "url": "https://www.whathifi.com/streaming-entertainment/how-to-watch-im-a-celebrity-get-me-out-of-here-2026-free",
       "publishedAt": "2026-11-15T15:00:00.000Z",
       "author": "Krishi Chowdhary",
-      "description": "Another double elimination leaves just five celebrities competing for the jungle crown",
+      "description": "The jungle is getting quieter as the final four prepare to face Celebrity Cyclone",
       "image": "https://cdn.mos.cms.futurecdn.net/wW3sVBxVFun3TTDRBhE4jR-830-80.jpg",
       "category": "串流播放器",
       "articleType": "其他"
@@ -6547,215 +6591,6 @@
       "image": "https://cdn.mos.cms.futurecdn.net/MhtfMpH2EnPe2CbKMARRfN-1920-80.jpg",
       "category": "串流播放器",
       "articleType": "其他"
-    },
-    {
-      "source": "TechRadar",
-      "title": "'Multiplayer is completely unpredictable' — Call of Duty: Modern Warfare 4 composer says multiplayer music requires a 'much more flexible framework' compared to the campaign and is 'more about supporting the player's experience without getting in the way of the gameplay'",
-      "url": "https://www.techradar.com/gaming/call-of-duty-modern-warfare-4-composer-says-multiplayer-music-requires-a-flexible-framework-compared-to-the-campaign-with-dramatic-moments-as-you-have-no-idea-how-any-given-match-is-going-to-unfold-multiplayer-is-completely-unpredictable",
-      "publishedAt": "2026-11-06T22:00:00.000Z",
-      "author": "Demi Williams",
-      "description": "Call of Duty: Modern Warfare 4 composer Jason Graves has explained the biggest differences between scoring a multiplayer mode and a campaign.",
-      "image": "https://cdn.mos.cms.futurecdn.net/w8Zwmxhnh754i44xFmCiSE-1920-80.jpg",
-      "category": "其他音訊",
-      "articleType": "其他"
-    },
-    {
-      "source": "SoundGuys",
-      "title": "Lenovo Legion E510 RGB gaming earbuds get a strong Amazon price cut",
-      "url": "https://www.soundguys.com/lenovo-legion-e510-rgb-gaming-earbuds-deal-166015/",
-      "publishedAt": "2026-11-06T21:41:49.000Z",
-      "author": "Matt Horne",
-      "description": "Lenovo Legion E510 gaming earbuds are down to $48.99 on Amazon, the lowest price we’ve seen this year for the USB-C pair.",
-      "image": "https://www.soundguys.com/wp-content/uploads/2026/11/Lenovo-Legion-RGB-Gaming-in-Ear-Headphones-E510-Press-Image-2.jpg",
-      "category": "耳機",
-      "articleType": "其他"
-    },
-    {
-      "source": "SoundGuys",
-      "title": "Amazon drops the Razer Leviathan V2 X to a new 2026 low",
-      "url": "https://www.soundguys.com/razer-leviathan-v2-x-deal-166020/",
-      "publishedAt": "2026-11-06T18:08:45.000Z",
-      "author": "Matt Horne",
-      "description": "The Razer Leviathan V2 X is $20 off on Amazon right now, with stereo sound, Bluetooth 5.0, and a space-saving 400mm design.",
-      "image": "https://www.soundguys.com/wp-content/uploads/2026/11/Razer-Leviathan-V2-X-PC-Soundbar-Press-Image.jpg",
-      "category": "其他音訊",
-      "articleType": "其他"
-    },
-    {
-      "source": "BGR",
-      "title": "How Long Do Anker Soundcore Speakers Last On A Full Charge? - BGR",
-      "url": "https://www.bgr.com/2303670/how-long-anker-soundcore-speakers-last-full-charge/",
-      "publishedAt": "2026-11-06T17:17:00.000Z",
-      "author": "Marinel Sigue",
-      "description": "Anker Soundcore speakers come with several built-in features and are designed to handle both pool and beach activities with no problem.",
-      "image": "https://www.bgr.com/img/gallery/how-long-do-anker-soundcore-speakers-last-on-a-full-charge/l-intro-1793625402.jpg",
-      "category": "喇叭",
-      "articleType": "其他"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "Our experts pick out the best early Black Friday deals on five-star AV receivers, beginner-friendly turntables and Award-winning 4K projectors",
-      "url": "https://www.whathifi.com/av/our-experts-pick-out-the-best-early-black-friday-deals-on-five-star-av-receivers-beginner-friendly-turntables-and-award-winning-4k-projectors",
-      "publishedAt": "2026-11-06T16:44:36.000Z",
-      "author": "Daniel Furn",
-      "description": "Black Friday – and some genuinely good discounts – arrive a few weeks early",
-      "image": "https://cdn.mos.cms.futurecdn.net/j47u3tUzXtmtQFRPxgrdoE-1920-80.jpg",
-      "category": "黑膠／唱盤",
-      "articleType": "其他"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "Sony headphones, LG OLEDs, high-end speakers and more: 17 products earn five-star ratings from our reviewers",
-      "url": "https://www.whathifi.com/av/sony-headphones-lg-oleds-high-end-speakers-and-more-17-products-earn-five-star-ratings-from-our-reviewers",
-      "publishedAt": "2026-11-06T16:04:03.000Z",
-      "author": "Alastair Stevenson",
-      "description": "It was a Herculean feat getting through it all ahead of our Awards",
-      "image": "https://cdn.mos.cms.futurecdn.net/rqAvzj73fKZnRepe57LCeU-1920-80.jpg",
-      "category": "耳機",
-      "articleType": "其他"
-    },
-    {
-      "source": "SoundGuys",
-      "title": "Save $60 on the TCL S55H 2.1 sound bar",
-      "url": "https://www.soundguys.com/tcl-s55h-2-1-sound-bar-deal-165978/",
-      "publishedAt": "2026-11-06T15:57:19.000Z",
-      "author": "Matt Horne",
-      "description": "TCL’s S55H 2.1 soundbar drops to $99.99 on Amazon, bringing Dolby Atmos, a wireless subwoofer, and stronger TV sound.",
-      "image": "https://www.soundguys.com/wp-content/uploads/2026/10/TCL-S55H-Sound-Bar-with-Wireless-Subwoofer-Press-Image.jpg",
-      "category": "Soundbar",
-      "articleType": "其他"
-    },
-    {
-      "source": "TechRadar",
-      "title": "Early Black Friday Verizon deals are here — get a free pair of AirPods and an Apple Watch, plus more with the latest iPhones, Pixel, and Galaxy phones",
-      "url": "https://www.techradar.com/phones/verizon/early-black-friday-verizon-deals-are-here-get-a-free-pair-of-airpods-and-an-apple-watch-plus-more-with-the-latest-iphones-pixel-and-galaxy-phones",
-      "publishedAt": "2026-11-06T15:53:03.000Z",
-      "author": "Alex Whitelock",
-      "description": "The carrier has already launched some great early promos",
-      "image": "https://cdn.mos.cms.futurecdn.net/vrXHGKZJZKczvzCLVqEXVF-2560-80.jpg",
-      "category": "耳機",
-      "articleType": "新聞"
-    },
-    {
-      "source": "BGR",
-      "title": "Consumer Reports Calls This Premium Soundbar One Of The Best In Its Class - BGR",
-      "url": "https://www.bgr.com/2303594/consumer-reports-best-premium-soundbar-lg-sound-suite-h7/",
-      "publishedAt": "2026-11-06T14:47:00.000Z",
-      "author": "Gaurav Shukla",
-      "description": "The LG Sound Suite H7 may seem pricey at $1,000, but it delivers excellent audio in a 9.1.6 channel setup. There's Dolby Atmos and DTS:X for surround sound.",
-      "image": "https://www.bgr.com/img/gallery/consumer-reports-calls-this-premium-soundbar-one-of-the-best-in-its-class/l-intro-1793618369.jpg",
-      "category": "Soundbar",
-      "articleType": "其他"
-    },
-    {
-      "source": "SoundGuys",
-      "title": "Amazon drops Sony WH-1000XM5 back to their $198 all-time low",
-      "url": "https://www.soundguys.com/deal-sony-wh-1000xm5-165974/",
-      "publishedAt": "2026-11-06T14:45:04.000Z",
-      "author": "Matt Horne",
-      "description": "Sony WH-1000XM5 headphones drop to $198 on Amazon, returning to their all-time low in the Smoky Pink colorway.",
-      "image": "https://www.soundguys.com/wp-content/uploads/2022/05/sony-wh-1000xm5-hero.jpg",
-      "category": "耳機",
-      "articleType": "其他"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "Silent Angel's do-it-all music streamer teases divine sound and a heavenly host of features",
-      "url": "https://www.whathifi.com/hi-fi/music-streamers/silent-angels-do-it-all-music-streamer-teases-heavenly-sound-and-a-divine-arsenal-of-features",
-      "publishedAt": "2026-11-06T12:53:37.000Z",
-      "author": "Harry McKerrell",
-      "description": "Competition for the Bluesound Node Icon?",
-      "image": "https://cdn.mos.cms.futurecdn.net/deQeeLKPL28Fi4raunmBPU-900-80.jpg",
-      "category": "串流播放器",
-      "articleType": "其他"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "Looking for an affordable 4K home cinema projector? This five-time Award winner is in the early Black Friday sales",
-      "url": "https://www.whathifi.com/tv-home-cinema/projectors/looking-for-an-affordable-4k-home-cinema-projector-this-five-time-award-winner-is-in-the-early-black-friday-sales",
-      "publishedAt": "2026-11-06T12:32:34.000Z",
-      "author": "Daniel Furn",
-      "description": "An incredible £2200 off one of our favourite projectors",
-      "image": "https://cdn.mos.cms.futurecdn.net/yDu8oHqkNMuZRApj32yksQ-2560-80.jpg",
-      "category": "其他音訊",
-      "articleType": "其他"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "Audiolab's new budget-friendly CD transport “draws on engineering developed for higher-end models”",
-      "url": "https://www.whathifi.com/hi-fi/cd-players/audiolabs-new-budget-friendly-cd-transport-draws-on-engineering-developed-for-higher-end-models",
-      "publishedAt": "2026-11-06T12:00:00.000Z",
-      "author": "Ioan Hazell",
-      "description": "The 60000CDT MKII promises bang for your buck",
-      "image": "https://cdn.mos.cms.futurecdn.net/hwEHsm3bJyR6KKLUeRRBgS-2560-80.jpg",
-      "category": "其他音訊",
-      "articleType": "其他"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "What Hi-Fi? Awards 2026: Sony fends off Denon, and Marantz stands firm on our Award-winning AVRs list",
-      "url": "https://www.whathifi.com/tv-home-cinema/av-receivers/what-hi-fi-awards-2026-sony-fends-off-denon-and-marantz-stands-firm-on-our-award-winning-avrs-list",
-      "publishedAt": "2026-11-06T11:50:43.000Z",
-      "author": "Lewis Empson",
-      "description": "Two familiar AV amps return for yet another year",
-      "image": "https://cdn.mos.cms.futurecdn.net/MB4BJDRad9ot7XjQdFgEwm-1920-80.jpg",
-      "category": "DAC／擴大機",
-      "articleType": "其他"
-    },
-    {
-      "source": "TechRadar",
-      "title": "Your cheap CD player might be damaging your collection — a standalone transport could be the way to go if your discs are particularly irreplaceable",
-      "url": "https://www.techradar.com/audio/hi-fi/getting-back-into-cds-not-all-players-are-made-equal-a-dedicated-transport-will-preserve-your-collection-as-long-as-youre-happy-making-space-for-more-shiny-discs",
-      "publishedAt": "2026-11-06T11:39:03.000Z",
-      "author": "Tom Bedford",
-      "description": "The Audiolab 6000CDT MKII is a new CD transport, which allows you to protect your discs as you play them.",
-      "image": "https://cdn.mos.cms.futurecdn.net/7EMQy9p4B2Nc7tKdd7ewvZ-535-80.jpg",
-      "category": "其他音訊",
-      "articleType": "其他"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "Standard Bluetooth will soon support lossless and hi-res audio, with no special codecs required",
-      "url": "https://www.whathifi.com/headphones/wireless-headphones/standard-bluetooth-will-soon-support-lossless-and-hi-res-audio-with-no-special-codecs-required",
-      "publishedAt": "2026-11-06T10:26:52.000Z",
-      "author": "Joe Svetlik",
-      "description": "A new Bluetooth standard arriving next year promises to support \"standardised premium wireless audio\"",
-      "image": "https://cdn.mos.cms.futurecdn.net/F46VD7u9bDsABgKV3dxDYN-1280-80.jpg",
-      "category": "耳機",
-      "articleType": "其他"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "Dali, KEF and Fyne Audio expand the standmount speakers category at the What Hi-Fi? Awards 2026",
-      "url": "https://www.whathifi.com/speakers/hi-fi-speakers/dali-kef-and-fyne-audio-add-new-blood-to-the-standmount-speakers-category-at-the-what-hi-fi-awards-2026",
-      "publishedAt": "2026-11-06T10:23:32.000Z",
-      "author": "Ioan Hazell",
-      "description": "Excellent passive and active speakers across a variety of prices",
-      "image": "https://cdn.mos.cms.futurecdn.net/yxyET9TNEg4oGxuWFsK6vV-1920-80.jpg",
-      "category": "喇叭",
-      "articleType": "其他"
-    },
-    {
-      "source": "SoundGuys",
-      "title": "Can't get the Bose Noise Cancelling Wired Earbuds? These 3 wired earbuds are in stock",
-      "url": "https://www.soundguys.com/bose-noise-cancelling-wired-earbuds-alternatives-165888/",
-      "publishedAt": "2026-11-06T10:00:18.000Z",
-      "author": "Adam Birney",
-      "description": "The Bose Noise Cancelling Wired Earbuds are sold out. Here are 3 wired USB-C earbuds to buy instead, all for $30 or less.",
-      "image": "https://www.soundguys.com/wp-content/uploads/2026/11/wired-earbuds-in-box-scaled-e1793914895171.jpg",
-      "category": "耳機",
-      "articleType": "其他"
-    },
-    {
-      "source": "SoundGuys",
-      "title": "Apple's new HomePod mini 2 isn't very smart (yet)",
-      "url": "https://www.soundguys.com/apples-new-homepod-mini-2-review-165941/",
-      "publishedAt": "2026-11-06T09:00:12.000Z",
-      "author": "Adam Birney",
-      "description": "The Apple HomePod mini 2 is easy to use and sounds big for its size, but without Siri AI at launch, it isn't the smart speaker Apple needs.",
-      "image": "https://www.soundguys.com/wp-content/uploads/2026/11/apple-homepod-mini-2-on-table-scaled.jpg",
-      "category": "喇叭",
-      "articleType": "評測"
     }
   ]
 }
