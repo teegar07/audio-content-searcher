@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-06T00:43:44.165Z",
+  "generatedAt": "2026-12-06T01:21:40.724Z",
   "days": 30,
-  "count": 614,
+  "count": 613,
   "articles": [
     {
       "source": "BGR",
@@ -89,17 +89,6 @@
       "description": "Even someone who owns expensive headphones can find uses for a spare pair, and there are some surprisingly good options that cost less than $50.",
       "image": "https://www.bgr.com/img/gallery/5-headphones-under-50-that-make-great-holiday-gifts/l-intro-1796426498.jpg",
       "category": "耳機",
-      "articleType": "其他"
-    },
-    {
-      "source": "Engadget",
-      "title": "YouTube is cutting off AI music from subscription revenue - Engadget",
-      "url": "https://www.engadget.com/2336963/youtube-is-cutting-off-ai-music-from-subscription-revenue/",
-      "publishedAt": "2026-12-04T23:38:51.000Z",
-      "author": "Ian Carlos Campbell",
-      "description": "YouTube isn't banning AI music, but it is taking a step down that path.",
-      "image": "https://www.engadget.com/img/gallery/youtube-is-cutting-off-ai-music-from-subscription-revenue/l-intro-1796426973.jpg",
-      "category": "其他音訊",
       "articleType": "其他"
     },
     {
