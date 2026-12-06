@@ -1,8 +1,19 @@
 {
-  "generatedAt": "2026-12-06T01:21:40.724Z",
+  "generatedAt": "2026-12-06T02:10:43.126Z",
   "days": 30,
-  "count": 613,
+  "count": 614,
   "articles": [
+    {
+      "source": "Engadget",
+      "title": "How to rename a Bluetooth device on your iPhone, iPad and Mac - Engadget",
+      "url": "https://www.engadget.com/2333440/how-to-rename-bluetooth-device-on-iphone-ipad-mac/",
+      "publishedAt": "2026-12-06T01:30:00.000Z",
+      "author": "Thomas Godwin",
+      "description": "Bluetooth devices are more useful when it's immediately clear what each one is. Thankfully, it's easy to rename Bluetooth accessories on your Apple devices.",
+      "image": "https://www.engadget.com/img/gallery/how-to-rename-a-bluetooth-device-on-your-iphone-ipad-and-mac/l-intro-1796223458.jpg",
+      "category": "其他音訊",
+      "articleType": "其他"
+    },
     {
       "source": "BGR",
       "title": "Which Bluetooth Speakers Are Equivalent To The Anker Soundcore Mini? - BGR",
