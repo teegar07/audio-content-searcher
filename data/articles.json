@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-08T00:49:47.805Z",
+  "generatedAt": "2026-12-08T06:01:33.331Z",
   "days": 30,
-  "count": 613,
+  "count": 612,
   "articles": [
     {
       "source": "BGR",
@@ -137,17 +137,6 @@
     },
     {
       "source": "TechRadar",
-      "title": "'A small price to pay for open-back perfection': HEDD's superb new HEDDphone DX master the lows and gain five sweet stars",
-      "url": "https://www.techradar.com/audio/headphones/hedd-heddphone-dx-review",
-      "publishedAt": "2026-12-07T16:00:00.000Z",
-      "author": "",
-      "description": "The HEDDphone D1 headphones are a stunning pair of mid-budget over-ears, with a proprietary driver design that kills audiophile-grade options three times the price",
-      "image": "https://cdn.mos.cms.futurecdn.net/BbpZZgEp72o6Qxtp4j8tJ6-2327-80.jpg",
-      "category": "耳機",
-      "articleType": "評測"
-    },
-    {
-      "source": "TechRadar",
       "title": "Ready to upgrade your vinyl setup? Enter our Victrola turntable-speaker giveaway",
       "url": "https://www.techradar.com/audio/want-to-upgrade-your-vinyl-setup-dont-let-this-victrola-turntable-speaker-giveaway-spin-past-you",
       "publishedAt": "2026-12-07T16:00:00.000Z",
@@ -156,6 +145,17 @@
       "image": "https://cdn.mos.cms.futurecdn.net/EmceL7wGGA2buy4aBwQCPf-1920-80.jpg",
       "category": "喇叭",
       "articleType": "其他"
+    },
+    {
+      "source": "TechRadar",
+      "title": "'A small price to pay for open-back perfection': HEDD's superb new HEDDphone DX master the lows and gain five sweet stars",
+      "url": "https://www.techradar.com/audio/headphones/hedd-heddphone-dx-review",
+      "publishedAt": "2026-12-07T16:00:00.000Z",
+      "author": "",
+      "description": "The HEDDphone D1 headphones are a stunning pair of mid-budget over-ears, with a proprietary driver design that kills audiophile-grade options three times the price",
+      "image": "https://cdn.mos.cms.futurecdn.net/BbpZZgEp72o6Qxtp4j8tJ6-2327-80.jpg",
+      "category": "耳機",
+      "articleType": "評測"
     },
     {
       "source": "TechRadar",
@@ -6734,17 +6734,6 @@
       "image": "https://cdn.mos.cms.futurecdn.net/XMoHRpbtwCvgNh69ms9FGV-1920-80.jpg",
       "category": "Soundbar",
       "articleType": "評測"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "How to watch Australia vs Samoa: live stream RLWC 2026 semi-final for FREE",
-      "url": "https://www.whathifi.com/streaming-entertainment/how-to-watch/australia-vs-samoa-rugby-league-world-cup-2026-semi-final-free",
-      "publishedAt": "2026-11-08T03:00:00.000Z",
-      "author": "Aatif Sulleyman",
-      "description": "How to watch Australia vs Samoa live streams from anywhere in the 2026 RLWC semi-final. Free coverage, TV channels and broadcast details from Sydney.",
-      "image": "https://cdn.mos.cms.futurecdn.net/X3GihnMpQoZu6aVNWjTCAU-1920-80.jpg",
-      "category": "串流播放器",
-      "articleType": "其他"
     }
   ]
 }
