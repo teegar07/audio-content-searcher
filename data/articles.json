@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-08T06:01:33.331Z",
+  "generatedAt": "2026-12-08T06:22:48.940Z",
   "days": 30,
-  "count": 612,
+  "count": 613,
   "articles": [
     {
       "source": "BGR",
@@ -137,17 +137,6 @@
     },
     {
       "source": "TechRadar",
-      "title": "Ready to upgrade your vinyl setup? Enter our Victrola turntable-speaker giveaway",
-      "url": "https://www.techradar.com/audio/want-to-upgrade-your-vinyl-setup-dont-let-this-victrola-turntable-speaker-giveaway-spin-past-you",
-      "publishedAt": "2026-12-07T16:00:00.000Z",
-      "author": "Amelia Schwanke",
-      "description": "Take your shot at winning a Victrola Wave turntable and Tempo Bluetooth Bookshelf speakers.",
-      "image": "https://cdn.mos.cms.futurecdn.net/EmceL7wGGA2buy4aBwQCPf-1920-80.jpg",
-      "category": "喇叭",
-      "articleType": "其他"
-    },
-    {
-      "source": "TechRadar",
       "title": "'A small price to pay for open-back perfection': HEDD's superb new HEDDphone DX master the lows and gain five sweet stars",
       "url": "https://www.techradar.com/audio/headphones/hedd-heddphone-dx-review",
       "publishedAt": "2026-12-07T16:00:00.000Z",
@@ -165,6 +154,17 @@
       "author": "Amelia Schwanke",
       "description": "Be in with a chance of winning a Majority Auto Bluetooth turntable and D50X speakers.",
       "image": "https://cdn.mos.cms.futurecdn.net/LEuCidYSyckxB5Ft7yB27a-1920-80.jpg",
+      "category": "喇叭",
+      "articleType": "其他"
+    },
+    {
+      "source": "TechRadar",
+      "title": "Ready to upgrade your vinyl setup? Enter our Victrola turntable-speaker giveaway",
+      "url": "https://www.techradar.com/audio/want-to-upgrade-your-vinyl-setup-dont-let-this-victrola-turntable-speaker-giveaway-spin-past-you",
+      "publishedAt": "2026-12-07T16:00:00.000Z",
+      "author": "Amelia Schwanke",
+      "description": "Take your shot at winning a Victrola Wave turntable and Tempo Bluetooth Bookshelf speakers.",
+      "image": "https://cdn.mos.cms.futurecdn.net/EmceL7wGGA2buy4aBwQCPf-1920-80.jpg",
       "category": "喇叭",
       "articleType": "其他"
     },
@@ -2700,6 +2700,17 @@
     },
     {
       "source": "What Hi-Fi?",
+      "title": "Want a five-star turntable this Black Friday? One of our favourite Bluetooth record players is back to its joint-lowest price",
+      "url": "https://www.whathifi.com/hi-fi/turntables/want-a-five-star-turntable-this-black-friday-one-of-our-favourite-bluetooth-record-players-is-back-to-its-joint-lowest-price",
+      "publishedAt": "2026-11-26T20:33:47.000Z",
+      "author": "Harry McKerrell",
+      "description": "£399 for the five-star Pro-Ject T1 Evo BT",
+      "image": "https://cdn.mos.cms.futurecdn.net/QvYPouFTom8RqHPT3gAZQ-1920-80.jpg",
+      "category": "黑膠／唱盤",
+      "articleType": "其他"
+    },
+    {
+      "source": "What Hi-Fi?",
       "title": "This budget music streamer has won four What Hi-Fi? Awards – and it's back to its joint-lowest price for Black Friday",
       "url": "https://www.whathifi.com/hi-fi/music-streamers/this-budget-music-streamer-has-won-four-what-hi-fi-awards-and-its-back-to-its-joint-lowest-price",
       "publishedAt": "2026-11-26T18:51:08.000Z",
@@ -3283,17 +3294,6 @@
     },
     {
       "source": "TechRadar",
-      "title": "Bose vs Sony vs Sennheiser tested: I compared the latest wireless headphones for audio quality, noise cancellation and comfort — there’s a clear winner for me",
-      "url": "https://www.techradar.com/audio/wireless-headphones/i-compared-the-sony-wh-1000xm6-bose-quietcomfort-ultra-headphones-2-and-sennheiser-momentum-5-after-hours-of-testing-this-is-the-pair-id-spend-my-money-on",
-      "publishedAt": "2026-11-25T14:00:00.000Z",
-      "author": "Harry Padoan",
-      "description": "I pitted three exceptional pairs of wireless headphones against one another, with Sony, Bose, and Sennheiser all vying for supremacy.",
-      "image": "https://cdn.mos.cms.futurecdn.net/fv7nUByqLbutqsyt3pUvba-2560-80.jpg",
-      "category": "耳機",
-      "articleType": "評測"
-    },
-    {
-      "source": "TechRadar",
       "title": "Forget Bluetooth: Bose's cheap Noise Cancelling Wired Earbuds wowed me for excellent ANC without the fuss",
       "url": "https://www.techradar.com/audio/headphones/forget-bluetooth-i-tried-boses-noise-cancelling-wired-earbuds-and-theyre-the-easiest-cheapest-route-to-class-leading-noise-cancellation-in-2026",
       "publishedAt": "2026-11-25T14:00:00.000Z",
@@ -3302,6 +3302,17 @@
       "image": "https://cdn.mos.cms.futurecdn.net/83yaKSzzAevF5fkkQaEggi-2560-80.jpg",
       "category": "耳機",
       "articleType": "其他"
+    },
+    {
+      "source": "TechRadar",
+      "title": "Bose vs Sony vs Sennheiser tested: I compared the latest wireless headphones for audio quality, noise cancellation and comfort — there’s a clear winner for me",
+      "url": "https://www.techradar.com/audio/wireless-headphones/i-compared-the-sony-wh-1000xm6-bose-quietcomfort-ultra-headphones-2-and-sennheiser-momentum-5-after-hours-of-testing-this-is-the-pair-id-spend-my-money-on",
+      "publishedAt": "2026-11-25T14:00:00.000Z",
+      "author": "Harry Padoan",
+      "description": "I pitted three exceptional pairs of wireless headphones against one another, with Sony, Bose, and Sennheiser all vying for supremacy.",
+      "image": "https://cdn.mos.cms.futurecdn.net/fv7nUByqLbutqsyt3pUvba-2560-80.jpg",
+      "category": "耳機",
+      "articleType": "評測"
     },
     {
       "source": "What Hi-Fi?",
