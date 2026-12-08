@@ -1,8 +1,250 @@
 {
-  "generatedAt": "2026-12-07T04:09:35.247Z",
+  "generatedAt": "2026-12-08T00:49:47.805Z",
   "days": 30,
-  "count": 599,
+  "count": 613,
   "articles": [
+    {
+      "source": "BGR",
+      "title": "5 Great Bose Headphones To Use At Work - BGR",
+      "url": "https://www.bgr.com/2335954/bose-headphones-use-with-work/",
+      "publishedAt": "2026-12-07T23:17:00.000Z",
+      "author": "Andrew Morrisey",
+      "description": "Good sound quality is only part of what makes a pair of Bose headphones great for work. Comfort, call clarity, and even the design matter.",
+      "image": "https://www.bgr.com/img/gallery/5-great-bose-headphones-to-use-at-work/l-intro-1796394967.jpg",
+      "category": "耳機",
+      "articleType": "其他"
+    },
+    {
+      "source": "What Hi-Fi?",
+      "title": "Røde aims to bring its Award-winning wired pedigree to its first-ever pair of budget wireless headphones",
+      "url": "https://www.whathifi.com/headphones/wireless-headphones/rode-aims-to-bring-its-award-winning-wired-pedigree-to-its-first-ever-pair-of-wireless-headphones",
+      "publishedAt": "2026-12-07T23:00:00.000Z",
+      "author": "Harry McKerrell",
+      "description": "For when you hit the Røde",
+      "image": "https://cdn.mos.cms.futurecdn.net/SyHKwQf6zWmauwwoW3zb23-769-80.png",
+      "category": "耳機",
+      "articleType": "其他"
+    },
+    {
+      "source": "TechRadar",
+      "title": "Today I learned Hollywood actress Hedy Lamarr helped invent the tech behind Wi-Fi and Bluetooth",
+      "url": "https://www.techradar.com/pro/today-i-learned-hollywood-actress-hedy-lamarr-helped-invent-the-tech-behind-wi-fi-and-bluetooth",
+      "publishedAt": "2026-12-07T23:00:00.000Z",
+      "author": "Ritoban Mukherjee",
+      "description": "A movie star co-patented frequency hopping in 1942",
+      "image": "https://cdn.mos.cms.futurecdn.net/B7ZrQzrPgEMjzhEPjcSvyk-1195-80.png",
+      "category": "其他音訊",
+      "articleType": "其他"
+    },
+    {
+      "source": "The Verge",
+      "title": "Analogue’s gorgeous DAC finally puts Game Boy on your CRT",
+      "url": "https://www.theverge.com/games/1051347/analogue-dac-retro-gaming-hdmi-to-rgb-bnc-component-composite-s-video",
+      "publishedAt": "2026-12-07T18:27:31.000Z",
+      "author": "Sean Hollister",
+      "description": "Analogue’s most analog product is back.",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/chrome_wQH9PcoXd5.jpg?quality=90&strip=all&crop=0%2C12.420417023916%2C100%2C75.159165952168&w=1200",
+      "category": "DAC／擴大機",
+      "articleType": "其他"
+    },
+    {
+      "source": "SoundGuys",
+      "title": "The best-sounding Echo speaker just hit its lowest price",
+      "url": "https://www.soundguys.com/amazon-echo-studio-deal-167315/",
+      "publishedAt": "2026-12-07T17:46:31.000Z",
+      "author": "Matt Horne",
+      "description": "Amazon's Echo Studio is 30% off, its best price yet. The Dolby Atmos smart speaker packs a 3.75-inch woofer and three full-range drivers.",
+      "image": "https://www.soundguys.com/wp-content/uploads/2026/06/amazon-echo-studio-vs-google-home-speaker-scaled.jpg",
+      "category": "喇叭",
+      "articleType": "其他"
+    },
+    {
+      "source": "What Hi-Fi?",
+      "title": "Bowers & Wilkins speakers, stunning Italian hi-fi, and a new Dolby Atmos soundbar – 6 products we are testing before Christmas",
+      "url": "https://www.whathifi.com/av/bowers-and-wilkins-speakers-stunning-italian-hi-fi-and-a-new-dolby-atmos-soundbar-6-products-we-are-testing-before-christmas",
+      "publishedAt": "2026-12-07T17:27:13.000Z",
+      "author": "Kashfia Kabir",
+      "description": "Six tantalising hi-fi and home cinema treats in for review this month",
+      "image": "https://cdn.mos.cms.futurecdn.net/qtrTyGCeyavFrp6rthg3uF-1920-80.png",
+      "category": "Soundbar",
+      "articleType": "評測"
+    },
+    {
+      "source": "SoundGuys",
+      "title": "Charge these JBL headphones once a week, now 50% off",
+      "url": "https://www.soundguys.com/jbl-tune-730bt-amazon-deal-167314/",
+      "publishedAt": "2026-12-07T17:25:19.000Z",
+      "author": "Matt Horne",
+      "description": "Save $45 on the JBL Tune 730BT (2026) at Amazon. These over-ear headphones last up to 76 hours per charge and fold flat for travel.",
+      "image": "https://www.soundguys.com/wp-content/uploads/2026/11/JBL-Tune-730BT-Featured.jpg",
+      "category": "耳機",
+      "articleType": "其他"
+    },
+    {
+      "source": "TechRadar",
+      "title": "AI-generated artists still get millions of plays on streaming services without being labeled as fakes — leaked report says Spotify, YouTube and Apple Music should be doing more",
+      "url": "https://www.techradar.com/televisions/something-has-to-be-done-major-ai-artists-still-arent-being-labelled-as-fakes-on-spotify-apple-music-and-youtube-leaked-report-reveals",
+      "publishedAt": "2026-12-07T17:23:26.000Z",
+      "author": "Carrie Marshall",
+      "description": "A leaked record company report says that big-name streamers are inconsistent when it comes to battling AI-generated slop music.",
+      "image": "https://cdn.mos.cms.futurecdn.net/idSfSq7sRSraTv4422rXHA-1280-80.jpg",
+      "category": "串流播放器",
+      "articleType": "新聞"
+    },
+    {
+      "source": "Tom's Guide",
+      "title": "From Elvis to Charlie Brown, I've rounded up the 12 best Christmas albums you need on vinyl",
+      "url": "https://www.tomsguide.com/home/from-elvis-to-charlie-brown-ive-rounded-up-the-12-best-christmas-albums-you-need-on-vinyl",
+      "publishedAt": "2026-12-07T17:00:00.000Z",
+      "author": "Will Salmon",
+      "description": "Get in the festive spirit with these classic LPs",
+      "image": "https://cdn.mos.cms.futurecdn.net/R6UXUQHXvvjoixgYXGKQUb-1935-80.jpg",
+      "category": "黑膠／唱盤",
+      "articleType": "其他"
+    },
+    {
+      "source": "SoundGuys",
+      "title": "Apple AirPods Pro 3 are 40% off, matching their all-time low",
+      "url": "https://www.soundguys.com/airpods-pro-3-all-time-low-deal-167305/",
+      "publishedAt": "2026-12-07T16:37:15.000Z",
+      "author": "Matt Horne",
+      "description": "Apple's AirPods Pro 3 are back to $149 on Amazon, the lowest price we've tracked for earbuds we called close to perfect.",
+      "image": "https://www.soundguys.com/wp-content/uploads/2025/09/apple-airpods-pro-3-close-man-wearing-earbuds-scaled.jpg",
+      "category": "耳機",
+      "articleType": "其他"
+    },
+    {
+      "source": "SoundGuys",
+      "title": "Take $18 off JBL's waterproof Go 4 speaker on Amazon",
+      "url": "https://www.soundguys.com/jbl-go-4-speaker-deal-167306/",
+      "publishedAt": "2026-12-07T16:13:37.000Z",
+      "author": "Matt Horne",
+      "description": "The JBL Go 4 is 36% off in black at Amazon. It packs JBL Pro Sound, IP67 protection, and Auracast into a palm-sized speaker.",
+      "image": "https://www.soundguys.com/wp-content/uploads/2024/06/D0B90987-B320-4417-A1C6-CF589B39F160-scaled.jpeg",
+      "category": "喇叭",
+      "articleType": "其他"
+    },
+    {
+      "source": "What Hi-Fi?",
+      "title": "Shopping for an audio enthusiast? These five-star Technics earbuds have just reached a new low price",
+      "url": "https://www.whathifi.com/headphones/wireless-earbuds/shopping-for-an-audio-enthusiast-these-five-star-technics-earbuds-have-just-reached-a-new-low-price",
+      "publishedAt": "2026-12-07T16:12:28.000Z",
+      "author": "Daniel Furn",
+      "description": "The former Award winners get a discount just in time for Christmas",
+      "image": "https://cdn.mos.cms.futurecdn.net/AhSejuJvzkChuVmqEREwVo-1920-80.jpg",
+      "category": "耳機",
+      "articleType": "其他"
+    },
+    {
+      "source": "TechRadar",
+      "title": "'A small price to pay for open-back perfection': HEDD's superb new HEDDphone DX master the lows and gain five sweet stars",
+      "url": "https://www.techradar.com/audio/headphones/hedd-heddphone-dx-review",
+      "publishedAt": "2026-12-07T16:00:00.000Z",
+      "author": "",
+      "description": "The HEDDphone D1 headphones are a stunning pair of mid-budget over-ears, with a proprietary driver design that kills audiophile-grade options three times the price",
+      "image": "https://cdn.mos.cms.futurecdn.net/BbpZZgEp72o6Qxtp4j8tJ6-2327-80.jpg",
+      "category": "耳機",
+      "articleType": "評測"
+    },
+    {
+      "source": "TechRadar",
+      "title": "Ready to upgrade your vinyl setup? Enter our Victrola turntable-speaker giveaway",
+      "url": "https://www.techradar.com/audio/want-to-upgrade-your-vinyl-setup-dont-let-this-victrola-turntable-speaker-giveaway-spin-past-you",
+      "publishedAt": "2026-12-07T16:00:00.000Z",
+      "author": "Amelia Schwanke",
+      "description": "Take your shot at winning a Victrola Wave turntable and Tempo Bluetooth Bookshelf speakers.",
+      "image": "https://cdn.mos.cms.futurecdn.net/EmceL7wGGA2buy4aBwQCPf-1920-80.jpg",
+      "category": "喇叭",
+      "articleType": "其他"
+    },
+    {
+      "source": "TechRadar",
+      "title": "Want to get into vinyl? Win a Majority turntable-speaker combo",
+      "url": "https://www.techradar.com/audio/looking-to-get-into-vinyl-heres-your-chance-to-win-a-ready-to-play-turntable-and-speaker-starter-kit-from-majority",
+      "publishedAt": "2026-12-07T16:00:00.000Z",
+      "author": "Amelia Schwanke",
+      "description": "Be in with a chance of winning a Majority Auto Bluetooth turntable and D50X speakers.",
+      "image": "https://cdn.mos.cms.futurecdn.net/LEuCidYSyckxB5Ft7yB27a-1920-80.jpg",
+      "category": "喇叭",
+      "articleType": "其他"
+    },
+    {
+      "source": "SoundGuys",
+      "title": "Open-fit fans can grab Apple's AirPods 5 for a record-low $89",
+      "url": "https://www.soundguys.com/airpods-5-amazon-deal-167304/",
+      "publishedAt": "2026-12-07T15:18:17.000Z",
+      "author": "Matt Horne",
+      "description": "The AirPods 5 bring noise canceling to Apple's open-fit design, and they're now 31% off on Amazon at their lowest price yet.",
+      "image": "https://www.soundguys.com/wp-content/uploads/2026/09/Apple-AirPods-5-and-Apple-AirPods-5-with-Wireless-Charging-22.jpg",
+      "category": "耳機",
+      "articleType": "其他"
+    },
+    {
+      "source": "What Hi-Fi?",
+      "title": "Stumped on a gift for the film lover in your life? These are our top picks just in time for Christmas",
+      "url": "https://www.whathifi.com/tv-home-cinema/stumped-on-a-gift-for-the-film-lover-in-your-life-these-are-our-top-picks-just-in-time-for-christmas",
+      "publishedAt": "2026-12-07T15:05:34.000Z",
+      "author": "Robyn Quick",
+      "description": "From artbooks to vinyl",
+      "image": "https://cdn.mos.cms.futurecdn.net/jgungLd6S5WzFiq3k3aQ4Y-2560-80.jpg",
+      "category": "黑膠／唱盤",
+      "articleType": "其他"
+    },
+    {
+      "source": "BGR",
+      "title": "8 Major AV Receiver Brands, Ranked - BGR",
+      "url": "https://www.bgr.com/2331583/av-receiver-brands-ranked-worst-best/",
+      "publishedAt": "2026-12-07T15:02:00.000Z",
+      "author": "Levin Roy",
+      "description": "At the heart of every good home entertainment system is the AV receiver, and each of these brands has a wealth of options across budgets for every home theater.",
+      "image": "https://www.bgr.com/img/gallery/8-major-av-receiver-brands-ranked/l-intro-1796073518.jpg",
+      "category": "DAC／擴大機",
+      "articleType": "其他"
+    },
+    {
+      "source": "What Hi-Fi?",
+      "title": "Just bought a soundbar in the Black Friday sales? Here are tips, tricks and the settings to look at first",
+      "url": "https://www.whathifi.com/tv-home-cinema/soundbars/just-bought-a-soundbar-in-the-black-friday-sales-here-are-tips-tricks-and-the-settings-to-look-at-first",
+      "publishedAt": "2026-12-07T14:05:19.000Z",
+      "author": "Daniel Furn",
+      "description": "Finding a good soundbar deal is just the start…",
+      "image": "https://cdn.mos.cms.futurecdn.net/Cs9UrHpQowMigQZFPA9NCL-1920-80.jpg",
+      "category": "Soundbar",
+      "articleType": "其他"
+    },
+    {
+      "source": "BGR",
+      "title": "The Simple Reason Your AirPods Shouldn't Be In Your Luggage - BGR",
+      "url": "https://www.bgr.com/2330495/why-airpods-shouldnt-be-in-luggage/",
+      "publishedAt": "2026-12-07T13:47:00.000Z",
+      "author": "Ethan Stinson",
+      "description": "Packing your AirPods for a flight might seem straightforward, but there are some important rules about electronics and luggage that travelers should know.",
+      "image": "https://www.bgr.com/img/gallery/the-simple-reason-your-airpods-shouldnt-be-in-your-luggage/l-intro-1796036612.jpg",
+      "category": "耳機",
+      "articleType": "其他"
+    },
+    {
+      "source": "Engadget",
+      "title": "Why your next set of tires might have Bluetooth - Engadget",
+      "url": "https://www.engadget.com/2336133/pirelli-cyber-tire-first-drive/",
+      "publishedAt": "2026-12-07T12:30:00.000Z",
+      "author": "Tim Stevens",
+      "description": "Pirelli thinks you're ready to enter the smart tire era.",
+      "image": "https://www.engadget.com/img/gallery/why-your-next-set-of-tires-might-have-bluetooth/l-intro-1796401425.jpg",
+      "category": "其他音訊",
+      "articleType": "其他"
+    },
+    {
+      "source": "What Hi-Fi?",
+      "title": "Luxsin's feature-packed DAC and headphone amp wants to be at \"the centre of your desktop system\"",
+      "url": "https://www.whathifi.com/hi-fi/headphone-amplifiers/luxsins-feature-packed-dac-and-headphone-amp-wants-to-be-at-the-centre-of-your-desktop-system",
+      "publishedAt": "2026-12-07T12:14:25.000Z",
+      "author": "Harry McKerrell",
+      "description": "Luxsin's B9 can act as a DAC, a headphone amp and a preamplifier",
+      "image": "https://cdn.mos.cms.futurecdn.net/6HpECQuwkkMJpaN5rmsc4-2560-80.jpg",
+      "category": "耳機",
+      "articleType": "其他"
+    },
     {
       "source": "BGR",
       "title": "4 Compact Smart Speakers Perfect For Your Home's Entryway - BGR",
@@ -35,17 +277,6 @@
       "image": "https://cdn.mos.cms.futurecdn.net/JCyYTpuK9wvmoiwW3NuxMW-1888-80.jpg",
       "category": "串流播放器",
       "articleType": "其他"
-    },
-    {
-      "source": "The Verge",
-      "title": "YouTube is demonetizing AI music",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
-      "publishedAt": "2026-12-06T16:21:15.000Z",
-      "author": "Terrence O'Brien",
-      "description": "Google is also launching an AI likeness detection tool for singing voices.",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK467_AI_Music.webp?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-      "category": "其他音訊",
-      "articleType": "新聞"
     },
     {
       "source": "TechRadar",
@@ -2738,7 +2969,7 @@
       "publishedAt": "2026-11-26T13:00:00.000Z",
       "author": "Simon Warren",
       "description": "Find out how to watch the 2026-2027 UCI Cyclocross World Cup from anywhere in the world",
-      "image": "https://cdn.mos.cms.futurecdn.net/Abnkm6zMxzCbiyrYQMprBX-2560-80.jpg",
+      "image": "https://cdn.mos.cms.futurecdn.net/A6grqFxNE2EUdKDXcU2XMo-2560-80.jpg",
       "category": "串流播放器",
       "articleType": "其他"
     },
@@ -3280,17 +3511,6 @@
       "image": "https://cdn.mos.cms.futurecdn.net/yk9zPUi6fcBCef3MPzH62h-2560-80.jpg",
       "category": "黑膠／唱盤",
       "articleType": "新聞"
-    },
-    {
-      "source": "TechRadar",
-      "title": "The clock is ticking on these Apple Black Friday deals — save on AirPods, AirTags and Apple Pencils before midnight",
-      "url": "https://www.techradar.com/audio/earbuds-airpods/the-clock-is-ticking-on-these-apple-black-friday-deals-save-on-airpods-airtags-and-apple-pencils-before-midnight",
-      "publishedAt": "2026-11-24T23:24:46.000Z",
-      "author": "Nico Arboleda",
-      "description": "Amazon has added some extra discounts for a limited time, with some hitting all-time low prices",
-      "image": "https://cdn.mos.cms.futurecdn.net/UcTZbw8RvdHjQTusMSoxKa-1920-80.jpg",
-      "category": "耳機",
-      "articleType": "其他"
     },
     {
       "source": "Tom's Guide",
@@ -4690,6 +4910,17 @@
       "articleType": "其他"
     },
     {
+      "source": "The Verge",
+      "title": "I let Apple’s always-listening AI summarize my life for two weeks",
+      "url": "https://www.theverge.com/tech/1037100/apple-siri-recap-audio-intelligence-hands-on",
+      "publishedAt": "2026-11-19T13:00:00.000Z",
+      "author": "Victoria Song",
+      "description": "I’m left asking myself: was it worth it?",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268874_siri_recaps_AKrales_0070.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "category": "其他音訊",
+      "articleType": "評測"
+    },
+    {
       "source": "What Hi-Fi?",
       "title": "I tried this streaming service – and it's a must-have for classical music fans",
       "url": "https://www.whathifi.com/streaming-entertainment/tv-streaming-services/this-niche-streaming-service-brings-dolby-atmos-classical-concerts-to-your-living-room-and-it-blew-me-away",
@@ -5483,11 +5714,11 @@
     },
     {
       "source": "What Hi-Fi?",
-      "title": "How to watch I’m A Celebrity…Get Me Out of Here! 2026: Live stream for free from anywhere",
+      "title": "How to watch I’m A Celebrity…Get Me Out of Here! 2026 Final: Live stream for free from anywhere",
       "url": "https://www.whathifi.com/streaming-entertainment/how-to-watch-im-a-celebrity-get-me-out-of-here-2026-free",
       "publishedAt": "2026-11-15T15:00:00.000Z",
       "author": "Krishi Chowdhary",
-      "description": "The jungle is getting quieter as the final four prepare to face Celebrity Cyclone",
+      "description": "Wayne Rooney, Leigh Francis, and Chloe Burrows battle for the jungle crown",
       "image": "https://cdn.mos.cms.futurecdn.net/wW3sVBxVFun3TTDRBhE4jR-830-80.jpg",
       "category": "串流播放器",
       "articleType": "其他"
@@ -6513,83 +6744,6 @@
       "description": "How to watch Australia vs Samoa live streams from anywhere in the 2026 RLWC semi-final. Free coverage, TV channels and broadcast details from Sydney.",
       "image": "https://cdn.mos.cms.futurecdn.net/X3GihnMpQoZu6aVNWjTCAU-1920-80.jpg",
       "category": "串流播放器",
-      "articleType": "其他"
-    },
-    {
-      "source": "TechRadar",
-      "title": "Creative's XF1 affordable active desktop speakers are 'absolutely ideal for those who want to feel like they’re having plenty of input into the sound they’re experiencing', although they're not truly perfect",
-      "url": "https://www.techradar.com/audio/speakers/creative-xf1-review",
-      "publishedAt": "2026-11-07T18:00:00.000Z",
-      "author": "",
-      "description": "Creative is no stranger to the affordable-yet-high-achieving speaker system — and with the XF1 it will be hoping lightning will strike for the umpteenth time…",
-      "image": "https://cdn.mos.cms.futurecdn.net/pnBYk39dnDkDUaU5ELNeX4-2560-80.jpg",
-      "category": "喇叭",
-      "articleType": "評測"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "I'm a big fan of Filmmaker Mode – but it's in a bit of a weird place right now",
-      "url": "https://www.whathifi.com/tv-home-cinema/televisions/im-a-big-fan-of-filmmaker-mode-but-its-in-a-bit-of-a-weird-place-right-now",
-      "publishedAt": "2026-11-07T15:39:47.000Z",
-      "author": "Lewis Empson",
-      "description": "Is Filmmaker Mode the all-in-one solution we once thought it was?",
-      "image": "https://cdn.mos.cms.futurecdn.net/dv9V8uLXB53bVD5WHbu24K-992-80.jpg",
-      "category": "其他音訊",
-      "articleType": "其他"
-    },
-    {
-      "source": "BGR",
-      "title": "7 Useful Apps That Can Control Your Home Audio System - BGR",
-      "url": "https://www.bgr.com/2305032/useful-apps-can-control-home-audio-system/",
-      "publishedAt": "2026-11-07T15:02:00.000Z",
-      "author": "Asad Khan",
-      "description": "There are several useful apps available that can help you control your home audio system. Among the most useful are Google Home, Bose, and Yamaha MusicCast.",
-      "image": "https://www.bgr.com/img/gallery/7-useful-apps-that-can-control-your-home-audio-system/l-intro-1793633629.jpg",
-      "category": "其他音訊",
-      "articleType": "其他"
-    },
-    {
-      "source": "SoundGuys",
-      "title": "3 Bluetooth speakers I'd buy instead of those CMF Milk Cartons",
-      "url": "https://www.soundguys.com/cmf-speaker-alternatives-165924/",
-      "publishedAt": "2026-11-07T10:30:11.000Z",
-      "author": "Dave Carr",
-      "description": "CMF's Speaker S and Speaker M sound pretty good, but these three Bluetooth speakers offer more bass, practical features, and better value.",
-      "image": "https://www.soundguys.com/wp-content/uploads/2026/11/CMF-Speaker-S-and-M-alternatives-1-scaled.jpeg",
-      "category": "喇叭",
-      "articleType": "其他"
-    },
-    {
-      "source": "SoundGuys",
-      "title": "I've been loyal to AirPods for years, but these Sennheiser earbuds changed my mind",
-      "url": "https://www.soundguys.com/sennheiser-momentum-true-wireless-5-changed-my-mind-165982/",
-      "publishedAt": "2026-11-07T10:00:23.000Z",
-      "author": "Sanuj Bhatia",
-      "description": "After a month with the Sennheiser Momentum True Wireless 5, I'm finally ready to replace my AirPods Pro 3. Here's why.",
-      "image": "https://www.soundguys.com/wp-content/uploads/2026/11/sennheiser-vs-airpods-pro-3-1.jpg",
-      "category": "耳機",
-      "articleType": "其他"
-    },
-    {
-      "source": "SoundGuys",
-      "title": "I tried Sony’s revived Walkman headphones, and nostalgia only goes so far",
-      "url": "https://www.soundguys.com/sony-mdr-3r-review-165990/",
-      "publishedAt": "2026-11-07T09:30:10.000Z",
-      "author": "Christian Thomas",
-      "description": "Interested in retro headphones? Sony re-released the MDR-3, now in USB-C form. We see if it's any good in our Sony MDR-3R review.",
-      "image": "https://www.soundguys.com/wp-content/uploads/2026/11/SG_Sony-MDR-3R-USB-C-01.jpg",
-      "category": "耳機",
-      "articleType": "評測"
-    },
-    {
-      "source": "SoundGuys",
-      "title": "Headphone apps keep making me create an account, and I’m done.",
-      "url": "https://www.soundguys.com/headphone-apps-keep-making-me-create-an-account-and-im-done-165780/",
-      "publishedAt": "2026-11-07T09:00:55.000Z",
-      "author": "Christian Thomas",
-      "description": "Why does every headphone company seem to want you to make an account? Most of your headphones' features don't need it!",
-      "image": "https://www.soundguys.com/wp-content/uploads/2026/11/apps-install-hero.jpg",
-      "category": "耳機",
       "articleType": "其他"
     }
   ]
