@@ -1,23 +1,12 @@
 {
-  "generatedAt": "2026-12-09T06:36:08.524Z",
+  "generatedAt": "2026-12-09T07:39:02.399Z",
   "days": 30,
-  "count": 638,
+  "count": 637,
   "articles": [
     {
       "source": "Tom's Guide",
       "title": "Best Christmas gifts for Australian men in 2026 — 24 practical and thoughtful present ideas from headphones to blenders, tool kits and packing cubes",
       "url": "https://www.tomsguide.com/sales-events/christmas-gifts-for-men-au",
-      "publishedAt": "2026-12-09T02:13:13.000Z",
-      "author": "Lucy Scotting",
-      "description": "Shop gaming gear, personal grooming kits, shoes and tech",
-      "image": "https://cdn.mos.cms.futurecdn.net/6yTCLRB4DQ2ZiRct5di775-2120-80.jpg",
-      "category": "耳機",
-      "articleType": "其他"
-    },
-    {
-      "source": "Tom's Guide",
-      "title": "Best Christmas gifts for Australian men in 2026 — 24 practical and thoughtful present ideas from headphones to blenders, tool kits and packing cubes",
-      "url": "https://www.tomsguide.com/au/sales-events/christmas-gifts-for-men-au",
       "publishedAt": "2026-12-09T02:13:13.000Z",
       "author": "Lucy Scotting",
       "description": "Shop gaming gear, personal grooming kits, shoes and tech",
@@ -1270,17 +1259,6 @@
     },
     {
       "source": "TechRadar",
-      "title": "Can't find your Spotify Wrapped 2026? These tried-and-tested fixes to help it to show up",
-      "url": "https://www.techradar.com/audio/spotify/spotify-wrapped-2026-not-working-try-these-3-fixes-to-help-it-show-up",
-      "publishedAt": "2026-12-02T13:00:00.000Z",
-      "author": "Mark Wilson",
-      "description": "Spotify Wrapped 2026 is rolling out now, but what if you can't see your recap? Try these potential fixes to help you join the party.",
-      "image": "https://cdn.mos.cms.futurecdn.net/z8roqBoyBfedvkhv4ZryzT-2000-80.jpg",
-      "category": "其他音訊",
-      "articleType": "評測"
-    },
-    {
-      "source": "TechRadar",
       "title": "My 5 favorite Spotify Wrapped 2026 features in this year's recap — from Time Machine to Sound Status",
       "url": "https://www.techradar.com/audio/spotify/spotify-wrapped-2026-is-live-heres-how-to-find-it-and-my-5-favorite-new-features",
       "publishedAt": "2026-12-02T13:00:00.000Z",
@@ -1289,6 +1267,17 @@
       "image": "https://cdn.mos.cms.futurecdn.net/TdCLwWkepvudMpMuAnF8Jj-2560-80.jpg",
       "category": "其他音訊",
       "articleType": "其他"
+    },
+    {
+      "source": "TechRadar",
+      "title": "Can't find your Spotify Wrapped 2026? These tried-and-tested fixes to help it to show up",
+      "url": "https://www.techradar.com/audio/spotify/spotify-wrapped-2026-not-working-try-these-3-fixes-to-help-it-show-up",
+      "publishedAt": "2026-12-02T13:00:00.000Z",
+      "author": "Mark Wilson",
+      "description": "Spotify Wrapped 2026 is rolling out now, but what if you can't see your recap? Try these potential fixes to help you join the party.",
+      "image": "https://cdn.mos.cms.futurecdn.net/z8roqBoyBfedvkhv4ZryzT-2000-80.jpg",
+      "category": "其他音訊",
+      "articleType": "評測"
     },
     {
       "source": "Tom's Guide",
