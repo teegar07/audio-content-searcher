@@ -1,12 +1,23 @@
 {
-  "generatedAt": "2026-12-09T05:23:53.724Z",
+  "generatedAt": "2026-12-09T06:36:08.524Z",
   "days": 30,
-  "count": 637,
+  "count": 638,
   "articles": [
     {
       "source": "Tom's Guide",
       "title": "Best Christmas gifts for Australian men in 2026 — 24 practical and thoughtful present ideas from headphones to blenders, tool kits and packing cubes",
       "url": "https://www.tomsguide.com/sales-events/christmas-gifts-for-men-au",
+      "publishedAt": "2026-12-09T02:13:13.000Z",
+      "author": "Lucy Scotting",
+      "description": "Shop gaming gear, personal grooming kits, shoes and tech",
+      "image": "https://cdn.mos.cms.futurecdn.net/6yTCLRB4DQ2ZiRct5di775-2120-80.jpg",
+      "category": "耳機",
+      "articleType": "其他"
+    },
+    {
+      "source": "Tom's Guide",
+      "title": "Best Christmas gifts for Australian men in 2026 — 24 practical and thoughtful present ideas from headphones to blenders, tool kits and packing cubes",
+      "url": "https://www.tomsguide.com/au/sales-events/christmas-gifts-for-men-au",
       "publishedAt": "2026-12-09T02:13:13.000Z",
       "author": "Lucy Scotting",
       "description": "Shop gaming gear, personal grooming kits, shoes and tech",
