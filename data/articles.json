@@ -1,8 +1,19 @@
 {
-  "generatedAt": "2026-12-09T00:51:12.725Z",
+  "generatedAt": "2026-12-09T03:15:49.319Z",
   "days": 30,
-  "count": 636,
+  "count": 637,
   "articles": [
+    {
+      "source": "Tom's Guide",
+      "title": "Best Christmas gifts for Australian men in 2026 — 24 practical and thoughtful present ideas from headphones to blenders, tool kits and packing cubes",
+      "url": "https://www.tomsguide.com/sales-events/christmas-gifts-for-men-au",
+      "publishedAt": "2026-12-09T02:13:13.000Z",
+      "author": "Lucy Scotting",
+      "description": "Shop gaming gear, personal grooming kits, shoes and tech",
+      "image": "https://cdn.mos.cms.futurecdn.net/6yTCLRB4DQ2ZiRct5di775-2120-80.jpg",
+      "category": "耳機",
+      "articleType": "其他"
+    },
     {
       "source": "What Hi-Fi?",
       "title": "How to watch Rock & Roll Hall of Fame Induction Ceremony 2026 from anywhere",
@@ -170,17 +181,6 @@
     },
     {
       "source": "TechRadar",
-      "title": "Linn 343 Exakt Integrated active speaker system review: stunningly complete and convincing floorstanders",
-      "url": "https://www.techradar.com/audio/speakers/linn-exact-integrated-active-speaker-review",
-      "publishedAt": "2026-12-08T16:00:00.000Z",
-      "author": "",
-      "description": "Linn has crammed all of its very many bespoke technologies into a remarkably compact pair of active loudspeakers with the aim of producing a system worthy of the description ‘reference’...",
-      "image": "https://cdn.mos.cms.futurecdn.net/ucnuZyjYZAe2dDna4Msmqd-2560-80.jpg",
-      "category": "喇叭",
-      "articleType": "評測"
-    },
-    {
-      "source": "TechRadar",
       "title": "Nothing unveils the Nothing Ear (Note), AI audio hardware that’s all business",
       "url": "https://www.techradar.com/ai-platforms-assistants/nothing-unveils-nothing-ear-note",
       "publishedAt": "2026-12-08T16:00:00.000Z",
@@ -189,6 +189,17 @@
       "image": "https://cdn.mos.cms.futurecdn.net/fUz3mWmqCDoThdhT3JFtii-1920-80.jpg",
       "category": "耳機",
       "articleType": "新聞"
+    },
+    {
+      "source": "TechRadar",
+      "title": "Linn 343 Exakt Integrated active speaker system review: stunningly complete and convincing floorstanders",
+      "url": "https://www.techradar.com/audio/speakers/linn-exact-integrated-active-speaker-review",
+      "publishedAt": "2026-12-08T16:00:00.000Z",
+      "author": "",
+      "description": "Linn has crammed all of its very many bespoke technologies into a remarkably compact pair of active loudspeakers with the aim of producing a system worthy of the description ‘reference’...",
+      "image": "https://cdn.mos.cms.futurecdn.net/ucnuZyjYZAe2dDna4Msmqd-2560-80.jpg",
+      "category": "喇叭",
+      "articleType": "評測"
     },
     {
       "source": "SoundGuys",
@@ -467,14 +478,14 @@
     },
     {
       "source": "TechRadar",
-      "title": "'A small price to pay for open-back perfection': HEDD's superb new HEDDphone DX master the lows and gain five sweet stars",
-      "url": "https://www.techradar.com/audio/headphones/hedd-heddphone-dx-review",
+      "title": "Ready to upgrade your vinyl setup? Enter our Victrola turntable-speaker giveaway",
+      "url": "https://www.techradar.com/audio/want-to-upgrade-your-vinyl-setup-dont-let-this-victrola-turntable-speaker-giveaway-spin-past-you",
       "publishedAt": "2026-12-07T16:00:00.000Z",
-      "author": "",
-      "description": "The HEDDphone D1 headphones are a stunning pair of mid-budget over-ears, with a proprietary driver design that kills audiophile-grade options three times the price",
-      "image": "https://cdn.mos.cms.futurecdn.net/BbpZZgEp72o6Qxtp4j8tJ6-2327-80.jpg",
-      "category": "耳機",
-      "articleType": "評測"
+      "author": "Amelia Schwanke",
+      "description": "Take your shot at winning a Victrola Wave turntable and Tempo Bluetooth Bookshelf speakers.",
+      "image": "https://cdn.mos.cms.futurecdn.net/EmceL7wGGA2buy4aBwQCPf-1920-80.jpg",
+      "category": "喇叭",
+      "articleType": "其他"
     },
     {
       "source": "TechRadar",
@@ -489,14 +500,14 @@
     },
     {
       "source": "TechRadar",
-      "title": "Ready to upgrade your vinyl setup? Enter our Victrola turntable-speaker giveaway",
-      "url": "https://www.techradar.com/audio/want-to-upgrade-your-vinyl-setup-dont-let-this-victrola-turntable-speaker-giveaway-spin-past-you",
+      "title": "'A small price to pay for open-back perfection': HEDD's superb new HEDDphone DX master the lows and gain five sweet stars",
+      "url": "https://www.techradar.com/audio/headphones/hedd-heddphone-dx-review",
       "publishedAt": "2026-12-07T16:00:00.000Z",
-      "author": "Amelia Schwanke",
-      "description": "Take your shot at winning a Victrola Wave turntable and Tempo Bluetooth Bookshelf speakers.",
-      "image": "https://cdn.mos.cms.futurecdn.net/EmceL7wGGA2buy4aBwQCPf-1920-80.jpg",
-      "category": "喇叭",
-      "articleType": "其他"
+      "author": "",
+      "description": "The HEDDphone D1 headphones are a stunning pair of mid-budget over-ears, with a proprietary driver design that kills audiophile-grade options three times the price",
+      "image": "https://cdn.mos.cms.futurecdn.net/BbpZZgEp72o6Qxtp4j8tJ6-2327-80.jpg",
+      "category": "耳機",
+      "articleType": "評測"
     },
     {
       "source": "SoundGuys",
@@ -1248,17 +1259,6 @@
     },
     {
       "source": "TechRadar",
-      "title": "Can't find your Spotify Wrapped 2026? These tried-and-tested fixes to help it to show up",
-      "url": "https://www.techradar.com/audio/spotify/spotify-wrapped-2026-not-working-try-these-3-fixes-to-help-it-show-up",
-      "publishedAt": "2026-12-02T13:00:00.000Z",
-      "author": "Mark Wilson",
-      "description": "Spotify Wrapped 2026 is rolling out now, but what if you can't see your recap? Try these potential fixes to help you join the party.",
-      "image": "https://cdn.mos.cms.futurecdn.net/z8roqBoyBfedvkhv4ZryzT-2000-80.jpg",
-      "category": "其他音訊",
-      "articleType": "評測"
-    },
-    {
-      "source": "TechRadar",
       "title": "My 5 favorite Spotify Wrapped 2026 features in this year's recap — from Time Machine to Sound Status",
       "url": "https://www.techradar.com/audio/spotify/spotify-wrapped-2026-is-live-heres-how-to-find-it-and-my-5-favorite-new-features",
       "publishedAt": "2026-12-02T13:00:00.000Z",
@@ -1267,6 +1267,17 @@
       "image": "https://cdn.mos.cms.futurecdn.net/TdCLwWkepvudMpMuAnF8Jj-2560-80.jpg",
       "category": "其他音訊",
       "articleType": "其他"
+    },
+    {
+      "source": "TechRadar",
+      "title": "Can't find your Spotify Wrapped 2026? These tried-and-tested fixes to help it to show up",
+      "url": "https://www.techradar.com/audio/spotify/spotify-wrapped-2026-not-working-try-these-3-fixes-to-help-it-show-up",
+      "publishedAt": "2026-12-02T13:00:00.000Z",
+      "author": "Mark Wilson",
+      "description": "Spotify Wrapped 2026 is rolling out now, but what if you can't see your recap? Try these potential fixes to help you join the party.",
+      "image": "https://cdn.mos.cms.futurecdn.net/z8roqBoyBfedvkhv4ZryzT-2000-80.jpg",
+      "category": "其他音訊",
+      "articleType": "評測"
     },
     {
       "source": "Tom's Guide",
