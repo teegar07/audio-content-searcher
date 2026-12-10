@@ -1,8 +1,19 @@
 {
-  "generatedAt": "2026-12-10T10:20:01.003Z",
+  "generatedAt": "2026-12-10T11:11:26.845Z",
   "days": 30,
-  "count": 647,
+  "count": 649,
   "articles": [
+    {
+      "source": "Tom's Guide",
+      "title": "The makers of the Commodore 64 (yes, the computer) designed these $50 retro-looking wired earbuds — here’s what I really think of the Talkback",
+      "url": "https://www.tomsguide.com/audio/earbuds/commodore-talkback-iems-review",
+      "publishedAt": "2026-12-10T10:45:05.000Z",
+      "author": "",
+      "description": "Retro looks, FiiO-powered hooks",
+      "image": "https://cdn.mos.cms.futurecdn.net/bbsG8apV3BaJFdswLgkijJ-1920-80.jpg",
+      "category": "耳機",
+      "articleType": "評測"
+    },
     {
       "source": "SoundGuys",
       "title": "3 open earbuds I'd buy instead of the Samsung Galaxy Buds On",
@@ -456,17 +467,6 @@
     },
     {
       "source": "TechRadar",
-      "title": "Linn 343 Exakt Integrated active speaker system review: stunningly complete and convincing floorstanders",
-      "url": "https://www.techradar.com/audio/speakers/linn-exact-integrated-active-speaker-review",
-      "publishedAt": "2026-12-08T16:00:00.000Z",
-      "author": "",
-      "description": "Linn has crammed all of its very many bespoke technologies into a remarkably compact pair of active loudspeakers with the aim of producing a system worthy of the description ‘reference’...",
-      "image": "https://cdn.mos.cms.futurecdn.net/ucnuZyjYZAe2dDna4Msmqd-2560-80.jpg",
-      "category": "喇叭",
-      "articleType": "評測"
-    },
-    {
-      "source": "TechRadar",
       "title": "Nothing unveils the Nothing Ear (Note), AI audio hardware that’s all business",
       "url": "https://www.techradar.com/ai-platforms-assistants/nothing-unveils-nothing-ear-note",
       "publishedAt": "2026-12-08T16:00:00.000Z",
@@ -475,6 +475,17 @@
       "image": "https://cdn.mos.cms.futurecdn.net/fUz3mWmqCDoThdhT3JFtii-1920-80.jpg",
       "category": "耳機",
       "articleType": "新聞"
+    },
+    {
+      "source": "TechRadar",
+      "title": "Linn 343 Exakt Integrated active speaker system review: stunningly complete and convincing floorstanders",
+      "url": "https://www.techradar.com/audio/speakers/linn-exact-integrated-active-speaker-review",
+      "publishedAt": "2026-12-08T16:00:00.000Z",
+      "author": "",
+      "description": "Linn has crammed all of its very many bespoke technologies into a remarkably compact pair of active loudspeakers with the aim of producing a system worthy of the description ‘reference’...",
+      "image": "https://cdn.mos.cms.futurecdn.net/ucnuZyjYZAe2dDna4Msmqd-2560-80.jpg",
+      "category": "喇叭",
+      "articleType": "評測"
     },
     {
       "source": "SoundGuys",
@@ -764,17 +775,6 @@
     },
     {
       "source": "TechRadar",
-      "title": "Want to get into vinyl? Win a Majority turntable-speaker combo",
-      "url": "https://www.techradar.com/audio/looking-to-get-into-vinyl-heres-your-chance-to-win-a-ready-to-play-turntable-and-speaker-starter-kit-from-majority",
-      "publishedAt": "2026-12-07T16:00:00.000Z",
-      "author": "Amelia Schwanke",
-      "description": "Be in with a chance of winning a Majority Auto Bluetooth turntable and D50X speakers.",
-      "image": "https://cdn.mos.cms.futurecdn.net/LEuCidYSyckxB5Ft7yB27a-1920-80.jpg",
-      "category": "喇叭",
-      "articleType": "其他"
-    },
-    {
-      "source": "TechRadar",
       "title": "'A small price to pay for open-back perfection': HEDD's superb new HEDDphone DX master the lows and gain five sweet stars",
       "url": "https://www.techradar.com/audio/headphones/hedd-heddphone-dx-review",
       "publishedAt": "2026-12-07T16:00:00.000Z",
@@ -783,6 +783,17 @@
       "image": "https://cdn.mos.cms.futurecdn.net/BbpZZgEp72o6Qxtp4j8tJ6-2327-80.jpg",
       "category": "耳機",
       "articleType": "評測"
+    },
+    {
+      "source": "TechRadar",
+      "title": "Want to get into vinyl? Win a Majority turntable-speaker combo",
+      "url": "https://www.techradar.com/audio/looking-to-get-into-vinyl-heres-your-chance-to-win-a-ready-to-play-turntable-and-speaker-starter-kit-from-majority",
+      "publishedAt": "2026-12-07T16:00:00.000Z",
+      "author": "Amelia Schwanke",
+      "description": "Be in with a chance of winning a Majority Auto Bluetooth turntable and D50X speakers.",
+      "image": "https://cdn.mos.cms.futurecdn.net/LEuCidYSyckxB5Ft7yB27a-1920-80.jpg",
+      "category": "喇叭",
+      "articleType": "其他"
     },
     {
       "source": "SoundGuys",
@@ -5336,6 +5347,17 @@
       "description": "Bose's QC Ultra Headphones (2nd Gen) are 18% off on Amazon this Black Friday season, with CustomTune and up to 30 hours of battery.",
       "image": "https://www.soundguys.com/wp-content/uploads/2025/09/bose-quietcomfort-ultra-2nd-gen007-scaled.jpg",
       "category": "耳機",
+      "articleType": "其他"
+    },
+    {
+      "source": "SoundGuys",
+      "title": "Bose's Smart Ultra Dolby Atmos soundbar is 35% off on Amazon",
+      "url": "https://www.soundguys.com/bose-smart-ultra-soundbar-amazon-deal-166500/",
+      "publishedAt": "2026-11-20T10:49:04.000Z",
+      "author": "Matt Horne",
+      "description": "The Bose Smart Ultra Soundbar is down to $649 on Amazon, matching its lowest price. It has Dolby Atmos, AI Dialogue Mode, and HDMI eARC.",
+      "image": "https://www.soundguys.com/wp-content/uploads/2023/12/Bose-Smart-Ultra-Soundbar-Promo-Image.jpg",
+      "category": "Soundbar",
       "articleType": "其他"
     },
     {
