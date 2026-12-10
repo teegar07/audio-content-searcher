@@ -1,8 +1,272 @@
 {
-  "generatedAt": "2026-12-09T07:39:02.399Z",
+  "generatedAt": "2026-12-10T00:51:02.688Z",
   "days": 30,
-  "count": 637,
+  "count": 646,
   "articles": [
+    {
+      "source": "BGR",
+      "title": "Spotify Gets A Major Audiobook Upgrade — For A Price - BGR",
+      "url": "https://www.bgr.com/2341185/spotify-audiobook-upgrade-unlimited-listening/",
+      "publishedAt": "2026-12-09T20:17:00.000Z",
+      "author": "Jonathan Sayers",
+      "description": "Spotify is giving audiobook listeners a way to get through books without worrying about their listening hours, but only certain titles qualify.",
+      "image": "https://www.bgr.com/img/gallery/spotify-gets-a-major-audiobook-upgrade-for-a-price/l-intro-1796840408.jpg",
+      "category": "其他音訊",
+      "articleType": "其他"
+    },
+    {
+      "source": "TechRadar",
+      "title": "I switched from a soundbar to an LCR system, and it’s so much better for big-screen TVs",
+      "url": "https://www.techradar.com/televisions/home-theater/i-switched-from-a-soundbar-to-an-lcr-system-and-its-so-much-better-for-big-screen-tvs",
+      "publishedAt": "2026-12-09T17:12:38.000Z",
+      "author": "James Davidson",
+      "description": "The best sound for big-screen TVs",
+      "image": "https://cdn.mos.cms.futurecdn.net/LJN6vRuyqMXBehBxRuPeeV-2560-80.jpg",
+      "category": "Soundbar",
+      "articleType": "其他"
+    },
+    {
+      "source": "SoundGuys",
+      "title": "Soundcore V20i open-ear earbuds are back to half price",
+      "url": "https://www.soundguys.com/soundcore-v20i-open-ear-earbuds-deal-167376/",
+      "publishedAt": "2026-12-09T16:51:41.000Z",
+      "author": "Matt Horne",
+      "description": "The Soundcore V20i are $24.99 on Amazon, with 16mm drivers, four adjustable ear hook positions, IP55 protection, and multipoint.",
+      "image": "https://www.soundguys.com/wp-content/uploads/2026/11/Soundcore-V20i-Featured.jpg",
+      "category": "耳機",
+      "articleType": "其他"
+    },
+    {
+      "source": "Tom's Guide",
+      "title": "Bose just launched its holiday sale on Amazon — here are 13 deals worth shopping",
+      "url": "https://www.tomsguide.com/audio/bose-just-launched-its-holiday-sale-on-amazon-shop-headphones-earbuds-and-speakers-starting-at-just-usd59",
+      "publishedAt": "2026-12-09T16:50:23.000Z",
+      "author": "Olivia Halevy",
+      "description": "Amazon is knocking up to 53% off Bose speakers and headphones ahead of the holidays. Check out my favorite picks from the sale.",
+      "image": "https://cdn.mos.cms.futurecdn.net/9c7t24ynNYRJa5WF6di6CB-2560-80.jpg",
+      "category": "耳機",
+      "articleType": "新聞"
+    },
+    {
+      "source": "SoundGuys",
+      "title": "TOZO NC9 noise canceling earbuds drop to $26.54",
+      "url": "https://www.soundguys.com/tozo-nc9-deal-167375/",
+      "publishedAt": "2026-12-09T16:47:05.000Z",
+      "author": "Matt Horne",
+      "description": "Get 34% off the TOZO NC9 on Amazon, hybrid noise canceling earbuds with a transparency mode, IPX8 protection, and 32 EQ presets.",
+      "image": "https://www.soundguys.com/wp-content/uploads/2022/10/tozo-nc9-buds-scaled.jpg",
+      "category": "耳機",
+      "articleType": "其他"
+    },
+    {
+      "source": "What Hi-Fi?",
+      "title": "Atlas Element RCA R1 review",
+      "url": "https://www.whathifi.com/av/cables/atlas-element-rca-r1",
+      "publishedAt": "2026-12-09T16:34:28.000Z",
+      "author": "",
+      "description": "A capable and unfussy analogue interconnect",
+      "image": "https://cdn.mos.cms.futurecdn.net/x4Rnmwqo7DPQveYQWmf4Ad-1920-80.jpg",
+      "category": "其他音訊",
+      "articleType": "評測"
+    },
+    {
+      "source": "What Hi-Fi?",
+      "title": "Could Atlas' Element R1 be the speaker cable upgrade you’ve been waiting for?",
+      "url": "https://www.whathifi.com/av/cables/atlas-element-speaker-r1",
+      "publishedAt": "2026-12-09T16:34:05.000Z",
+      "author": "",
+      "description": "The Atlas Element Speaker R1 cable will do a lot of things right for a broad range of systems.",
+      "image": "https://cdn.mos.cms.futurecdn.net/GK4TbUsHQLtNJSuJhnEd4g-1920-80.jpg",
+      "category": "喇叭",
+      "articleType": "其他"
+    },
+    {
+      "source": "TechRadar",
+      "title": "Our favorite budget audiophile brand has a cool new CD player — and it has some really smart tricks up its sleeve beyond just playing discs, despite being affordable",
+      "url": "https://www.techradar.com/audio/portable-media-players/this-retro-futuristic-cd-player-is-affordable-portable-and-has-a-huge-list-of-features-including-cd-burning-bluetooth-support-doubling-as-a-dac-amp-for-wired-earbuds-and-easy-audio-presets",
+      "publishedAt": "2026-12-09T16:26:12.000Z",
+      "author": "Tom Bedford",
+      "description": "One of our favorite hi-fi makers has returned with a new affordable CD player: meet the Fiio DM11.",
+      "image": "https://cdn.mos.cms.futurecdn.net/dBLt2fCTLpvy6NYx4fj2B-1088-80.jpg",
+      "category": "耳機",
+      "articleType": "其他"
+    },
+    {
+      "source": "SoundGuys",
+      "title": "Stay aware on your runs with $35 off the Soundcore C50i",
+      "url": "https://www.soundguys.com/soundcore-c50i-clip-on-earbuds-deal-167374/",
+      "publishedAt": "2026-12-09T16:09:48.000Z",
+      "author": "Matt Horne",
+      "description": "The Soundcore C50i are $34.99 on Amazon, a great price on lightweight clip-on earbuds built for runs, workouts, and commutes.",
+      "image": "https://www.soundguys.com/wp-content/uploads/2026/07/Anker-Soundcore-C50i-Open-Ear-Earbuds-Press-Image.jpg",
+      "category": "耳機",
+      "articleType": "其他"
+    },
+    {
+      "source": "TechRadar",
+      "title": "'Rega sound at a price where Rega hasn’t previously been a part of the conversation': oh, the new Rega Replay is a glorious and inexpensive turntable",
+      "url": "https://www.techradar.com/audio/turntables/rega-sound-at-a-price-where-rega-hasnt-previously-been-a-part-of-the-conversation-oh-the-new-rega-replay-is-a-glorious-and-inexpensive-turntable",
+      "publishedAt": "2026-12-09T16:00:00.000Z",
+      "author": "",
+      "description": "Principles that have produced some of the world’s best high-end turntables, for entry-level money? Keep talking!",
+      "image": "https://cdn.mos.cms.futurecdn.net/AUq99k5eAcqVJ2AaehFviS-2560-80.jpg",
+      "category": "黑膠／唱盤",
+      "articleType": "其他"
+    },
+    {
+      "source": "What Hi-Fi?",
+      "title": "“It's not a sound signature, it's just honesty”: Sonos on how it tunes its speakers",
+      "url": "https://www.whathifi.com/tv-home-cinema/soundbars/sonos-on-how-it-tunes-its-speakers-its-not-a-sound-signature-its-just-honesty",
+      "publishedAt": "2026-12-09T15:58:14.000Z",
+      "author": "Tom Parsons",
+      "description": "Sonos’s Sound Experience Engineer explains why the brand’s speakers are so audibly recognisable, despite not having an overt signature sound",
+      "image": "https://cdn.mos.cms.futurecdn.net/CymMjyZrLTMbx7Th7ffm7H-2560-80.jpg",
+      "category": "Soundbar",
+      "articleType": "其他"
+    },
+    {
+      "source": "What Hi-Fi?",
+      "title": "A snapshot in time: we go back to December 2006 and discover the first Blu-ray players were a flop",
+      "url": "https://www.whathifi.com/av/a-snapshot-in-time-we-go-back-to-december-2006-and-discover-the-first-blu-ray-players-were-a-flop",
+      "publishedAt": "2026-12-09T15:28:51.000Z",
+      "author": "Robyn Quick",
+      "description": "Let’s wind the clock back 20 years",
+      "image": "https://cdn.mos.cms.futurecdn.net/TJuQQMS4ceLyf7Yz9TUXFL-1920-80.jpg",
+      "category": "其他音訊",
+      "articleType": "其他"
+    },
+    {
+      "source": "SoundGuys",
+      "title": "Save $45 on the rugged JBL Flip 6 Bluetooth speaker",
+      "url": "https://www.soundguys.com/jbl-flip-6-speaker-deal-167367/",
+      "publishedAt": "2026-12-09T15:23:45.000Z",
+      "author": "Matt Horne",
+      "description": "Get 35% off the JBL Flip 6, a compact Bluetooth speaker with a two-way driver setup, IP67 protection, and PartyBoost support.",
+      "image": "https://www.soundguys.com/wp-content/uploads/2021/12/JBL-Flip-6-Speaker-Outdoor-By-Fountain-e1639499123231.jpg",
+      "category": "喇叭",
+      "articleType": "其他"
+    },
+    {
+      "source": "SoundGuys",
+      "title": "Sonos Play matches its lowest price with $60 off",
+      "url": "https://www.soundguys.com/sonos-play-speaker-deal-167364/",
+      "publishedAt": "2026-12-09T14:53:28.000Z",
+      "author": "Matt Horne",
+      "description": "The Sonos Play is $239 on Amazon, matching its best price yet. It streams over Wi-Fi or Bluetooth and has a replaceable battery.",
+      "image": "https://www.soundguys.com/wp-content/uploads/2026/03/Sonos-Play-2-1-scaled.jpeg",
+      "category": "喇叭",
+      "articleType": "其他"
+    },
+    {
+      "source": "SoundGuys",
+      "title": "Save $60 on the Soundcore Liberty 5 for quieter commutes",
+      "url": "https://www.soundguys.com/soundcore-liberty-5-price-drop-167363/",
+      "publishedAt": "2026-12-09T14:46:26.000Z",
+      "author": "Matt Horne",
+      "description": "Soundcore's Liberty 5 noise canceling earbuds are down to $69.99 on Amazon, the lowest price we've tracked for them so far.",
+      "image": "https://www.soundguys.com/wp-content/uploads/2025/05/Soundcore-Liberty-5-earbuds-in-case-angle.jpg",
+      "category": "耳機",
+      "articleType": "其他"
+    },
+    {
+      "source": "BGR",
+      "title": "Your Nest Speakers Can Help You Get Ready For Work - Here Are 3 Voice Commands Worth Trying - BGR",
+      "url": "https://www.bgr.com/2337535/google-nest-speaker-voice-commands-worth-trying/",
+      "publishedAt": "2026-12-09T14:17:00.000Z",
+      "author": "Michael Bizzaco",
+      "description": "If you're looking for quick and convenient ways to leverage your smart home tech for less stressful mornings, here's three voice commands worth trying.",
+      "image": "https://www.bgr.com/img/gallery/your-nest-speakers-can-help-you-get-ready-for-work-here-are-3-voice-commands-worth-trying/l-intro-1796641363.jpg",
+      "category": "喇叭",
+      "articleType": "其他"
+    },
+    {
+      "source": "The Verge",
+      "title": "Spotify added a new catalog of unlimited audiobooks",
+      "url": "https://www.theverge.com/tech/1052759/spotify-unlimited-listening-catalog-audiobooks-plus-subscribers",
+      "publishedAt": "2026-12-09T14:09:16.000Z",
+      "author": "Andrew Liszewski",
+      "description": "Spotify is adding unlimited audiobooks for some users.",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK088_VRG_Illo_N_Barclay_1_spotify.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "category": "其他音訊",
+      "articleType": "其他"
+    },
+    {
+      "source": "What Hi-Fi?",
+      "title": "How to watch Arsenal vs Real Madrid: live stream for FREE",
+      "url": "https://www.whathifi.com/streaming-entertainment/how-to-watch/arsenal-vs-real-madrid-champions-league-2026-27-free",
+      "publishedAt": "2026-12-09T13:00:00.000Z",
+      "author": "Aatif Sulleyman",
+      "description": "How to watch Arsenal vs Real Madrid live streams for free from anywhere in the 2026/27 UCL. Team news, free coverage, preview, TV channels, broadcast details.",
+      "image": "https://cdn.mos.cms.futurecdn.net/TNmefo4HHF9SUdJXUQmMqX-2560-80.jpg",
+      "category": "串流播放器",
+      "articleType": "新聞"
+    },
+    {
+      "source": "What Hi-Fi?",
+      "title": "I thought I didn't have space for rear speakers, but JBL's innovative system lets me plug them straight into the soundbar",
+      "url": "https://www.whathifi.com/tv-home-cinema/soundbars/i-thought-i-didnt-have-space-for-rear-speakers-but-jbls-innovative-system-lets-me-plug-them-straight-into-the-soundbar",
+      "publishedAt": "2026-12-09T12:39:47.000Z",
+      "author": "Daniel Furn",
+      "description": "Get immersive surround sound as well as a tidy living room this Christmas",
+      "image": "https://cdn.mos.cms.futurecdn.net/Am4RyvKhVTcMqvhZ6FuANd-1920-80.jpg",
+      "category": "Soundbar",
+      "articleType": "其他"
+    },
+    {
+      "source": "What Hi-Fi?",
+      "title": "The limited-edition Meze Empyrean II Marmura Edition are hand painted and limited to 100 units",
+      "url": "https://www.whathifi.com/headphones/wired-headphones/the-limited-edition-meze-empyrean-ii-marmura-edition-are-hand-painted-and-limited-to-100-units",
+      "publishedAt": "2026-12-09T12:20:54.000Z",
+      "author": "Joe Svetlik",
+      "description": "A unique take on the open-back headphones from 2024",
+      "image": "https://cdn.mos.cms.futurecdn.net/sm2QqUt9e6bAot4XySJr7E-2560-80.jpg",
+      "category": "耳機",
+      "articleType": "其他"
+    },
+    {
+      "source": "Tom's Guide",
+      "title": "Apple holiday deals: The AirPods Pro 3 are back to their Black Friday price, plus huge discounts on MacBook and Apple Watch",
+      "url": "https://www.tomsguide.com/sales-events/apple-holiday-deals-the-airpods-pro-3-are-back-to-their-black-friday-price-plus-huge-discounts-on-macbook-and-apple-watch",
+      "publishedAt": "2026-12-09T12:02:14.000Z",
+      "author": "Millie Davis-Williams",
+      "description": "Time is running out to shop Apple devices before the holidays — check out these deals that make it feel like Black Friday came back around.",
+      "image": "https://cdn.mos.cms.futurecdn.net/aMb2Qg9VC7nagHmCVWzmxP-2560-80.jpg",
+      "category": "耳機",
+      "articleType": "其他"
+    },
+    {
+      "source": "What Hi-Fi?",
+      "title": "LG unveils a smaller soundbar and wireless subwoofer that work with Dolby Atmos FlexConnect",
+      "url": "https://www.whathifi.com/tv-home-cinema/soundbars/lg-unveils-a-smaller-soundbar-and-wireless-subwoofer-that-work-with-dolby-atmos-flexconnect",
+      "publishedAt": "2026-12-09T11:14:03.000Z",
+      "author": "Joe Svetlik",
+      "description": "As part of its Sound Suite System",
+      "image": "https://cdn.mos.cms.futurecdn.net/osZ2zostJMVgHNDPV9h8Hb-1436-80.jpg",
+      "category": "Soundbar",
+      "articleType": "新聞"
+    },
+    {
+      "source": "What Hi-Fi?",
+      "title": "TEAC seeks a slice of the vinyl pie with its “dynamic” duo of decks",
+      "url": "https://www.whathifi.com/hi-fi/turntables/teac-seeks-a-slice-of-the-vinyl-pie-with-its-dimensional-and-dynamic-duo-of-decks",
+      "publishedAt": "2026-12-09T11:00:00.000Z",
+      "author": "Harry McKerrell",
+      "description": "One belt-driven, one direct-drive",
+      "image": "https://cdn.mos.cms.futurecdn.net/ZSfxxGhaM7gq5ZJU68Qz5C-2560-80.jpg",
+      "category": "黑膠／唱盤",
+      "articleType": "其他"
+    },
+    {
+      "source": "What Hi-Fi?",
+      "title": "Of all the music I heard this year, this epic soundtrack is the one I used the most for testing in 2026",
+      "url": "https://www.whathifi.com/streaming-entertainment/music-streaming/of-all-the-music-i-heard-this-year-this-epic-soundtrack-is-the-one-i-used-the-most-for-testing-in-2026",
+      "publishedAt": "2026-12-09T08:00:00.000Z",
+      "author": "Harry McKerrell",
+      "description": "My own personal siren songs",
+      "image": "https://cdn.mos.cms.futurecdn.net/Ak4Fnv62ydwz2ZDW6PNrKj-1189-80.jpg",
+      "category": "串流播放器",
+      "articleType": "其他"
+    },
     {
       "source": "Tom's Guide",
       "title": "Best Christmas gifts for Australian men in 2026 — 24 practical and thoughtful present ideas from headphones to blenders, tool kits and packing cubes",
@@ -32,7 +296,7 @@
       "publishedAt": "2026-12-08T20:00:00.000Z",
       "author": "Aatif Sulleyman",
       "description": "How to watch Australia vs New Zealand 1st Test live streams from anywhere. Free coverage, preview, schedule, TV channels and broadcast details.",
-      "image": "https://cdn.mos.cms.futurecdn.net/vTv82ttrmpn4n8GhMCjFQn-1920-80.jpg",
+      "image": "https://cdn.mos.cms.futurecdn.net/shk6rKG4YWRdWSDxwvNynR-1920-80.jpg",
       "category": "串流播放器",
       "articleType": "其他"
     },
@@ -46,17 +310,6 @@
       "image": "https://www.engadget.com/img/gallery/rode-just-launched-its-first-ever-wireless-headphones/l-intro-1796759523.jpg",
       "category": "耳機",
       "articleType": "新聞"
-    },
-    {
-      "source": "Engadget",
-      "title": "How easy is it to build your own speakers? - Engadget",
-      "url": "https://www.engadget.com/2331618/how-easy-to-build-speakers/",
-      "publishedAt": "2026-12-08T19:30:00.000Z",
-      "author": "Robin Bea",
-      "description": "DIY speakers can be relatively easy, if building from a kit, or complex projects if you're starting from scratch.",
-      "image": "https://www.engadget.com/img/gallery/how-easy-is-it-to-build-your-own-speakers/l-intro-1795664718.jpg",
-      "category": "喇叭",
-      "articleType": "其他"
     },
     {
       "source": "SoundGuys",
@@ -3389,17 +3642,6 @@
       "description": "Plus, I have a bonus tip for fans of physical media",
       "image": "https://cdn.mos.cms.futurecdn.net/fi7hYk7vgcWtUZoKRNaGWg-2560-80.jpg",
       "category": "串流播放器",
-      "articleType": "其他"
-    },
-    {
-      "source": "TechRadar",
-      "title": "The best Black Friday Sony deals: our Audio Editor's pick of the Sony headphones, ANC buds and more",
-      "url": "https://www.techradar.com/seasonal-sales/black-friday-sony-deals-2026",
-      "publishedAt": "2026-11-26T10:52:32.000Z",
-      "author": "Becky Scarrott",
-      "description": "Came here for Sony? Good call, the company's kit is some of the most trusted in tech — and these are the best Black Friday deals",
-      "image": "https://cdn.mos.cms.futurecdn.net/NDUXKC4dquPDYeGc8FvYFY-1920-80.jpg",
-      "category": "耳機",
       "articleType": "其他"
     },
     {
@@ -6866,149 +7108,6 @@
       "image": "https://cdn.mos.cms.futurecdn.net/ArjeUAkuaBzD5feaGwPhs-1456-80.jpg",
       "category": "喇叭",
       "articleType": "其他"
-    },
-    {
-      "source": "BGR",
-      "title": "How Long Do Owners Say JBL Speakers Last? - BGR",
-      "url": "https://www.bgr.com/2309874/how-long-owners-say-jbl-speakers-last-lifespan/",
-      "publishedAt": "2026-11-09T17:17:00.000Z",
-      "author": "Nala Ortiz",
-      "description": "JBL sells a wide range of speakers, and their lifespans vary. Owners have shared how long theirs have lasted and what needed attention first.",
-      "image": "https://www.bgr.com/img/gallery/how-long-do-owners-say-jbl-speakers-last/l-intro-1794000314.jpg",
-      "category": "喇叭",
-      "articleType": "其他"
-    },
-    {
-      "source": "BGR",
-      "title": "3 Audio Accessories That Can Improve Your Roku Setup - BGR",
-      "url": "https://www.bgr.com/2307552/accessories-improve-roku-audio-setup/",
-      "publishedAt": "2026-11-09T16:47:00.000Z",
-      "author": "Michael Bizzaco",
-      "description": "The Roku wireless speakers, Soundcore Space 2 headphones, and Polk Audio Signa S2 Soundbar are some recommended accessories for better audio on your Roku TV.",
-      "image": "https://www.bgr.com/img/gallery/3-audio-accessories-that-can-improve-your-roku-setup/l-intro-1793873614.jpg",
-      "category": "耳機",
-      "articleType": "其他"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "This portable turntable has touch controls and is made by a renowned record player manufacturer",
-      "url": "https://www.whathifi.com/hi-fi/turntables/this-portable-turntable-has-touch-controls-and-is-made-by-a-renowned-record-player-manufacturer",
-      "publishedAt": "2026-11-09T16:35:30.000Z",
-      "author": "Joe Svetlik",
-      "description": "Looks like much more than a reheated Sound Burger",
-      "image": "https://cdn.mos.cms.futurecdn.net/shnyDWWdSYP7KHa6wTvcXf-1280-80.jpg",
-      "category": "黑膠／唱盤",
-      "articleType": "其他"
-    },
-    {
-      "source": "TechRadar",
-      "title": "Sony's WH-1000XM6 headphones just plummeted to an all new low price — who needs Black Friday?",
-      "url": "https://www.techradar.com/audio/wireless-headphones/too-early-for-black-friday-sonys-wh-1000xm6-headphones-just-plummeted-to-a-new-all-time-low-price-of-usd378-and-really-thats-all-she-wrote",
-      "publishedAt": "2026-11-09T15:50:44.000Z",
-      "author": "Becky Scarrott",
-      "description": "You're getting them? Then my work here is done",
-      "image": "https://cdn.mos.cms.futurecdn.net/uAXBLTtRBh2rqdhNErwQVQ-1920-80.jpg",
-      "category": "耳機",
-      "articleType": "其他"
-    },
-    {
-      "source": "TechRadar",
-      "title": "Timekettle LiveTalk AI Translation Earbuds review",
-      "url": "https://www.techradar.com/pro/timekettle-livetalk-ai-translation-earbuds-review",
-      "publishedAt": "2026-11-09T15:23:33.000Z",
-      "author": "",
-      "description": "An in-ear translation device that offers audio translation as well as text",
-      "image": "https://cdn.mos.cms.futurecdn.net/GuEK9DdehXHMxHqphEg4KF-1200-80.jpg",
-      "category": "耳機",
-      "articleType": "評測"
-    },
-    {
-      "source": "TechRadar",
-      "title": "Meet Eric. He plays CDs, he's cheap, and he has loads of cool features",
-      "url": "https://www.techradar.com/audio/portable-media-players/gadhouses-new-cheap-portable-cd-player-packs-way-more-features-than-youd-expect-for-the-price-and-you-can-buy-it-now",
-      "publishedAt": "2026-11-09T15:00:00.000Z",
-      "author": "Tom Bedford",
-      "description": "Gadhouse's new CD player could be the budget option to beat, with a low price and some impressive tools.",
-      "image": "https://cdn.mos.cms.futurecdn.net/a2o8EwbyHKzPPSkheNk3Z7-922-80.jpg",
-      "category": "其他音訊",
-      "articleType": "其他"
-    },
-    {
-      "source": "SoundGuys",
-      "title": "Save $50 on Sennheiser Momentum 5 in first price drop",
-      "url": "https://www.soundguys.com/sennheiser-momentum-5-deal-166074/",
-      "publishedAt": "2026-11-09T14:44:25.000Z",
-      "author": "Matt Horne",
-      "description": "New Sennheiser Momentum 5 headphones hit an all-time low on Amazon at $349.95 with ANC, 57-hour battery life, and Bluetooth 5.4.",
-      "image": "https://www.soundguys.com/wp-content/uploads/2026/05/Sennheiser-MOMENTUM-5-Wireless_015-scaled.jpg",
-      "category": "耳機",
-      "articleType": "其他"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "Thinking of starting a physical music collection? This Black Friday could be the perfect time",
-      "url": "https://www.whathifi.com/seasonal-sales/thinking-of-starting-a-physical-music-collection-now-is-a-good-time-to-start-as-black-friday-approaches",
-      "publishedAt": "2026-11-09T14:31:30.000Z",
-      "author": "Ioan Hazell",
-      "description": "Keep an eye out for discounted discs and great-value vinyl this sales season",
-      "image": "https://cdn.mos.cms.futurecdn.net/rWsGUpms4vCoME6TQuBBrQ-2560-80.jpg",
-      "category": "黑膠／唱盤",
-      "articleType": "其他"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "Acoustic Energy’s resurrected AE2 40th Anniversary speakers are charming and persuasive alternatives to the more obvious modern class leaders",
-      "url": "https://www.whathifi.com/speakers/hi-fi-speakers/acoustic-energy-ae2-40th-anniversary",
-      "publishedAt": "2026-11-09T14:22:14.000Z",
-      "author": "",
-      "description": "A past master resurrected to great effect",
-      "image": "https://cdn.mos.cms.futurecdn.net/YnFT84YQ4BMg4cnBz3yeiK-1920-80.jpg",
-      "category": "喇叭",
-      "articleType": "其他"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "The Award-winning earbuds I use every day have fallen to a new low price, with 50% off",
-      "url": "https://www.whathifi.com/headphones/wireless-earbuds/the-award-winning-earbuds-i-use-every-day-have-fallen-to-a-new-low-price-with-50-percent-off",
-      "publishedAt": "2026-11-09T11:41:09.000Z",
-      "author": "Joe Svetlik, Daniel Furn",
-      "description": "Black Friday comes early: the Sony WF-C710N are now nearly half price",
-      "image": "https://cdn.mos.cms.futurecdn.net/GSdfws3gCPzqQUEzjVNBoW-1920-80.jpg",
-      "category": "耳機",
-      "articleType": "其他"
-    },
-    {
-      "source": "TechRadar",
-      "title": "Want to really hit those Spotify Wrapped hours? You can now listen on United flight seatbacks",
-      "url": "https://www.techradar.com/audio/spotify/forgot-to-download-your-spotify-playlists-before-a-flight-not-a-problem-thanks-to-a-new-partnership-with-united-airlines",
-      "publishedAt": "2026-11-09T10:33:34.000Z",
-      "author": "Tom Bedford",
-      "description": "Spotify Wrapped is going to monitor every second of your listening, so up those hours with United's new streaming option",
-      "image": "https://cdn.mos.cms.futurecdn.net/7TggXPZdjJXLQHLBgxjyai-1440-80.jpg",
-      "category": "串流播放器",
-      "articleType": "其他"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "Huawei takes aim at Sony and Bose with its affordable noise-cancelling wireless earbuds",
-      "url": "https://www.whathifi.com/headphones/wireless-earbuds/huawei-takes-aim-at-sony-and-bose-with-its-affordable-noise-cancelling-wireless-earbuds",
-      "publishedAt": "2026-11-09T10:00:00.000Z",
-      "author": "Harry McKerrell",
-      "description": "Huawei lifts the lid on the FreeBuds SE 5 Max",
-      "image": "https://cdn.mos.cms.futurecdn.net/84xmXNPrdqijt9dUkgXEPF-2560-80.jpg",
-      "category": "耳機",
-      "articleType": "其他"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "Pro-Ject debuts a new turntable, Sony goes retro, we try out Sonus Faber's floorstanders",
-      "url": "https://www.whathifi.com/hi-fi/pro-ject-debuts-a-new-turntable-sony-goes-retro-and-we-try-out-sonus-fabers-gbp20-000-floorstanders",
-      "publishedAt": "2026-11-09T09:00:00.000Z",
-      "author": "Harry McKerrell",
-      "description": "Plus, we take LG's entry-level OLED for a spin",
-      "image": "https://cdn.mos.cms.futurecdn.net/uqFz4c4zeXFkzm8AKQVR4d-1920-80.png",
-      "category": "黑膠／唱盤",
-      "articleType": "新聞"
     }
   ]
 }
