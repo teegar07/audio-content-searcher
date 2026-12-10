@@ -1,8 +1,19 @@
 {
-  "generatedAt": "2026-12-10T09:17:28.542Z",
+  "generatedAt": "2026-12-10T10:20:01.003Z",
   "days": 30,
   "count": 647,
   "articles": [
+    {
+      "source": "SoundGuys",
+      "title": "3 open earbuds I'd buy instead of the Samsung Galaxy Buds On",
+      "url": "https://www.soundguys.com/samsung-galaxy-buds-on-alternatives-167319/",
+      "publishedAt": "2026-12-10T10:00:27.000Z",
+      "author": "Christian Thomas",
+      "description": "Sure, they're awesome, but the Samsung Galaxy Buds On are a bit expensive. We take a look at three alternatives.",
+      "image": "https://www.soundguys.com/wp-content/uploads/2026/08/CMF-Clip-Pro-in-hand-scaled.jpg",
+      "category": "耳機",
+      "articleType": "其他"
+    },
     {
       "source": "TechRadar",
       "title": "Apple Music is the audio streaming service I happily pay for — and right now you can get 3 months for free",
@@ -5325,17 +5336,6 @@
       "description": "Bose's QC Ultra Headphones (2nd Gen) are 18% off on Amazon this Black Friday season, with CustomTune and up to 30 hours of battery.",
       "image": "https://www.soundguys.com/wp-content/uploads/2025/09/bose-quietcomfort-ultra-2nd-gen007-scaled.jpg",
       "category": "耳機",
-      "articleType": "其他"
-    },
-    {
-      "source": "SoundGuys",
-      "title": "Bose's Smart Ultra Dolby Atmos soundbar is 35% off on Amazon",
-      "url": "https://www.soundguys.com/bose-smart-ultra-soundbar-amazon-deal-166500/",
-      "publishedAt": "2026-11-20T10:49:04.000Z",
-      "author": "Matt Horne",
-      "description": "The Bose Smart Ultra Soundbar is down to $649 on Amazon, matching its lowest price. It has Dolby Atmos, AI Dialogue Mode, and HDMI eARC.",
-      "image": "https://www.soundguys.com/wp-content/uploads/2023/12/Bose-Smart-Ultra-Soundbar-Promo-Image.jpg",
-      "category": "Soundbar",
       "articleType": "其他"
     },
     {
