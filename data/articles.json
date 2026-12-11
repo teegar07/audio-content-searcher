@@ -1,8 +1,19 @@
 {
-  "generatedAt": "2026-12-11T11:30:05.620Z",
+  "generatedAt": "2026-12-11T12:01:29.958Z",
   "days": 30,
-  "count": 639,
+  "count": 640,
   "articles": [
+    {
+      "source": "BGR",
+      "title": "4 Earbuds With High-Quality Audio That Conform To Your Ears - BGR",
+      "url": "https://www.bgr.com/2336176/high-audio-quality-earbuds-conform-to-your-ear/",
+      "publishedAt": "2026-12-11T11:17:00.000Z",
+      "author": "Shahmeer Shahzad",
+      "description": "If you often find yourself adjusting your earbuds to make them fit right, try these high-quality conforming earbuds from Bose, Logitech, and more.",
+      "image": "https://www.bgr.com/img/gallery/4-earbuds-with-high-quality-audio-that-conform-to-your-ears/l-intro-1796402204.jpg",
+      "category": "耳機",
+      "articleType": "其他"
+    },
     {
       "source": "What Hi-Fi?",
       "title": "“The juice isn't quite worth the squeeze” – Sonos explains why it still doesn't support DTS:X",
