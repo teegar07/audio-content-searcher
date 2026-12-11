@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-11T09:57:10.302Z",
+  "generatedAt": "2026-12-11T10:54:43.161Z",
   "days": 30,
-  "count": 641,
+  "count": 638,
   "articles": [
     {
       "source": "What Hi-Fi?",
@@ -232,17 +232,6 @@
       "description": "Superb sound quality, Dolby Atmos music and, crucially, a cheaper subscription than Spotify",
       "image": "https://cdn.mos.cms.futurecdn.net/nHRyZYK5LkTF9wg6u3comD-2000-80.jpg",
       "category": "串流播放器",
-      "articleType": "其他"
-    },
-    {
-      "source": "Tom's Guide",
-      "title": "I’ve found 24 Christmas gifts for Australian women in 2026 under AU$100 — from K-Beauty to comfy shoes and headphones",
-      "url": "https://www.tomsguide.com/sales-events/christmas-gifts-for-women-au",
-      "publishedAt": "2026-12-10T03:45:24.000Z",
-      "author": "Lucy Scotting",
-      "description": "Shop summer sandals, skincare, beauty tech and more",
-      "image": "https://cdn.mos.cms.futurecdn.net/mevdRX2SoWcsaJEUJu6BKE-2179-80.jpg",
-      "category": "耳機",
       "articleType": "其他"
     },
     {
@@ -621,17 +610,6 @@
     },
     {
       "source": "TechRadar",
-      "title": "Linn 343 Exakt Integrated active speaker system review: stunningly complete and convincing floorstanders",
-      "url": "https://www.techradar.com/audio/speakers/linn-exact-integrated-active-speaker-review",
-      "publishedAt": "2026-12-08T16:00:00.000Z",
-      "author": "",
-      "description": "Linn has crammed all of its very many bespoke technologies into a remarkably compact pair of active loudspeakers with the aim of producing a system worthy of the description ‘reference’...",
-      "image": "https://cdn.mos.cms.futurecdn.net/ucnuZyjYZAe2dDna4Msmqd-2560-80.jpg",
-      "category": "喇叭",
-      "articleType": "評測"
-    },
-    {
-      "source": "TechRadar",
       "title": "Nothing unveils the Nothing Ear (Note), AI audio hardware that’s all business",
       "url": "https://www.techradar.com/ai-platforms-assistants/nothing-unveils-nothing-ear-note",
       "publishedAt": "2026-12-08T16:00:00.000Z",
@@ -640,6 +618,17 @@
       "image": "https://cdn.mos.cms.futurecdn.net/fUz3mWmqCDoThdhT3JFtii-1920-80.jpg",
       "category": "耳機",
       "articleType": "新聞"
+    },
+    {
+      "source": "TechRadar",
+      "title": "Linn 343 Exakt Integrated active speaker system review: stunningly complete and convincing floorstanders",
+      "url": "https://www.techradar.com/audio/speakers/linn-exact-integrated-active-speaker-review",
+      "publishedAt": "2026-12-08T16:00:00.000Z",
+      "author": "",
+      "description": "Linn has crammed all of its very many bespoke technologies into a remarkably compact pair of active loudspeakers with the aim of producing a system worthy of the description ‘reference’...",
+      "image": "https://cdn.mos.cms.futurecdn.net/ucnuZyjYZAe2dDna4Msmqd-2560-80.jpg",
+      "category": "喇叭",
+      "articleType": "評測"
     },
     {
       "source": "SoundGuys",
@@ -929,17 +918,6 @@
     },
     {
       "source": "TechRadar",
-      "title": "Want to get into vinyl? Win a Majority turntable-speaker combo",
-      "url": "https://www.techradar.com/audio/looking-to-get-into-vinyl-heres-your-chance-to-win-a-ready-to-play-turntable-and-speaker-starter-kit-from-majority",
-      "publishedAt": "2026-12-07T16:00:00.000Z",
-      "author": "Amelia Schwanke",
-      "description": "Be in with a chance of winning a Majority Auto Bluetooth turntable and D50X speakers.",
-      "image": "https://cdn.mos.cms.futurecdn.net/LEuCidYSyckxB5Ft7yB27a-1920-80.jpg",
-      "category": "喇叭",
-      "articleType": "其他"
-    },
-    {
-      "source": "TechRadar",
       "title": "'A small price to pay for open-back perfection': HEDD's superb new HEDDphone DX master the lows and gain five sweet stars",
       "url": "https://www.techradar.com/audio/headphones/hedd-heddphone-dx-review",
       "publishedAt": "2026-12-07T16:00:00.000Z",
@@ -948,6 +926,17 @@
       "image": "https://cdn.mos.cms.futurecdn.net/BbpZZgEp72o6Qxtp4j8tJ6-2327-80.jpg",
       "category": "耳機",
       "articleType": "評測"
+    },
+    {
+      "source": "TechRadar",
+      "title": "Want to get into vinyl? Win a Majority turntable-speaker combo",
+      "url": "https://www.techradar.com/audio/looking-to-get-into-vinyl-heres-your-chance-to-win-a-ready-to-play-turntable-and-speaker-starter-kit-from-majority",
+      "publishedAt": "2026-12-07T16:00:00.000Z",
+      "author": "Amelia Schwanke",
+      "description": "Be in with a chance of winning a Majority Auto Bluetooth turntable and D50X speakers.",
+      "image": "https://cdn.mos.cms.futurecdn.net/LEuCidYSyckxB5Ft7yB27a-1920-80.jpg",
+      "category": "喇叭",
+      "articleType": "其他"
     },
     {
       "source": "SoundGuys",
@@ -1677,17 +1666,6 @@
     },
     {
       "source": "TechRadar",
-      "title": "My 5 favorite Spotify Wrapped 2026 features in this year's recap — from Time Machine to Sound Status",
-      "url": "https://www.techradar.com/audio/spotify/spotify-wrapped-2026-is-live-heres-how-to-find-it-and-my-5-favorite-new-features",
-      "publishedAt": "2026-12-02T13:00:00.000Z",
-      "author": "David Nield",
-      "description": "Spotify users, you now have the opportunity to look back on the year that was, and remember what you listened to.",
-      "image": "https://cdn.mos.cms.futurecdn.net/TdCLwWkepvudMpMuAnF8Jj-2560-80.jpg",
-      "category": "其他音訊",
-      "articleType": "其他"
-    },
-    {
-      "source": "TechRadar",
       "title": "Can't find your Spotify Wrapped 2026? These tried-and-tested fixes to help it to show up",
       "url": "https://www.techradar.com/audio/spotify/spotify-wrapped-2026-not-working-try-these-3-fixes-to-help-it-show-up",
       "publishedAt": "2026-12-02T13:00:00.000Z",
@@ -1696,6 +1674,17 @@
       "image": "https://cdn.mos.cms.futurecdn.net/z8roqBoyBfedvkhv4ZryzT-2000-80.jpg",
       "category": "其他音訊",
       "articleType": "評測"
+    },
+    {
+      "source": "TechRadar",
+      "title": "My 5 favorite Spotify Wrapped 2026 features in this year's recap — from Time Machine to Sound Status",
+      "url": "https://www.techradar.com/audio/spotify/spotify-wrapped-2026-is-live-heres-how-to-find-it-and-my-5-favorite-new-features",
+      "publishedAt": "2026-12-02T13:00:00.000Z",
+      "author": "David Nield",
+      "description": "Spotify users, you now have the opportunity to look back on the year that was, and remember what you listened to.",
+      "image": "https://cdn.mos.cms.futurecdn.net/TdCLwWkepvudMpMuAnF8Jj-2560-80.jpg",
+      "category": "其他音訊",
+      "articleType": "其他"
     },
     {
       "source": "Tom's Guide",
@@ -7031,28 +7020,6 @@
       "image": "https://cdn.mos.cms.futurecdn.net/vvvmxWsnL8NBjC2e3VkJ8f-1920-80.jpg",
       "category": "耳機",
       "articleType": "評測"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "What Hi-Fi? Awards 2026: four superb CD players with outstanding sound quality send us into a spin",
-      "url": "https://www.whathifi.com/hi-fi/cd-players/what-hi-fi-awards-2026-four-superb-cd-players-with-outstanding-sound-quality-send-us-into-a-spin",
-      "publishedAt": "2026-11-11T10:39:48.000Z",
-      "author": "Andy Madden",
-      "description": "There’s a double win for Arcam",
-      "image": "https://cdn.mos.cms.futurecdn.net/bGNACudCcvmvbS6uJbCa7M-1920-80.jpg",
-      "category": "其他音訊",
-      "articleType": "其他"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "Cambridge Audio brings room correction technology to its L/R active speakers",
-      "url": "https://www.whathifi.com/speakers/hi-fi-speakers/cambridge-audio-brings-room-correction-to-its-l-r-x-and-l-r-m-speakers",
-      "publishedAt": "2026-11-11T10:00:00.000Z",
-      "author": "Ioan Hazell",
-      "description": "The update comes via a free update to the StreamMagic app",
-      "image": "https://cdn.mos.cms.futurecdn.net/9Y7Ymirj7g4ciWdXLKib9B-2043-80.jpg",
-      "category": "喇叭",
-      "articleType": "其他"
     }
   ]
 }
