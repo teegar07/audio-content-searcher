@@ -1,8 +1,30 @@
 {
-  "generatedAt": "2026-12-11T00:55:48.671Z",
+  "generatedAt": "2026-12-11T08:55:04.023Z",
   "days": 30,
-  "count": 640,
+  "count": 641,
   "articles": [
+    {
+      "source": "Tom's Guide",
+      "title": "'The Debut' review: I loved the first five minutes of Jesse Eisenberg’s musical comedy-drama starring Julianne Moore, and spent the next two hours in baffled frustration",
+      "url": "https://www.tomsguide.com/entertainment/movies/the-debut-review-i-loved-the-first-five-minutes-of-jesse-eisenbergs-musical-comedy-drama-starring-julianne-moore-and-spent-the-next-two-hours-in-baffled-frustration",
+      "publishedAt": "2026-12-11T05:01:00.000Z",
+      "author": "Josh Bell",
+      "description": "Julianne Moore and Paul Giamatti star in Jesse Eisenberg's ill-conceived musical theater tribute and/or takedown",
+      "image": "https://cdn.mos.cms.futurecdn.net/rA62U59RuwSXyRPbXqfKpB-2000-80.jpg",
+      "category": "其他音訊",
+      "articleType": "評測"
+    },
+    {
+      "source": "What Hi-Fi?",
+      "title": "Bowers & Wilkins 803 D5 floorstanding speakers [Australian review] review",
+      "url": "https://www.whathifi.com/speakers/hi-fi-speakers/bowers-and-wilkins-803-d5-floorstanding-speakers",
+      "publishedAt": "2026-12-11T03:54:59.000Z",
+      "author": "",
+      "description": "Exceptional insight, effortless power and a thoroughly entertaining listen",
+      "image": "https://cdn.mos.cms.futurecdn.net/5PgS5CEDLRMwZxQx8EQNPS-2000-80.jpg",
+      "category": "喇叭",
+      "articleType": "評測"
+    },
     {
       "source": "BGR",
       "title": "Breggz Zohn 2 Review: I've Never Heard Wireless Earbuds Like These - BGR",
@@ -1655,17 +1677,6 @@
     },
     {
       "source": "TechRadar",
-      "title": "My 5 favorite Spotify Wrapped 2026 features in this year's recap — from Time Machine to Sound Status",
-      "url": "https://www.techradar.com/audio/spotify/spotify-wrapped-2026-is-live-heres-how-to-find-it-and-my-5-favorite-new-features",
-      "publishedAt": "2026-12-02T13:00:00.000Z",
-      "author": "David Nield",
-      "description": "Spotify users, you now have the opportunity to look back on the year that was, and remember what you listened to.",
-      "image": "https://cdn.mos.cms.futurecdn.net/TdCLwWkepvudMpMuAnF8Jj-2560-80.jpg",
-      "category": "其他音訊",
-      "articleType": "其他"
-    },
-    {
-      "source": "TechRadar",
       "title": "Can't find your Spotify Wrapped 2026? These tried-and-tested fixes to help it to show up",
       "url": "https://www.techradar.com/audio/spotify/spotify-wrapped-2026-not-working-try-these-3-fixes-to-help-it-show-up",
       "publishedAt": "2026-12-02T13:00:00.000Z",
@@ -1674,6 +1685,17 @@
       "image": "https://cdn.mos.cms.futurecdn.net/z8roqBoyBfedvkhv4ZryzT-2000-80.jpg",
       "category": "其他音訊",
       "articleType": "評測"
+    },
+    {
+      "source": "TechRadar",
+      "title": "My 5 favorite Spotify Wrapped 2026 features in this year's recap — from Time Machine to Sound Status",
+      "url": "https://www.techradar.com/audio/spotify/spotify-wrapped-2026-is-live-heres-how-to-find-it-and-my-5-favorite-new-features",
+      "publishedAt": "2026-12-02T13:00:00.000Z",
+      "author": "David Nield",
+      "description": "Spotify users, you now have the opportunity to look back on the year that was, and remember what you listened to.",
+      "image": "https://cdn.mos.cms.futurecdn.net/TdCLwWkepvudMpMuAnF8Jj-2560-80.jpg",
+      "category": "其他音訊",
+      "articleType": "其他"
     },
     {
       "source": "Tom's Guide",
@@ -7031,17 +7053,6 @@
       "image": "https://cdn.mos.cms.futurecdn.net/9Y7Ymirj7g4ciWdXLKib9B-2043-80.jpg",
       "category": "喇叭",
       "articleType": "其他"
-    },
-    {
-      "source": "Tom's Guide",
-      "title": "I’ve been testing the Bose Noise Cancelling Wired Earbuds for a week, and now I see why they’ve been sold out since launch",
-      "url": "https://www.tomsguide.com/audio/earbuds/bose-noise-cancelling-wired-earbuds-review",
-      "publishedAt": "2026-11-11T07:30:00.000Z",
-      "author": "",
-      "description": "Say buh-bye to your Apple EarPods — or even your favorite budget wireless earbuds.",
-      "image": "https://cdn.mos.cms.futurecdn.net/fhSBsds9WFG4TLTfbKgktf-2560-80.jpg",
-      "category": "耳機",
-      "articleType": "評測"
     }
   ]
 }
