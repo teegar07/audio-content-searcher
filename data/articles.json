@@ -1,8 +1,173 @@
 {
-  "generatedAt": "2026-12-10T11:11:26.845Z",
+  "generatedAt": "2026-12-11T00:55:48.671Z",
   "days": 30,
-  "count": 649,
+  "count": 640,
   "articles": [
+    {
+      "source": "BGR",
+      "title": "Breggz Zohn 2 Review: I've Never Heard Wireless Earbuds Like These - BGR",
+      "url": "https://www.bgr.com/2342929/breggz-zohn-2-review/",
+      "publishedAt": "2026-12-10T22:56:32.000Z",
+      "author": "Connor Jewiss",
+      "description": "If you're serious about listening to music and don't need active noise cancellation, the Breggz Zohn 2 wireless earbuds should definitively be on your radar.",
+      "image": "https://www.bgr.com/img/gallery/breggz-zohn-2-review-ive-never-heard-wireless-earbuds-like-these/l-intro-1796943164.jpg",
+      "category": "耳機",
+      "articleType": "評測"
+    },
+    {
+      "source": "The Verge",
+      "title": "Google’s new Gemini transcription models are built right into the app",
+      "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+      "publishedAt": "2026-12-10T19:29:32.000Z",
+      "author": "Jay Peters",
+      "description": "They’re coming to YouTube for captions as well.",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/01/STK255_Google_Gemini_D.jpg?quality=90&strip=all&crop=0%2C9.9676601489831%2C100%2C80.064679702034&w=1200",
+      "category": "其他音訊",
+      "articleType": "新聞"
+    },
+    {
+      "source": "Engadget",
+      "title": "YouTube made a dedicated hub for free audiobooks and book content - Engadget",
+      "url": "https://www.engadget.com/2342448/youtube-made-a-dedicated-hub-for-free-audiobooks-and-book-content/",
+      "publishedAt": "2026-12-10T18:28:52.000Z",
+      "author": "Karissa Bell",
+      "description": "The company is investing in the BookTube Community.",
+      "image": "https://www.engadget.com/img/gallery/youtube-made-a-dedicated-hub-for-free-audiobooks-and-book-content/l-intro-1796926842.jpg",
+      "category": "其他音訊",
+      "articleType": "其他"
+    },
+    {
+      "source": "What Hi-Fi?",
+      "title": "9 home cinema gifts for film buffs, handpicked by our experts",
+      "url": "https://www.whathifi.com/av/home-cinema-gift-guide-christmas-2026",
+      "publishedAt": "2026-12-10T17:31:38.000Z",
+      "author": "Daniel Furn",
+      "description": "Welcome additions to any living room or home cinema",
+      "image": "https://cdn.mos.cms.futurecdn.net/ihxMo3GHQNa9Djek9TgAwG-2560-80.jpg",
+      "category": "其他音訊",
+      "articleType": "其他"
+    },
+    {
+      "source": "BGR",
+      "title": "How Much Would It Cost To Buy AirPods In 2016 Vs. 2026? - BGR",
+      "url": "https://www.bgr.com/2338743/how-much-would-it-cost-to-buy-airpods-2016-vs-2026/",
+      "publishedAt": "2026-12-10T17:17:00.000Z",
+      "author": "Marinel Sigue",
+      "description": "The AirPods 5 cost less than the AirPods 1, which released a decade ago, despite inflation -- thanks to lower production costs and more competition.",
+      "image": "https://www.bgr.com/img/gallery/how-much-would-it-cost-to-buy-airpods-in-2016-vs-2026/l-intro-1796680435.jpg",
+      "category": "耳機",
+      "articleType": "新聞"
+    },
+    {
+      "source": "SoundGuys",
+      "title": "Save $30 on the Soundcore Q31i noise canceling headphones",
+      "url": "https://www.soundguys.com/soundcore-q31i-deal-167438/",
+      "publishedAt": "2026-12-10T16:57:08.000Z",
+      "author": "Matt Horne",
+      "description": "Soundcore's Q31i ANC headphones are down to $59.98 on Amazon, with up to 50 hours of battery with noise canceling on and LDAC support.",
+      "image": "https://www.soundguys.com/wp-content/uploads/2026/09/Anker-Soundcore-Q31i-Press-Image.jpg",
+      "category": "耳機",
+      "articleType": "其他"
+    },
+    {
+      "source": "SoundGuys",
+      "title": "Save $60 on the Shokz OpenDots 2 clip-on earbuds on Amazon",
+      "url": "https://www.soundguys.com/shokz-opendots-2-amazon-deal-167429/",
+      "publishedAt": "2026-12-10T16:15:21.000Z",
+      "author": "Matt Horne",
+      "description": "Shokz's OpenDots 2 clip-on earbuds are 30% off on Amazon, back at their record low with Dolby Audio, 40-hour battery life, and IP57.",
+      "image": "https://www.soundguys.com/wp-content/uploads/2026/06/wearing-shokz-opendots-2-scaled-e1780530831648.jpg",
+      "category": "耳機",
+      "articleType": "其他"
+    },
+    {
+      "source": "What Hi-Fi?",
+      "title": "Ozzy Osbourne’s final concert is coming to 4K Blu-ray with Dolby Atmos",
+      "url": "https://www.whathifi.com/hi-fi/vinyl/ozzy-osbournes-final-concert-is-coming-to-4k-blu-ray-with-dolby-atmos",
+      "publishedAt": "2026-12-10T15:19:43.000Z",
+      "author": "Robyn Quick",
+      "description": "You can get the vinyl and CD album too",
+      "image": "https://cdn.mos.cms.futurecdn.net/Nt8i3DqTcycTXDmoiJqb9o-1920-80.png",
+      "category": "黑膠／唱盤",
+      "articleType": "其他"
+    },
+    {
+      "source": "What Hi-Fi?",
+      "title": "KEF modernises the Muo, giving its decade-old portable Bluetooth speaker design the refresh it was crying out for",
+      "url": "https://www.whathifi.com/speakers/wireless-speakers/kef-muo-2",
+      "publishedAt": "2026-12-10T15:17:17.000Z",
+      "author": "",
+      "description": "KEF’s latest portable Bluetooth speaker benefits from the digital brains and driver technology behind some of its high-end superstars.",
+      "image": "https://cdn.mos.cms.futurecdn.net/jfo6wRJUHiK64WwUvo9h8a-1920-80.jpg",
+      "category": "喇叭",
+      "articleType": "其他"
+    },
+    {
+      "source": "Tom's Guide",
+      "title": "4 reasons the Samsung Music Studio 7 is the ultimate home speaker upgrade",
+      "url": "https://www.tomsguide.com/audio/speakers/upgrade-home-immersive-samsung-music-studio",
+      "publishedAt": "2026-12-10T15:16:43.000Z",
+      "author": "Kevin Okemwa",
+      "description": "Get the immersive listening experience you've been looking for",
+      "image": "https://cdn.mos.cms.futurecdn.net/FSuLAbvxfNcNBKkJqQ3iCX-519-80.jpg",
+      "category": "喇叭",
+      "articleType": "其他"
+    },
+    {
+      "source": "TechRadar",
+      "title": "The Samsung Music Studio 7: Solving your living room’s sound puzzle with Q‑Symphony",
+      "url": "https://www.techradar.com/audio/speakers/smart-home-q-symphony-music-studio-samsung",
+      "publishedAt": "2026-12-10T15:14:04.000Z",
+      "author": "Kevin Okemwa",
+      "description": "Experience seamless sound",
+      "image": "https://cdn.mos.cms.futurecdn.net/xvgicXkCz9GisGg2bw8LZ3-1408-80.png",
+      "category": "喇叭",
+      "articleType": "其他"
+    },
+    {
+      "source": "SoundGuys",
+      "title": "Ultimate Ears Wonderboom 4 makes a great gift, and it's $45 off",
+      "url": "https://www.soundguys.com/ultimate-ears-wonderboom-4-amazon-deal-167430/",
+      "publishedAt": "2026-12-10T14:58:06.000Z",
+      "author": "Matt Horne",
+      "description": "The Ultimate Ears Wonderboom 4 has dropped to $54.99 on Amazon, its lowest price yet, for a waterproof speaker that fits any bag.",
+      "image": "https://www.soundguys.com/wp-content/uploads/2024/08/A-UE-Wonderboom-4-on-a-pier_edit-scaled.jpeg",
+      "category": "喇叭",
+      "articleType": "其他"
+    },
+    {
+      "source": "TechRadar",
+      "title": "Fluance's new turntable promises 'reference' sound for nowhere near a reference price — choose Ortofon or Audio-Technica cartridges, with a carbon fiber tonearm",
+      "url": "https://www.techradar.com/audio/turntables/one-of-our-favorite-turntable-makers-just-unveiled-a-new-cheaper-version-of-its-reference-quality-4-5-star-record-player-from-earlier-this-year-and-were-looking-forward-to-this-one",
+      "publishedAt": "2026-12-10T14:52:39.000Z",
+      "author": "Tom Bedford",
+      "description": "The Fluance RT86 is a new reference turntable which follows closely from the RT87 from earlier this year, but it's cheaper.",
+      "image": "https://cdn.mos.cms.futurecdn.net/ijsAxNvrp2t7EAs6zQwbkD-1422-80.jpg",
+      "category": "黑膠／唱盤",
+      "articleType": "新聞"
+    },
+    {
+      "source": "What Hi-Fi?",
+      "title": "Huawei’s new open earbuds want to show that “you don’t have to compromise on performance or comfort”",
+      "url": "https://www.whathifi.com/headphones/wireless-earbuds/huaweis-new-open-earbuds-want-to-show-that-you-dont-have-to-compromise-on-performance-or-comfort",
+      "publishedAt": "2026-12-10T12:30:00.000Z",
+      "author": "Ioan Hazell",
+      "description": "The FreeBuds 7 will be available from the 20th of January 2027",
+      "image": "https://cdn.mos.cms.futurecdn.net/cGkFGrMcw8jChsBcvwC3b9-2560-80.jpg",
+      "category": "耳機",
+      "articleType": "其他"
+    },
+    {
+      "source": "Tom's Guide",
+      "title": "Drew Barrymore’s $36 enamel lamp has got fans talking — here’s why it’s on my shopping list this holiday",
+      "url": "https://www.tomsguide.com/home/drew-barrymores-usd36-enamel-lamp-has-got-fans-talking-heres-why-its-on-my-shopping-list-this-holiday",
+      "publishedAt": "2026-12-10T12:25:45.000Z",
+      "author": "Cynthia Lawrence",
+      "description": "Drew Barrymore’s home collection has just got even better",
+      "image": "https://cdn.mos.cms.futurecdn.net/Coq5BoFBySuzwX4BTFQ8KG-499-80.jpg",
+      "category": "其他音訊",
+      "articleType": "其他"
+    },
     {
       "source": "Tom's Guide",
       "title": "The makers of the Commodore 64 (yes, the computer) designed these $50 retro-looking wired earbuds — here’s what I really think of the Talkback",
@@ -312,17 +477,6 @@
       "articleType": "其他"
     },
     {
-      "source": "Tom's Guide",
-      "title": "Best Christmas gifts for Australian men in 2026 — 24 practical and thoughtful present ideas from headphones to blenders, tool kits and packing cubes",
-      "url": "https://www.tomsguide.com/sales-events/christmas-gifts-for-men-au",
-      "publishedAt": "2026-12-09T02:13:13.000Z",
-      "author": "Lucy Scotting",
-      "description": "Shop gaming gear, personal grooming kits, shoes and tech",
-      "image": "https://cdn.mos.cms.futurecdn.net/6yTCLRB4DQ2ZiRct5di775-2120-80.jpg",
-      "category": "耳機",
-      "articleType": "其他"
-    },
-    {
       "source": "What Hi-Fi?",
       "title": "How to watch Rock & Roll Hall of Fame Induction Ceremony 2026 from anywhere",
       "url": "https://www.whathifi.com/streaming-entertainment/how-to-watch/how-to-watch-rock-and-roll-hall-of-fame-induction-ceremony-2026-from-anywhere",
@@ -340,7 +494,7 @@
       "publishedAt": "2026-12-08T20:00:00.000Z",
       "author": "Aatif Sulleyman",
       "description": "How to watch Australia vs New Zealand 1st Test live streams from anywhere. Free coverage, preview, schedule, TV channels and broadcast details.",
-      "image": "https://cdn.mos.cms.futurecdn.net/shk6rKG4YWRdWSDxwvNynR-1920-80.jpg",
+      "image": "https://cdn.mos.cms.futurecdn.net/9A3nbt82PwA4ZQp9ym9MKG-1920-80.jpg",
       "category": "串流播放器",
       "articleType": "其他"
     },
@@ -411,17 +565,6 @@
       "articleType": "其他"
     },
     {
-      "source": "Engadget",
-      "title": "Why your AirPods sometimes charge unevenly - Engadget",
-      "url": "https://www.engadget.com/2335573/why-airpods-charge-unevenly/",
-      "publishedAt": "2026-12-08T16:45:00.000Z",
-      "author": "Filipe Espósito",
-      "description": "Your AirPods may charge unevenly because of dirt on the case's pins, one earbud doing all the mic work or Optimized Battery Charging capping one at 80 percent.",
-      "image": "https://www.engadget.com/img/gallery/why-your-airpods-sometimes-charge-unevenly/l-intro-1796309417.jpg",
-      "category": "耳機",
-      "articleType": "其他"
-    },
-    {
       "source": "SoundGuys",
       "title": "JBL's Boombox 4 is 27% off, matching its Black Friday price",
       "url": "https://www.soundguys.com/jbl-boombox-4-offer-167343/",
@@ -440,28 +583,6 @@
       "author": "Michael Bizzaco",
       "description": "Some cheap headphones with Multipoint connectivity include Anker Soundcore Q20i, EarFun Wave Pro, JBL Tune 730BT, Amazon Basics Hybrid ANC, and Philips TAH6000.",
       "image": "https://www.bgr.com/img/gallery/5-cheap-headphones-with-multipoint-connectivity/l-intro-1796404281.jpg",
-      "category": "耳機",
-      "articleType": "其他"
-    },
-    {
-      "source": "Engadget",
-      "title": "LG expands its Sound Suite lineup with a more compact soundbar and subwoofer - Engadget",
-      "url": "https://www.engadget.com/2339380/lg-expands-its-sound-suite-lineup-with-a-more-compact-soundbar-and-subwoofer/",
-      "publishedAt": "2026-12-08T16:14:07.000Z",
-      "author": "Kris Holt",
-      "description": "The devices feature Dolby Atmos FlexConnect audio optimization tech.",
-      "image": "https://www.engadget.com/img/gallery/lg-expands-its-sound-suite-lineup-with-a-more-compact-soundbar-and-subwoofer/l-intro-1796746338.jpg",
-      "category": "Soundbar",
-      "articleType": "其他"
-    },
-    {
-      "source": "Engadget",
-      "title": "Nothing's Ear (note) earbuds cost $199 and come with 300 monthly minutes of free transcription - Engadget",
-      "url": "https://www.engadget.com/2339306/nothing-ear-note-earbuds-cost-199-and-come-with-300-monthly-minutes-of-free-transcription/",
-      "publishedAt": "2026-12-08T16:00:00.000Z",
-      "author": "Igor Bonifacic",
-      "description": "Nothing will also offer subscription bundles with additional minutes.",
-      "image": "https://www.engadget.com/img/gallery/nothings-ear-note-earbuds-cost-199-and-come-with-300-monthly-minutes-of-free-transcription/l-intro-1796744543.jpg",
       "category": "耳機",
       "articleType": "其他"
     },
@@ -1386,17 +1507,6 @@
       "author": "Nico Arboleda",
       "description": "The new WH-1000XM4C is even cheaper than its Black Friday price",
       "image": "https://cdn.mos.cms.futurecdn.net/GrD2wAM7bydZULQAs9YgCZ-2000-80.jpg",
-      "category": "耳機",
-      "articleType": "其他"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "The Sony WH-1000XM4C are ‘musical, comfortable and have solid ANC’ — and they’re now below AU$300",
-      "url": "https://www.whathifi.com/headphones/wireless-headphones/forget-black-friday-sonys-award-winning-wh-1000xm4c-over-ear-headphones-just-dropped-to-under-aud300",
-      "publishedAt": "2026-12-03T04:02:36.000Z",
-      "author": "Max Langridge",
-      "description": "These Award-winning, 5-star cans are a perfect and practical Christmas gift for music lovers of all kinds",
-      "image": "https://cdn.mos.cms.futurecdn.net/XpMLNsSY8A45H4f84wdd59-1920-80.jpg",
       "category": "耳機",
       "articleType": "其他"
     },
@@ -3368,17 +3478,6 @@
       "image": "https://cdn.mos.cms.futurecdn.net/qGTRVJRkr3NEMvb955Hojh-2560-80.jpg",
       "category": "其他音訊",
       "articleType": "其他"
-    },
-    {
-      "source": "TechRadar",
-      "title": "The most surprising Black Friday deal so far just dropped, with a fantastic saving on the new Sonos Ace Ultra wireless headphones — I’ve tested them and think they’re worth every last penny",
-      "url": "https://www.techradar.com/audio/wireless-headphones/i-wasnt-expecting-sonos-to-discount-my-favourite-headphones-of-2026-but-the-multi-room-giant-truly-upped-its-game-this-year-heres-why-the-ace-ultra-are-worth-every-penny-right-now",
-      "publishedAt": "2026-11-26T16:46:18.000Z",
-      "author": "Harry Padoan",
-      "description": "I love the Sonos Ace Ultra for their detailed sound, beautiful design, and excellent ANC — and they're somehow on sale already.",
-      "image": "https://cdn.mos.cms.futurecdn.net/oKRtbB8yukm8WzMm7AomxW-1920-80.jpg",
-      "category": "耳機",
-      "articleType": "評測"
     },
     {
       "source": "SoundGuys",
@@ -6943,204 +7042,6 @@
       "image": "https://cdn.mos.cms.futurecdn.net/fhSBsds9WFG4TLTfbKgktf-2560-80.jpg",
       "category": "耳機",
       "articleType": "評測"
-    },
-    {
-      "source": "Tom's Guide",
-      "title": "Best Buy is slashing the price of JLab headphones: 3 deals I'd shop from $14",
-      "url": "https://www.tomsguide.com/audio/headphones/best-buy-is-slashing-the-price-of-jlab-headphones-3-deals-id-shop-from-usd14",
-      "publishedAt": "2026-11-10T18:22:40.000Z",
-      "author": "Grace Dean",
-      "description": "Secure budget headphones just in time for the holidays",
-      "image": "https://cdn.mos.cms.futurecdn.net/cMWNYwwP7jerZ9zWpXbX6B-2000-80.jpg",
-      "category": "耳機",
-      "articleType": "其他"
-    },
-    {
-      "source": "TechRadar",
-      "title": "‘Get you out of your device and back to your vacation’ — Disney’s new AI experiment with Ray-Ban Meta could change how you explore Disneyland",
-      "url": "https://www.techradar.com/computing/websites-apps/get-you-out-of-your-device-and-back-to-your-vacation-disneys-new-ai-experiment-could-change-how-you-explore-disneyland-whether-youre-using-an-iphone-ray-ban-metas-or-airpods",
-      "publishedAt": "2026-11-10T17:26:46.000Z",
-      "author": "Jacob Krol",
-      "description": "It's coming soon for Magic Key Holders first",
-      "image": "https://cdn.mos.cms.futurecdn.net/6TRNEMFWST4Ed32cZvoCsE-1920-80.jpg",
-      "category": "耳機",
-      "articleType": "新聞"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "This classic 1970s David Bowie film now has a 50th anniversary special edition 4K Blu-ray",
-      "url": "https://www.whathifi.com/tv-home-cinema/blu-ray-players/this-classic-1970s-david-bowie-film-now-has-a-50th-anniversary-special-edition-4k-blu-ray",
-      "publishedAt": "2026-11-10T16:20:13.000Z",
-      "author": "Joe Svetlik",
-      "description": "Complete with Dolby Vision and SteelBook artwork",
-      "image": "https://cdn.mos.cms.futurecdn.net/wSA4DaqikqACqBcVv4Rf5i-2560-80.jpg",
-      "category": "其他音訊",
-      "articleType": "其他"
-    },
-    {
-      "source": "SoundGuys",
-      "title": "JBL Live 680NC (2026) headphones drop to their lowest price ever",
-      "url": "https://www.soundguys.com/jbl-live-680nc-deal-166116/",
-      "publishedAt": "2026-11-10T15:26:55.000Z",
-      "author": "Matt Horne",
-      "description": "Save $81 on the JBL Live 680NC (2026) at Amazon. These on-ear ANC headphones with up to 80 hours of battery hit an all-time low.",
-      "image": "https://www.soundguys.com/wp-content/uploads/2026/11/JBL-Live-680NC-Featured.jpg",
-      "category": "耳機",
-      "articleType": "其他"
-    },
-    {
-      "source": "TechRadar",
-      "title": "With the latest iOS update Apple has changed the Apple Music app icon from its familiar red to white, and not everyone is going to love the new look — but there's a simple way to bring back the classic red icon on your iPhone",
-      "url": "https://www.techradar.com/audio/apple-music/dont-like-apple-musics-new-white-icon-me-neither-heres-how-to-get-the-classic-red-icon-back-on-your-iphone",
-      "publishedAt": "2026-11-10T15:12:08.000Z",
-      "author": "Graham Barlow",
-      "description": "The latest iOS update has swapped the Apple Music icon out for a new white one, but you can revert back to the red icon with these tips.",
-      "image": "https://cdn.mos.cms.futurecdn.net/BTXsJDAPHCMti4biZTZ7Za-1920-80.jpg",
-      "category": "其他音訊",
-      "articleType": "其他"
-    },
-    {
-      "source": "TechRadar",
-      "title": "'Makes the wired headphone trend seem boring': two new elite wireless earbuds land, boasting multi-driver acoustic architecture plus perks such as listening tests and even optimisation for IMAX movies",
-      "url": "https://www.techradar.com/audio/earbuds-airpods/its-not-all-about-wired-hedphones-in-2026-two-new-pairs-of-wireless-iems-launch-with-multiple-drivers-bespoke-audio-and-eye-watering-price-tags",
-      "publishedAt": "2026-11-10T15:00:00.000Z",
-      "author": "Tom Bedford",
-      "description": "Breggz and Noble both unveil premium in-ear wireless buds on the same day, proving it's not all about wired in 2026",
-      "image": "https://cdn.mos.cms.futurecdn.net/GqDsabnuGQTfLYFu3qQanc-2000-80.jpg",
-      "category": "耳機",
-      "articleType": "新聞"
-    },
-    {
-      "source": "TechRadar",
-      "title": "Original Mass Effect composer says BioWare made Vigil the loading screen music at the last minute before shipping instead of the classic theme — ‘When I got the game and popped it into my Xbox, I was blown away to hear that track. The game instantly had a vibe’",
-      "url": "https://www.techradar.com/gaming/the-game-instantly-had-a-vibe-original-mass-effect-composer-says-vigil-was-a-particularly-important-track-that-bioware-made-the-menu-music-instead-of-mass-effect-theme-at-the-last-moment-before-shipping",
-      "publishedAt": "2026-11-10T15:00:00.000Z",
-      "author": "Demi Williams",
-      "description": "Original Mass Effect composer Jack Wall has revealed how orchestral and synth music influenced the series and how the iconic Vigil track changed the game.",
-      "image": "https://cdn.mos.cms.futurecdn.net/2MB9Sg8mRQRFsAQXqBHR98-1920-80.jpg",
-      "category": "其他音訊",
-      "articleType": "新聞"
-    },
-    {
-      "source": "Tom's Guide",
-      "title": "Samsung's bringing the movie theater home: save $800 on this Dolby Atmos system ahead of Black Friday",
-      "url": "https://www.tomsguide.com/audio/soundbars/samsungs-bringing-the-movie-theater-home-save-usd800-on-this-dolby-atmos-system-ahead-of-black-friday",
-      "publishedAt": "2026-11-10T14:36:45.000Z",
-      "author": "Erin Bashford",
-      "description": "Samsung has slashed the price of its 7.1.2 channel Dolby Atmos system ahead of Black Friday: you can save $800 right now.",
-      "image": "https://cdn.mos.cms.futurecdn.net/GXxtV6Y6VNtqv8Ei9625en-1600-80.jpg",
-      "category": "Soundbar",
-      "articleType": "其他"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "If you’re after a premium native 4K home cinema projector, we recommend this Award-winning discounted Sony model",
-      "url": "https://www.whathifi.com/tv-home-cinema/projectors/if-youre-after-a-premium-native-4k-home-cinema-projector-we-recommend-this-award-winning-discounted-sony-model",
-      "publishedAt": "2026-11-10T14:18:53.000Z",
-      "author": "Daniel Furn",
-      "description": "For the second year in a row, the Sony Bravia Projector 8 is our top premium projector pick",
-      "image": "https://cdn.mos.cms.futurecdn.net/RdGd2j9K55JYqUsTCgEAs7-1920-80.jpg",
-      "category": "其他音訊",
-      "articleType": "其他"
-    },
-    {
-      "source": "BGR",
-      "title": "5 Reasons Why Users Ditch Their Bose Headphones - BGR",
-      "url": "https://www.bgr.com/2308149/reasons-people-ditch-bose-headphones/",
-      "publishedAt": "2026-11-10T14:17:00.000Z",
-      "author": "Nichols deCourville",
-      "description": "Bose headphones aren't cheap, and some owners don't feel like they got their money's worth. Here are the most common complaints around the brand.",
-      "image": "https://www.bgr.com/img/gallery/5-reasons-why-users-ditch-their-bose-headphones/l-intro-1793901103.jpg",
-      "category": "耳機",
-      "articleType": "其他"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "Meet the Dolby Atmos soundbar that looks like a cushion",
-      "url": "https://www.whathifi.com/tv-home-cinema/soundbars/this-dolby-atmos-soundbar-is-designed-to-fit-in-with-your-homeware-but-i-see-a-problem",
-      "publishedAt": "2026-11-10T14:00:00.000Z",
-      "author": "Joe Svetlik",
-      "description": "The Knit Form is the brainchild of a former Denon/Marantz executive",
-      "image": "https://cdn.mos.cms.futurecdn.net/Hx3fyhdzHe27MgDjew9NvH-2245-80.jpg",
-      "category": "Soundbar",
-      "articleType": "其他"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "Leica’s upgraded premium 4K projector promises versatility and a bright display “even in ambient light”",
-      "url": "https://www.whathifi.com/tv-home-cinema/projectors/leicas-upgraded-premium-4k-projector-promises-versatility-and-a-bright-display-even-in-ambient-light",
-      "publishedAt": "2026-11-10T14:00:00.000Z",
-      "author": "Robyn Quick",
-      "description": "The camera brand takes another step into home cinema",
-      "image": "https://cdn.mos.cms.futurecdn.net/r8v5atJ6Hp8wtVqTTjV7M3-2560-80.jpg",
-      "category": "其他音訊",
-      "articleType": "其他"
-    },
-    {
-      "source": "TechRadar",
-      "title": "'Designed to blend in, not stand out': This Dolby Atmos soundbar uses a fabric design to fit into your room's decor — and it has Denon and Marantz heritage behind it",
-      "url": "https://www.techradar.com/televisions/soundbars/this-powerful-new-dolby-atmos-soundbar-has-14-speakers-and-a-fabric-design-thats-meant-to-blend-into-the-room-and-it-comes-from-a-brand-new-company-with-denon-and-marantz-heritage-behind-it",
-      "publishedAt": "2026-11-10T14:00:00.000Z",
-      "author": "Carrie Marshall",
-      "description": "The Knit Form soundbar comes from a former Sound United product leader and is designed to blend in, not stand out",
-      "image": "https://cdn.mos.cms.futurecdn.net/DRAUAF7VAdwyFMnPTky2YM-2048-80.png",
-      "category": "Soundbar",
-      "articleType": "其他"
-    },
-    {
-      "source": "TechRadar",
-      "title": "Mass Effect 1 and 2 composer says ‘cinematic moments that propel the story forward’ are a ‘favorite’ part of writing since ‘the music won’t change in those moments depending on the gameplay as they are baked into the visuals’ — ‘They are wonderful pauses for the player to take it all in. Especially for a game like Mass Effect’",
-      "url": "https://www.techradar.com/gaming/this-is-our-opportunity-to-give-the-player-goosebumps-original-mass-effect-composer-says-cinematic-moments-that-propel-the-story-forward-are-a-favorite-part-of-the-writing-process-since-the-music-is-baked-into-the-visuals",
-      "publishedAt": "2026-11-10T14:00:00.000Z",
-      "author": "Demi Williams",
-      "description": "Jack Wall, the composer for Mass Effect 1 and Mass Effect 2, has explained how the game's cinematic music acted as an integral part of each narrative.",
-      "image": "https://cdn.mos.cms.futurecdn.net/H2Y2iLjWhtzcJwr38tzHy7-1920-80.jpg",
-      "category": "其他音訊",
-      "articleType": "其他"
-    },
-    {
-      "source": "BGR",
-      "title": "CMF Speaker M Review: Sounds So Good, I Bought One Myself - BGR",
-      "url": "https://www.bgr.com/2311677/cmf-speaker-m-review/",
-      "publishedAt": "2026-11-10T13:45:00.000Z",
-      "author": "Connor Jewiss",
-      "description": "CMF by Nothing introduced its first portable Bluetooth speakers, and the medium-sized Speaker M provides plenty of great features for the price.",
-      "image": "https://www.bgr.com/img/gallery/cmf-speaker-m-review-sounds-so-good-i-bought-another/l-intro-1794265958.jpg",
-      "category": "喇叭",
-      "articleType": "評測"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "Sony’s PlayStation Pulse Elevate speakers delayed indefinitely due to production issue",
-      "url": "https://www.whathifi.com/speakers/wireless-speakers/sonys-playstation-pulse-elevate-speakers-delayed-indefinitely-due-to-production-issue",
-      "publishedAt": "2026-11-10T12:19:38.000Z",
-      "author": "Joe Svetlik",
-      "description": "Sony hopes to be releasing them “soon”",
-      "image": "https://cdn.mos.cms.futurecdn.net/EG9Yvz4pjM7PExpxbYzt3a-1088-80.jpg",
-      "category": "喇叭",
-      "articleType": "其他"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "The What Hi-Fi? reference system: an in-depth look at our hi-fi test room's kit that we use to test all other audio products",
-      "url": "https://www.whathifi.com/hi-fi/the-what-hi-fi-reference-system-naims-flagship-streamer-a-high-end-technics-turntable-powerful-burmester-amplification-and-legendary-atc-speakers",
-      "publishedAt": "2026-11-10T11:48:06.000Z",
-      "author": "Jonathan Evans",
-      "description": "Meet the premium products that live permanently in our hi-fi test rooms; we present the kit we use to test all other kit",
-      "image": "https://cdn.mos.cms.futurecdn.net/HjriXaZvMkywPxqVevDvbX-1920-80.jpg",
-      "category": "喇叭",
-      "articleType": "其他"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "Acoustic Energy's revamped 500 series inherits flagship driver technologies to achieve \"exceptional refinement and integration\"",
-      "url": "https://www.whathifi.com/speakers/hi-fi-speakers/acoustic-energys-revamped-500-speaker-series-inherits-flagship-technology-to-achieve-exceptional-refinement",
-      "publishedAt": "2026-11-10T11:18:14.000Z",
-      "author": "Harry McKerrell",
-      "description": "Can Acoustic Energy continue its stellar run?",
-      "image": "https://cdn.mos.cms.futurecdn.net/ArjeUAkuaBzD5feaGwPhs-1456-80.jpg",
-      "category": "喇叭",
-      "articleType": "其他"
     }
   ]
 }
