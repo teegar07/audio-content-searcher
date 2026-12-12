@@ -1,8 +1,305 @@
 {
-  "generatedAt": "2026-12-11T12:01:29.958Z",
+  "generatedAt": "2026-12-12T09:12:39.250Z",
   "days": 30,
-  "count": 640,
+  "count": 655,
   "articles": [
+    {
+      "source": "Tom's Guide",
+      "title": "Google's new Gemini models can transcribe 8 hours of audio — I put them to the test",
+      "url": "https://www.tomsguide.com/ai/google-gemini/googles-new-gemini-models-can-transcribe-8-hours-of-audio-i-put-them-to-the-test",
+      "publishedAt": "2026-12-12T05:45:00.000Z",
+      "author": "Amanda Caswell",
+      "description": "This feels like the transcription tool I've been waiting for",
+      "image": "https://cdn.mos.cms.futurecdn.net/gdMGMnkYBauwB6iWXTSBCi-2000-80.jpg",
+      "category": "其他音訊",
+      "articleType": "其他"
+    },
+    {
+      "source": "BGR",
+      "title": "5 Audio Gadgets Every Music Fan Should Try At Least Once - BGR",
+      "url": "https://www.bgr.com/2338631/audio-gadgets-music-fans-should-try/",
+      "publishedAt": "2026-12-12T03:17:00.000Z",
+      "author": "Anthoni Oisin",
+      "description": "Portable personal music players, a DJ controller and software, spatial audio sound systems, music-syncing lights, and a high-quality record player",
+      "image": "https://www.bgr.com/img/gallery/5-audio-gadgets-every-music-fan-should-try-at-least-once/l-intro-1796676535.jpg",
+      "category": "其他音訊",
+      "articleType": "其他"
+    },
+    {
+      "source": "What Hi-Fi?",
+      "title": "Is Fury vs Joshua free on Netflix tonight? Is it on Sky?",
+      "url": "https://www.whathifi.com/streaming-entertainment/how-to-watch/is-fury-vs-aj-free-on-netflix-tonight",
+      "publishedAt": "2026-12-11T22:07:40.000Z",
+      "author": "Tom Bailey",
+      "description": "No pay-per-view, no need for Premium – Fury vs Joshua is the biggest (and cheapest) fight in British boxing history",
+      "image": "https://cdn.mos.cms.futurecdn.net/89hCTKzK3Jj6Qx3BZBDUqM-2560-80.jpg",
+      "category": "串流播放器",
+      "articleType": "其他"
+    },
+    {
+      "source": "SoundGuys",
+      "title": "Marshall Willen II hits a record low with 42% off",
+      "url": "https://www.soundguys.com/marshall-willen-ii-deal-167491/",
+      "publishedAt": "2026-12-11T21:22:44.000Z",
+      "author": "Matt Horne",
+      "description": "The Marshall Willen II is $74.99 on Amazon, a new record low. This rugged IP67 speaker has a built-in strap and over 17 hours of battery.",
+      "image": "https://www.soundguys.com/wp-content/uploads/2024/08/marshall_willen-II_family_02-1200x675.jpeg",
+      "category": "喇叭",
+      "articleType": "其他"
+    },
+    {
+      "source": "BGR",
+      "title": "Your Video Doorbell's Microphone Could Be Breaking The Law In Some States - BGR",
+      "url": "https://www.bgr.com/2340221/video-doorbell-could-break-the-law-audio/",
+      "publishedAt": "2026-12-11T21:17:00.000Z",
+      "author": "Jonathan Sayers",
+      "description": "In 11 states, there are strict \"all-party consent\" laws that prohibit you from recording conversations unless everybody involved agrees to be recorded.",
+      "image": "https://www.bgr.com/img/gallery/your-video-doorbells-microphone-could-be-breaking-the-law-in-some-states/l-intro-1796765115.jpg",
+      "category": "其他音訊",
+      "articleType": "其他"
+    },
+    {
+      "source": "The Verge",
+      "title": "Resident Evil Requiem is half off for the first time for a few more hours",
+      "url": "https://www.theverge.com/gadgets/1054984/resident-evil-requiem-half-off-deal-sale-ps5-switch-2-xbox",
+      "publishedAt": "2026-12-11T20:00:00.000Z",
+      "author": "Cameron Faulkner",
+      "description": "It’s down to $32 on PC, or $3 more for consoles.",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/02/RE9_SS_02.png?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
+      "category": "耳機",
+      "articleType": "其他"
+    },
+    {
+      "source": "Engadget",
+      "title": "The AirPods Custom EQ is simple. Apple says that's exactly what users wanted - Engadget",
+      "url": "https://www.engadget.com/2343836/apple-airpods-custom-eq-development/",
+      "publishedAt": "2026-12-11T19:10:26.000Z",
+      "author": "Billy Steele",
+      "description": "The AirPods team offers a glimpse into the development of Custom EQ.",
+      "image": "https://www.engadget.com/img/gallery/the-airpods-custom-eq-is-simple-apple-says-thats-exactly-what-users-wanted/l-intro-1797016025.jpg",
+      "category": "耳機",
+      "articleType": "其他"
+    },
+    {
+      "source": "What Hi-Fi?",
+      "title": "The best deals on five-star headphones, big-screen TVs and floorstanding speakers, handpicked by our experts",
+      "url": "https://www.whathifi.com/av/the-best-deals-on-five-star-headphones-big-screen-tvs-and-floorstanding-speakers-handpicked-by-our-experts",
+      "publishedAt": "2026-12-11T19:02:28.000Z",
+      "author": "Daniel Furn",
+      "description": "There's still time for Christmas shopping",
+      "image": "https://cdn.mos.cms.futurecdn.net/zMgWgT2pRVEGVsaswtjaR6-1920-80.jpg",
+      "category": "耳機",
+      "articleType": "其他"
+    },
+    {
+      "source": "The Verge",
+      "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+      "publishedAt": "2026-12-11T19:00:00.000Z",
+      "author": "Emma Roth",
+      "description": "GPT-6.3 Astra’s gains span coding, 3D modeling, and engineering as well.",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-11-at-1.36.25-PM.png?quality=90&strip=all&crop=0%2C3.9869775787268%2C100%2C92.026044842546&w=1200",
+      "category": "其他音訊",
+      "articleType": "其他"
+    },
+    {
+      "source": "BGR",
+      "title": "The Pros And Cons Of Using Earbuds For Your Workouts - BGR",
+      "url": "https://www.bgr.com/2339327/pros-cons-earbuds-for-workouts/",
+      "publishedAt": "2026-12-11T18:17:00.000Z",
+      "author": "Ian Garland",
+      "description": "Earbuds are some of the most common audio devices you'll see at the gym, but are they really the ideal solution for listening to music while you workout?",
+      "image": "https://www.bgr.com/img/gallery/the-pros-and-cons-of-using-earbuds-for-your-workouts/l-intro-1796745183.jpg",
+      "category": "耳機",
+      "articleType": "其他"
+    },
+    {
+      "source": "Tom's Guide",
+      "title": "3 new to Prime Video movies to watch this weekend — including a Christmas musical starring Timothée Chalamet (Dec. 11-13)",
+      "url": "https://www.tomsguide.com/entertainment/prime-video/3-new-to-prime-video-movies-to-watch-this-weekend-including-a-christmas-musical-starring-timothee-chalamet-dec-11-13",
+      "publishedAt": "2026-12-11T18:02:57.000Z",
+      "author": "Alyse Stanley",
+      "description": "Looking to top up your Prime Video watchlist this weekend? I’ve got you covered with a trio of excellent flicks.",
+      "image": "https://cdn.mos.cms.futurecdn.net/bwthtT2AKrj42pUniHqcFC-2000-80.jpg",
+      "category": "其他音訊",
+      "articleType": "其他"
+    },
+    {
+      "source": "SoundGuys",
+      "title": "Sonos Arc Ultra Dolby Atmos soundbar falls to $849",
+      "url": "https://www.soundguys.com/sonos-arc-ultra-price-drop-167476/",
+      "publishedAt": "2026-12-11T17:37:02.000Z",
+      "author": "Matt Horne",
+      "description": "The Sonos Arc Ultra is 23% off on Amazon, matching its lowest price. Get 9.1.4 Dolby Atmos from a single bar with deep Sound Motion bass.",
+      "image": "https://www.soundguys.com/wp-content/uploads/2025/07/Sonos-Arc-Ultra-Sub_2-scaled.jpg",
+      "category": "Soundbar",
+      "articleType": "其他"
+    },
+    {
+      "source": "SoundGuys",
+      "title": "Save $60 on the rugged Marshall Emberton III Bluetooth speaker",
+      "url": "https://www.soundguys.com/marshall-emberton-iii-price-drop-167475/",
+      "publishedAt": "2026-12-11T17:28:19.000Z",
+      "author": "Matt Horne",
+      "description": "The Marshall Emberton III is 33% off on Amazon. Take this IP67 speaker to the beach, park, or pool, with over 32 hours of playtime.",
+      "image": "https://www.soundguys.com/wp-content/uploads/2024/08/marshall_emberton-III_01.jpg",
+      "category": "喇叭",
+      "articleType": "其他"
+    },
+    {
+      "source": "SoundGuys",
+      "title": "Save $30 on the CMF Headphone Pro at its all-time low",
+      "url": "https://www.soundguys.com/cmf-headphone-pro-price-drop-167469/",
+      "publishedAt": "2026-12-11T17:02:25.000Z",
+      "author": "Matt Horne",
+      "description": "The CMF Headphone Pro is $49 on Amazon, its lowest price. Get LDAC, 40dB ANC, and up to 100 hours of battery for under $50.",
+      "image": "https://www.soundguys.com/wp-content/uploads/2025/10/cmf-headphone-pro-earcups-face-up-scaled.jpg",
+      "category": "耳機",
+      "articleType": "其他"
+    },
+    {
+      "source": "What Hi-Fi?",
+      "title": "How to watch Big Bash League 2026: live stream cricket for free online from anywhere",
+      "url": "https://www.whathifi.com/streaming-entertainment/how-to-watch-big-bash-league-2026-free",
+      "publishedAt": "2026-12-11T17:00:00.000Z",
+      "author": "Krishi Chowdhary",
+      "description": "The BBL returns with 44 matches, new rules, and some of the biggest names in international cricket",
+      "image": "https://cdn.mos.cms.futurecdn.net/tJcpeyre5SmwN7cVKD4SHh-2560-80.jpg",
+      "category": "串流播放器",
+      "articleType": "其他"
+    },
+    {
+      "source": "BGR",
+      "title": "This Free App Unlocks An AirPods Feature That Apple Disables By Default - BGR",
+      "url": "https://www.bgr.com/2339126/airband-unlock-airpods-high-quality-audio-when-using-mic/",
+      "publishedAt": "2026-12-11T16:47:00.000Z",
+      "author": "Ethan Stinson",
+      "description": "Using the mic on your AirPods can have a surprising impact on the quality of your music, but a free app promises to fix this common issue.",
+      "image": "https://www.bgr.com/img/gallery/this-free-app-unlocks-an-airpods-feature-that-apple-disables-by-default/l-intro-1796738707.jpg",
+      "category": "耳機",
+      "articleType": "其他"
+    },
+    {
+      "source": "Tom's Guide",
+      "title": "SoundPEATS CC3 Pro review",
+      "url": "https://www.tomsguide.com/audio/earbuds/soundpeats-cc3-pro-review",
+      "publishedAt": "2026-12-11T16:21:54.000Z",
+      "author": "",
+      "description": "Thank you, next",
+      "image": "https://cdn.mos.cms.futurecdn.net/wK7EYgSAEjAwy4U6CbHM5Z-1920-80.jpg",
+      "category": "耳機",
+      "articleType": "評測"
+    },
+    {
+      "source": "What Hi-Fi?",
+      "title": "From levitating models to one-of-a-kind designs: 7 unique and non-traditional turntables that I love the look of",
+      "url": "https://www.whathifi.com/hi-fi/turntables/from-levitating-models-to-one-of-a-kind-designs-7-unique-and-non-traditional-turntables-that-i-love-the-look-of",
+      "publishedAt": "2026-12-11T16:15:04.000Z",
+      "author": "Ioan Hazell",
+      "description": "The funkiest record player designs of the 2020s",
+      "image": "https://cdn.mos.cms.futurecdn.net/rv6vuTtPAVosdWU7UDaAAX-1333-80.jpg",
+      "category": "黑膠／唱盤",
+      "articleType": "其他"
+    },
+    {
+      "source": "What Hi-Fi?",
+      "title": "How to watch Tyson Fury vs Anthony Joshua: live stream boxing anywhere",
+      "url": "https://www.whathifi.com/streaming-entertainment/how-to-watch/tyson-fury-vs-anthony-joshua",
+      "publishedAt": "2026-12-11T16:00:00.000Z",
+      "author": "Adam Marshall",
+      "description": "How to watch Tyson Fury vs Anthony Joshua online around the world. Find live stream details, 4K info, start times, undercard, venue and more.",
+      "image": "https://cdn.mos.cms.futurecdn.net/WkYCzZUiNj3RVBxsdQUMSh-1920-80.jpg",
+      "category": "串流播放器",
+      "articleType": "其他"
+    },
+    {
+      "source": "SoundGuys",
+      "title": "Score 43% off the KEF-tuned Nothing Headphone (1)",
+      "url": "https://www.soundguys.com/nothing-headphone-1-price-drop-167468/",
+      "publishedAt": "2026-12-11T15:44:56.000Z",
+      "author": "Matt Horne",
+      "description": "The Nothing Headphone (1) is $169 on Amazon, matching its lowest price. These KEF-tuned ANC headphones offer LDAC and 80-hour battery.",
+      "image": "https://www.soundguys.com/wp-content/uploads/2025/06/nothing-headphone-1-back-flat.jpg",
+      "category": "耳機",
+      "articleType": "其他"
+    },
+    {
+      "source": "What Hi-Fi?",
+      "title": "I had big hopes for Arcam’s new standmount speakers, but was left feeling disappointed",
+      "url": "https://www.whathifi.com/speakers/hi-fi-speakers/arcam-r25",
+      "publishedAt": "2026-12-11T15:33:53.000Z",
+      "author": "",
+      "description": "Can Arcam’s new standmounters stand out in a crowded market?",
+      "image": "https://cdn.mos.cms.futurecdn.net/tQQ49HGknvFo9cQGH8aZAZ-1920-80.jpg",
+      "category": "喇叭",
+      "articleType": "其他"
+    },
+    {
+      "source": "SoundGuys",
+      "title": "Nothing Ear (a) earbuds drop under $60 in a 30% off deal",
+      "url": "https://www.soundguys.com/nothing-ear-a-price-drop-167467/",
+      "publishedAt": "2026-12-11T15:32:17.000Z",
+      "author": "Matt Horne",
+      "description": "The Nothing Ear (a) noise canceling earbuds are $55 on Amazon, back at their Black Friday price, with LDAC and dual connection.",
+      "image": "https://www.soundguys.com/wp-content/uploads/2024/05/Nothing-Ear-a-hero.jpg",
+      "category": "耳機",
+      "articleType": "其他"
+    },
+    {
+      "source": "What Hi-Fi?",
+      "title": "Rega Replay vs Pro-Ject Primary E: which entry-level turntable is better?",
+      "url": "https://www.whathifi.com/hi-fi/turntables/rega-replay-vs-pro-ject-primary-e-which-entry-level-turntable-is-better",
+      "publishedAt": "2026-12-11T15:13:46.000Z",
+      "author": "Harry McKerrell",
+      "description": "Established Award-winner or five-star upstart?",
+      "image": "https://cdn.mos.cms.futurecdn.net/apkSoefQEutBHd9zqK7Vmm-1920-80.jpg",
+      "category": "黑膠／唱盤",
+      "articleType": "其他"
+    },
+    {
+      "source": "TechRadar",
+      "title": "I was so looking forward to Resident Evil Requiem’s DLC reveal, but Resident Evil Veronica’s new trailer stole my excitement",
+      "url": "https://www.techradar.com/gaming/resident-evil-requiem-echoes-of-spencer-wasnt-what-i-expected-for-a-dlc-to-one-of-my-favorite-games-of-2026-resident-evil-veronicas-new-trailer-and-claire-redfield-impressed-me-more",
+      "publishedAt": "2026-12-11T13:54:36.000Z",
+      "author": "Demi Williams",
+      "description": "Capcom just unveiled two trailers for Resident Evil Requiem's highly anticipated expansion and Veronica, but only one of those games captured my attention.",
+      "image": "https://cdn.mos.cms.futurecdn.net/vQoMWdx3iiogMtn8cg9XSk-1920-80.jpg",
+      "category": "耳機",
+      "articleType": "新聞"
+    },
+    {
+      "source": "TechRadar",
+      "title": "Save up to 25% on Meta AI glasses and get 3 months of Amazon Music Unlimited FREE",
+      "url": "https://www.techradar.com/seasonal-sales/save-up-to-25-percent-on-meta-ai-glasses-and-get-3-months-of-amazon-music-unlimited-free",
+      "publishedAt": "2026-12-11T13:13:48.000Z",
+      "author": "Paul Hatton",
+      "description": "Next-gen tech and designer frames",
+      "image": "https://cdn.mos.cms.futurecdn.net/AUvSw6SZeADkJEaWZRNmS8-2048-80.webp",
+      "category": "其他音訊",
+      "articleType": "其他"
+    },
+    {
+      "source": "What Hi-Fi?",
+      "title": "Music is the main character in GTA VI – here are my top 5 needle drops and musical moments",
+      "url": "https://www.whathifi.com/tv-home-cinema/gaming/music-is-the-main-character-in-gta-vi-here-are-my-top-5-needle-drops-and-musical-moments",
+      "publishedAt": "2026-12-11T12:27:45.000Z",
+      "author": "Lewis Empson",
+      "description": "From Dire Straits to Carly Rae Jepsen...",
+      "image": "https://cdn.mos.cms.futurecdn.net/Vi2fETrGsgUSZwgHp7MJgQ-2560-80.jpg",
+      "category": "其他音訊",
+      "articleType": "其他"
+    },
+    {
+      "source": "What Hi-Fi?",
+      "title": "Need a gift for a music fan? These five-star wired headphones are finally on sale and ideal for audio purists",
+      "url": "https://www.whathifi.com/headphones/wired-headphones/austrian-audio-hix20-deal-december-2026",
+      "publishedAt": "2026-12-11T12:14:18.000Z",
+      "author": "Daniel Furn",
+      "description": "A hidden gem gets a discount",
+      "image": "https://cdn.mos.cms.futurecdn.net/oqVN9BratnWWMhXwsUTjwM-1920-80.jpg",
+      "category": "耳機",
+      "articleType": "其他"
+    },
     {
       "source": "BGR",
       "title": "4 Earbuds With High-Quality Audio That Conform To Your Ears - BGR",
@@ -79,17 +376,6 @@
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/01/STK255_Google_Gemini_D.jpg?quality=90&strip=all&crop=0%2C9.9676601489831%2C100%2C80.064679702034&w=1200",
       "category": "其他音訊",
       "articleType": "新聞"
-    },
-    {
-      "source": "Engadget",
-      "title": "YouTube made a dedicated hub for free audiobooks and book content - Engadget",
-      "url": "https://www.engadget.com/2342448/youtube-made-a-dedicated-hub-for-free-audiobooks-and-book-content/",
-      "publishedAt": "2026-12-10T18:28:52.000Z",
-      "author": "Karissa Bell",
-      "description": "The company is investing in the BookTube Community.",
-      "image": "https://www.engadget.com/img/gallery/youtube-made-a-dedicated-hub-for-free-audiobooks-and-book-content/l-intro-1796926842.jpg",
-      "category": "其他音訊",
-      "articleType": "其他"
     },
     {
       "source": "What Hi-Fi?",
@@ -6921,127 +7207,6 @@
       "image": "https://cdn.mos.cms.futurecdn.net/uTxnp7TpJRg8Fp4D58cUt6-684-80.jpg",
       "category": "耳機",
       "articleType": "其他"
-    },
-    {
-      "source": "Tom's Guide",
-      "title": "Bose recalls 670,000 Bluetooth speaker batteries due to fire risk — what to do now",
-      "url": "https://www.tomsguide.com/audio/bluetooth-speakers/bose-recalls-670-000-bluetooth-speaker-batteries-due-to-fire-risk-what-to-do-now",
-      "publishedAt": "2026-11-11T19:34:40.000Z",
-      "author": "Scott Younker",
-      "description": "Affects the S1 Pro and S1 Pro+ systems",
-      "image": "https://cdn.mos.cms.futurecdn.net/7SkKfeZKjrFUTemvSJX8cF-1182-80.jpg",
-      "category": "喇叭",
-      "articleType": "其他"
-    },
-    {
-      "source": "SoundGuys",
-      "title": "Sony ULT WEAR headphones get a $105 Amazon price cut",
-      "url": "https://www.soundguys.com/sony-ult-wear-headphones-deal-2-166139/",
-      "publishedAt": "2026-11-11T17:02:19.000Z",
-      "author": "Matt Horne",
-      "description": "Sony ULT WEAR headphones drop to $144.95 on Amazon, bringing bass-heavy sound, ANC, and up to 50 hours of battery life.",
-      "image": "https://www.soundguys.com/wp-content/uploads/2024/04/sony-ult-wear-topdown-reverse.jpg",
-      "category": "耳機",
-      "articleType": "其他"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "Looking for a top Dolby Atmos soundbar? These are all the soundbars to which our experts gave a 2026 What Hi-Fi? Award",
-      "url": "https://www.whathifi.com/speakers/looking-for-a-top-dolby-atmos-soundbar-these-are-all-the-soundbars-to-which-our-experts-gave-a-2026-what-hi-fi-award",
-      "publishedAt": "2026-11-11T16:33:36.000Z",
-      "author": "Daniel Furn",
-      "description": "Fantastic soundbars, and where to find them",
-      "image": "https://cdn.mos.cms.futurecdn.net/h9JCk23KQqh8Emhyk4izsh-1920-80.jpg",
-      "category": "Soundbar",
-      "articleType": "其他"
-    },
-    {
-      "source": "SoundGuys",
-      "title": "Amazon cuts Baseus Bowie MC2 to $49.99, matching all-time low",
-      "url": "https://www.soundguys.com/baseus-bowie-mc2-deal-166131/",
-      "publishedAt": "2026-11-11T15:37:57.000Z",
-      "author": "Matt Horne",
-      "description": "Save $30 on the Baseus Bowie MC2 open-ear earbuds. This all-time low Amazon deal brings clip-on comfort and bassy sound for less.",
-      "image": "https://www.soundguys.com/wp-content/uploads/2026/07/Baseus-Bowie-MC2-Earbuds-Press-Image.jpg",
-      "category": "耳機",
-      "articleType": "其他"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "LG quietly announces one of its 2027 OLED TVs early – but it’s not a C6 successor",
-      "url": "https://www.whathifi.com/tv-home-cinema/televisions/lg-quietly-announces-one-of-its-2027-oled-tvs-early-but-its-not-a-c6-successor",
-      "publishedAt": "2026-11-11T15:28:00.000Z",
-      "author": "Lewis Empson",
-      "description": "A new wafer-thin TV for your wall?",
-      "image": "https://cdn.mos.cms.futurecdn.net/SNn6KwZecAuw8g5HC4fHvK-1600-80.jpg",
-      "category": "其他音訊",
-      "articleType": "新聞"
-    },
-    {
-      "source": "TechRadar",
-      "title": "Which headphones or earbuds should you buy this Black Friday? Take our simple quiz to find out, and find the perfect pair to give as a gift",
-      "url": "https://www.techradar.com/audio/wireless-headphones/get-the-best-headphones-or-earbuds-for-you-with-our-simple-headphone-finder-quiz-all-picked-by-an-audio-editor",
-      "publishedAt": "2026-11-11T15:00:00.000Z",
-      "author": "Becky Scarrott",
-      "description": "A few quick questions, a few great models to test drive",
-      "image": "https://cdn.mos.cms.futurecdn.net/nHdq3x2WeR7rueaRN2ndkA-2560-80.jpg",
-      "category": "耳機",
-      "articleType": "其他"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "Their charming and easy-going nature makes these Ruark floorstanders an appealing listen",
-      "url": "https://www.whathifi.com/speakers/hi-fi-speakers/ruark-talisman-r",
-      "publishedAt": "2026-11-11T14:56:40.000Z",
-      "author": "",
-      "description": "Ruark’s Talisman-R floorstanders are nicely made, easy to partner and a pleasure to listen to.",
-      "image": "https://cdn.mos.cms.futurecdn.net/5y2QVkVttdoG5o4NiL3j68-1920-80.jpg",
-      "category": "喇叭",
-      "articleType": "其他"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "Watching this blockbuster made me wonder if we have a volume problem in cinemas – but do you agree?",
-      "url": "https://www.whathifi.com/av/watching-this-blockbuster-made-me-wonder-if-we-have-a-volume-problem-in-cinemas-but-do-you-agree",
-      "publishedAt": "2026-11-11T14:04:50.000Z",
-      "author": "Robyn Quick",
-      "description": "The movie lover’s Goldilocks Conundrum",
-      "image": "https://cdn.mos.cms.futurecdn.net/ufE79QBgmRc8XiHiCHftkP-2560-80.jpg",
-      "category": "其他音訊",
-      "articleType": "其他"
-    },
-    {
-      "source": "TechRadar",
-      "title": "6 things you need to think about before upgrading to an AV receiver and surround sound speaker home theater system — make life easy on yourself with our tips",
-      "url": "https://www.techradar.com/televisions/home-theater/6-things-to-think-about-before-upgrading-to-an-av-receiver-and-surround-sound-speaker-system",
-      "publishedAt": "2026-11-11T13:46:45.000Z",
-      "author": "James Davidson",
-      "description": "A problem-solving solution",
-      "image": "https://cdn.mos.cms.futurecdn.net/FYo7YNMnejWsmS3eo5UGcE-2560-80.jpg",
-      "category": "喇叭",
-      "articleType": "其他"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "This five-star turntable is easy to use, has stupendous sound and is at a new low price – but only until midnight",
-      "url": "https://www.whathifi.com/hi-fi/turntables/this-five-star-turntable-is-easy-to-use-has-stupendous-sound-and-is-at-a-new-low-price-but-only-until-midnight",
-      "publishedAt": "2026-11-11T12:53:02.000Z",
-      "author": "Daniel Furn",
-      "description": "An outstanding opportunity to get a versatile, all-in-one turntable",
-      "image": "https://cdn.mos.cms.futurecdn.net/v7zEFZ2tmenV8QzotsWKn3-1920-80.jpg",
-      "category": "黑膠／唱盤",
-      "articleType": "其他"
-    },
-    {
-      "source": "TechRadar",
-      "title": "I can’t believe how good Sony’s new on-ear headphones sound for the price, but one thing may still put you off — here’s why I think they’re worth it",
-      "url": "https://www.techradar.com/audio/wireless-headphones/sony-wh-ch530-review",
-      "publishedAt": "2026-11-11T12:00:00.000Z",
-      "author": "",
-      "description": "The Sony WH-CH530 are excellent on-ear headphones with impactful warm bass and an exquisite low price to match.",
-      "image": "https://cdn.mos.cms.futurecdn.net/vvvmxWsnL8NBjC2e3VkJ8f-1920-80.jpg",
-      "category": "耳機",
-      "articleType": "評測"
     }
   ]
 }
