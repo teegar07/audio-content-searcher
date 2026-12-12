@@ -1,8 +1,19 @@
 {
-  "generatedAt": "2026-12-12T10:59:12.620Z",
+  "generatedAt": "2026-12-12T11:47:54.430Z",
   "days": 30,
-  "count": 654,
+  "count": 653,
   "articles": [
+    {
+      "source": "Tom's Guide",
+      "title": "Act fast! The Bose QuietComfort Headphones are $160 off and the perfect holiday gift",
+      "url": "https://www.tomsguide.com/audio/headphones/act-fast-the-bose-quietcomfort-headphones-are-usd160-off-and-the-perfect-holiday-gift",
+      "publishedAt": "2026-12-12T11:00:00.000Z",
+      "author": "Grace Dean",
+      "description": "These headphones punch well above their price",
+      "image": "https://cdn.mos.cms.futurecdn.net/Gqj3WRunQfZXFz95aHQRbA-1600-80.jpg",
+      "category": "耳機",
+      "articleType": "其他"
+    },
     {
       "source": "SoundGuys",
       "title": "Don't buy someone AirPods this Christmas until you know these 3 things",
@@ -1985,17 +1996,6 @@
     },
     {
       "source": "TechRadar",
-      "title": "Can't find your Spotify Wrapped 2026? These tried-and-tested fixes to help it to show up",
-      "url": "https://www.techradar.com/audio/spotify/spotify-wrapped-2026-not-working-try-these-3-fixes-to-help-it-show-up",
-      "publishedAt": "2026-12-02T13:00:00.000Z",
-      "author": "Mark Wilson",
-      "description": "Spotify Wrapped 2026 is rolling out now, but what if you can't see your recap? Try these potential fixes to help you join the party.",
-      "image": "https://cdn.mos.cms.futurecdn.net/z8roqBoyBfedvkhv4ZryzT-2000-80.jpg",
-      "category": "其他音訊",
-      "articleType": "評測"
-    },
-    {
-      "source": "TechRadar",
       "title": "My 5 favorite Spotify Wrapped 2026 features in this year's recap — from Time Machine to Sound Status",
       "url": "https://www.techradar.com/audio/spotify/spotify-wrapped-2026-is-live-heres-how-to-find-it-and-my-5-favorite-new-features",
       "publishedAt": "2026-12-02T13:00:00.000Z",
@@ -2004,6 +2004,17 @@
       "image": "https://cdn.mos.cms.futurecdn.net/TdCLwWkepvudMpMuAnF8Jj-2560-80.jpg",
       "category": "其他音訊",
       "articleType": "其他"
+    },
+    {
+      "source": "TechRadar",
+      "title": "Can't find your Spotify Wrapped 2026? These tried-and-tested fixes to help it to show up",
+      "url": "https://www.techradar.com/audio/spotify/spotify-wrapped-2026-not-working-try-these-3-fixes-to-help-it-show-up",
+      "publishedAt": "2026-12-02T13:00:00.000Z",
+      "author": "Mark Wilson",
+      "description": "Spotify Wrapped 2026 is rolling out now, but what if you can't see your recap? Try these potential fixes to help you join the party.",
+      "image": "https://cdn.mos.cms.futurecdn.net/z8roqBoyBfedvkhv4ZryzT-2000-80.jpg",
+      "category": "其他音訊",
+      "articleType": "評測"
     },
     {
       "source": "Tom's Guide",
@@ -7172,28 +7183,6 @@
       "author": "Matt Horne",
       "description": "The Soundcore Q31i noise canceling headphones fall to a record low of $64.99 on Amazon, with LDAC support and up to 80 hours of battery life.",
       "image": "https://www.soundguys.com/wp-content/uploads/2026/09/Anker-Soundcore-Q31i-Press-Image.jpg",
-      "category": "耳機",
-      "articleType": "其他"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "This turntable tracks the record groove using light, plays vinyl upside down",
-      "url": "https://www.whathifi.com/hi-fi/turntables/this-turntable-reads-the-record-groove-using-light-plays-vinyl-upside-down",
-      "publishedAt": "2026-11-12T11:31:15.000Z",
-      "author": "Joe Svetlik",
-      "description": "This is not your standard disc spinner",
-      "image": "https://cdn.mos.cms.futurecdn.net/9KxvFrqNB5bra6oGpp79Ra-2560-80.jpg",
-      "category": "黑膠／唱盤",
-      "articleType": "其他"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "Noble Audio’s new premium wireless earbuds pack three different drivers into their design",
-      "url": "https://www.whathifi.com/headphones/wired-earbuds/noble-audios-new-premium-wireless-earbuds-pack-three-different-drivers-into-their-design",
-      "publishedAt": "2026-11-12T11:04:05.000Z",
-      "author": "Ioan Hazell",
-      "description": "The Astrid take their name from the old Norse for “divinely beautiful”",
-      "image": "https://cdn.mos.cms.futurecdn.net/tASvHsRB3pqK5nBjBktGya-1080-80.jpg",
       "category": "耳機",
       "articleType": "其他"
     }
