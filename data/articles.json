@@ -1,8 +1,19 @@
 {
-  "generatedAt": "2026-12-12T09:12:39.250Z",
+  "generatedAt": "2026-12-12T10:02:33.070Z",
   "days": 30,
-  "count": 655,
+  "count": 656,
   "articles": [
+    {
+      "source": "SoundGuys",
+      "title": "Don't buy someone AirPods this Christmas until you know these 3 things",
+      "url": "https://www.soundguys.com/buying-airpods-for-christmas-167417/",
+      "publishedAt": "2026-12-12T10:00:32.000Z",
+      "author": "Dave Carr",
+      "description": "Buying someone AirPods for Christmas? From confusing model names to ear tip designs and noise canceling, here's how to choose the right pair.",
+      "image": "https://www.soundguys.com/wp-content/uploads/2025/09/airpods-pro-3-vs-airpods-4-6-scaled.jpg",
+      "category": "耳機",
+      "articleType": "其他"
+    },
     {
       "source": "Tom's Guide",
       "title": "Google's new Gemini models can transcribe 8 hours of audio — I put them to the test",
