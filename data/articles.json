@@ -1,8 +1,74 @@
 {
-  "generatedAt": "2026-12-12T12:16:39.348Z",
+  "generatedAt": "2026-12-13T07:22:21.931Z",
   "days": 30,
-  "count": 653,
+  "count": 646,
   "articles": [
+    {
+      "source": "BGR",
+      "title": "This Is What Actually Makes Swimming Headphones Special - BGR",
+      "url": "https://www.bgr.com/2341054/what-makes-swimming-headphones-special/",
+      "publishedAt": "2026-12-13T02:47:00.000Z",
+      "author": "Christine Persaud",
+      "description": "Swimming headphones like the Shokz OpenSwim Pro pair bone conduction with onboard MP3 storage, since IP68 earbuds and Bluetooth fall short underwater.",
+      "image": "https://www.bgr.com/img/gallery/this-is-what-actually-makes-swimming-headphones-special/l-intro-1796836816.jpg",
+      "category": "耳機",
+      "articleType": "其他"
+    },
+    {
+      "source": "Engadget",
+      "title": "Nothing Headphone 1 Pro vs. Apple AirPods Max 2: How do they compare? - Engadget",
+      "url": "https://www.engadget.com/2338692/nothing-headphone-1-pro-vs-apple-airpods-max-comparison/",
+      "publishedAt": "2026-12-12T22:15:00.000Z",
+      "author": "Luke James",
+      "description": "Nothing put three drivers in each ear cup, while Apple pairs one driver with its H2 chip.",
+      "image": "https://www.engadget.com/img/gallery/nothing-headphone-1-pro-vs-apple-airpods-max-2-how-do-they-compare/l-intro-1796422589.jpg",
+      "category": "耳機",
+      "articleType": "其他"
+    },
+    {
+      "source": "Engadget",
+      "title": "3 smart home speaker alternatives if Amazon isn't your cup of tea - Engadget",
+      "url": "https://www.engadget.com/2338042/amazon-smart-home-speaker-alternatives/",
+      "publishedAt": "2026-12-12T19:45:00.000Z",
+      "author": "Calvin Wankhede",
+      "description": "If you want to break away from Amazon, you might be happier with some of the smart speakers from other brands.",
+      "image": "https://www.engadget.com/img/gallery/3-smart-home-speaker-alternatives-if-amazon-isnt-your-cup-of-tea/l-intro-1796661903.jpg",
+      "category": "喇叭",
+      "articleType": "其他"
+    },
+    {
+      "source": "What Hi-Fi?",
+      "title": "How to watch UFC 335 — live stream Oliveira vs Lopes online from anywhere",
+      "url": "https://www.whathifi.com/streaming-entertainment/how-to-watch-ufc-335",
+      "publishedAt": "2026-12-12T19:00:00.000Z",
+      "author": "Krishi Chowdhary",
+      "description": "The final numbered UFC event of 2026 brings two blockbuster showdowns to T-Mobile Arena in Las Vegas",
+      "image": "https://cdn.mos.cms.futurecdn.net/CWRzZa6mvXhyjk9bCZfswA-2560-80.jpg",
+      "category": "串流播放器",
+      "articleType": "其他"
+    },
+    {
+      "source": "The Verge",
+      "title": "Teenage Engineering’s KO-Amp is almost a knockout",
+      "url": "https://www.theverge.com/tech/1054701/teenage-engineering-ko-amp-35-review",
+      "publishedAt": "2026-12-12T14:00:00.000Z",
+      "author": "Terrence O'Brien",
+      "description": "Teenage Engineering’s KO-Amp 35 is fun and quirky, but limited.",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSCF1479.jpg?quality=90&strip=all&crop=0%2C10.751163467132%2C100%2C78.497673065736&w=1200",
+      "category": "DAC／擴大機",
+      "articleType": "評測"
+    },
+    {
+      "source": "TechRadar",
+      "title": "I tested Bose’s new wired earbuds with noise cancelling and they’re easily one of my favorite audio products of the year, with very competent ANC, spectacular sound quality, and excellent all-day comfort — and despite their fairly steep asking price, I think they’re worth every penny",
+      "url": "https://www.techradar.com/audio/earbuds-airpods/bose-noise-cancelling-wired-earbuds-review",
+      "publishedAt": "2026-12-12T13:00:00.000Z",
+      "author": "",
+      "description": "The Bose Noise Cancelling Wired Earbuds keep you zoned in on your music and sound absolutely spectacular.",
+      "image": "https://cdn.mos.cms.futurecdn.net/cZnezB6k8U5b32BGRAL5Mc-1920-80.jpg",
+      "category": "耳機",
+      "articleType": "評測"
+    },
     {
       "source": "Tom's Guide",
       "title": "Act fast! The Bose QuietComfort Headphones are $160 off and the perfect holiday gift",
@@ -81,28 +147,6 @@
       "articleType": "其他"
     },
     {
-      "source": "The Verge",
-      "title": "Resident Evil Requiem is half off for the first time for a few more hours",
-      "url": "https://www.theverge.com/gadgets/1054984/resident-evil-requiem-half-off-deal-sale-ps5-switch-2-xbox",
-      "publishedAt": "2026-12-11T20:00:00.000Z",
-      "author": "Cameron Faulkner",
-      "description": "It’s down to $32 on PC, or $3 more for consoles.",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/02/RE9_SS_02.png?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
-      "category": "耳機",
-      "articleType": "其他"
-    },
-    {
-      "source": "Engadget",
-      "title": "The AirPods Custom EQ is simple. Apple says that's exactly what users wanted - Engadget",
-      "url": "https://www.engadget.com/2343836/apple-airpods-custom-eq-development/",
-      "publishedAt": "2026-12-11T19:10:26.000Z",
-      "author": "Billy Steele",
-      "description": "The AirPods team offers a glimpse into the development of Custom EQ.",
-      "image": "https://www.engadget.com/img/gallery/the-airpods-custom-eq-is-simple-apple-says-thats-exactly-what-users-wanted/l-intro-1797016025.jpg",
-      "category": "耳機",
-      "articleType": "其他"
-    },
-    {
       "source": "What Hi-Fi?",
       "title": "The best deals on five-star headphones, big-screen TVs and floorstanding speakers, handpicked by our experts",
       "url": "https://www.whathifi.com/av/the-best-deals-on-five-star-headphones-big-screen-tvs-and-floorstanding-speakers-handpicked-by-our-experts",
@@ -111,17 +155,6 @@
       "description": "There's still time for Christmas shopping",
       "image": "https://cdn.mos.cms.futurecdn.net/zMgWgT2pRVEGVsaswtjaR6-1920-80.jpg",
       "category": "耳機",
-      "articleType": "其他"
-    },
-    {
-      "source": "The Verge",
-      "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
-      "publishedAt": "2026-12-11T19:00:00.000Z",
-      "author": "Emma Roth",
-      "description": "GPT-6.3 Astra’s gains span coding, 3D modeling, and engineering as well.",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-11-at-1.36.25-PM.png?quality=90&strip=all&crop=0%2C3.9869775787268%2C100%2C92.026044842546&w=1200",
-      "category": "其他音訊",
       "articleType": "其他"
     },
     {
@@ -849,17 +882,6 @@
       "image": "https://cdn.mos.cms.futurecdn.net/9A3nbt82PwA4ZQp9ym9MKG-1920-80.jpg",
       "category": "串流播放器",
       "articleType": "其他"
-    },
-    {
-      "source": "Engadget",
-      "title": "Rode just launched its first-ever wireless headphones - Engadget",
-      "url": "https://www.engadget.com/2339936/rode-just-launched-its-first-ever-wireless-headphones/",
-      "publishedAt": "2026-12-08T19:54:59.000Z",
-      "author": "Lawrence Bonk",
-      "description": "This take on the popular NTH-50 boasts “studio-grade” microphones.",
-      "image": "https://www.engadget.com/img/gallery/rode-just-launched-its-first-ever-wireless-headphones/l-intro-1796759523.jpg",
-      "category": "耳機",
-      "articleType": "新聞"
     },
     {
       "source": "SoundGuys",
@@ -7085,105 +7107,6 @@
       "description": "Celebrating the best hi-fi and home cinema kit of 2026",
       "image": "https://cdn.mos.cms.futurecdn.net/pzocmRuh6Nv4wSFcKJgbNB-1488-80.jpg",
       "category": "其他音訊",
-      "articleType": "其他"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "Outstanding Contribution 2026",
-      "url": "https://www.whathifi.com/hi-fi/turntables/outstanding-contribution-2026",
-      "publishedAt": "2026-11-12T22:30:45.000Z",
-      "author": "Alastair Stevenson",
-      "description": "What Hi-Fi? Awards 2026",
-      "image": "https://cdn.mos.cms.futurecdn.net/KZ6cURoaCWmTwUeDkbvYCG-2560-80.jpg",
-      "category": "黑膠／唱盤",
-      "articleType": "其他"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "Temptation 2026",
-      "url": "https://www.whathifi.com/speakers/hi-fi-speakers/temptation-2026",
-      "publishedAt": "2026-11-12T22:30:41.000Z",
-      "author": "Alastair Stevenson",
-      "description": "What Hi-Fi? Awards 2026",
-      "image": "https://cdn.mos.cms.futurecdn.net/8x6knp6W5EtuFXLiC2j5hG-2419-80.jpg",
-      "category": "喇叭",
-      "articleType": "其他"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "The What Hi-Fi? Awards 2026 Product of the Year winners have been revealed!",
-      "url": "https://www.whathifi.com/av/the-what-hi-fi-awards-2026-product-of-the-year-winners-have-been-revealed",
-      "publishedAt": "2026-11-12T22:27:15.000Z",
-      "author": "Alastair Stevenson",
-      "description": "As well as our latest special category winners!",
-      "image": "https://cdn.mos.cms.futurecdn.net/Yh2jTxyFQbmuh7J7JMe8fZ-1446-80.jpg",
-      "category": "其他音訊",
-      "articleType": "新聞"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "Hall of Fame 2026",
-      "url": "https://www.whathifi.com/speakers/hi-fi-speakers/hall-of-fame-2026",
-      "publishedAt": "2026-11-12T22:26:52.000Z",
-      "author": "Alastair Stevenson",
-      "description": "What Hi-Fi? Awards 2026",
-      "image": "https://cdn.mos.cms.futurecdn.net/q9k96tJhZEuAnYDpCrSKVg-1200-80.jpg",
-      "category": "喇叭",
-      "articleType": "其他"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "Readers' Award 2026",
-      "url": "https://www.whathifi.com/hi-fi/dacs/readers-award-2026",
-      "publishedAt": "2026-11-12T22:26:26.000Z",
-      "author": "Alastair Stevenson",
-      "description": "What Hi-Fi? Awards 2026",
-      "image": "https://cdn.mos.cms.futurecdn.net/aRPEAafSN7wPqngxfAZYQM-1500-80.jpg",
-      "category": "DAC／擴大機",
-      "articleType": "其他"
-    },
-    {
-      "source": "SoundGuys",
-      "title": "Sennheiser Momentum 4 Wireless drop to $199.95 ($100 off)",
-      "url": "https://www.soundguys.com/sennheiser-momentum-4-deal-166146/",
-      "publishedAt": "2026-11-12T16:28:05.000Z",
-      "author": "Matt Horne",
-      "description": "The Sennheiser Momentum 4 Wireless headphones are 33% off on Amazon, with adaptive ANC, aptX Adaptive, and up to 60 hours of battery.",
-      "image": "https://www.soundguys.com/wp-content/uploads/2022/08/sennheiser-momentum-4-wireless-stand.jpg",
-      "category": "耳機",
-      "articleType": "其他"
-    },
-    {
-      "source": "TechRadar",
-      "title": "The 12 best gifts for music lovers: headphones, earbuds, stocking fillers and more",
-      "url": "https://www.techradar.com/audio/headphones/12-top-gift-ideas-for-the-music-lover-in-your-life-hand-picked-by-an-audio-expert-earbuds-starting-at-just-usd19-gbp19",
-      "publishedAt": "2026-11-12T16:00:00.000Z",
-      "author": "Becky Scarrott",
-      "description": "Know a music-lover and looking for a Secret Santa gift — or a bigger 'main' present? Whether they're into wired audio or the newest of the new, here's my selection",
-      "image": "https://cdn.mos.cms.futurecdn.net/Whf3YPPHKus4VJ6UUp2oeL-2560-80.jpg",
-      "category": "耳機",
-      "articleType": "其他"
-    },
-    {
-      "source": "BGR",
-      "title": "7 Of The Best Home Speakers With HDMI eARC Support - BGR",
-      "url": "https://www.bgr.com/2309291/best-home-speakers-with-hdmi-earc/",
-      "publishedAt": "2026-11-12T15:02:00.000Z",
-      "author": "Phaedra Corrente",
-      "description": "Optimizing your home audio setup means next-level immersion in gaming, sporting events, and cinema. These speakers offer HDMI eARC for lossless formats.",
-      "image": "https://www.bgr.com/img/gallery/7-of-the-best-home-speakers-with-hdmi-earc-support/l-intro-1793983877.jpg",
-      "category": "喇叭",
-      "articleType": "其他"
-    },
-    {
-      "source": "SoundGuys",
-      "title": "The Soundcore Q31i falls to a record low of $64.99 on Amazon",
-      "url": "https://www.soundguys.com/soundcore-q31i-headphones-deal-amazon-166143/",
-      "publishedAt": "2026-11-12T14:52:07.000Z",
-      "author": "Matt Horne",
-      "description": "The Soundcore Q31i noise canceling headphones fall to a record low of $64.99 on Amazon, with LDAC support and up to 80 hours of battery life.",
-      "image": "https://www.soundguys.com/wp-content/uploads/2026/09/Anker-Soundcore-Q31i-Press-Image.jpg",
-      "category": "耳機",
       "articleType": "其他"
     }
   ]
