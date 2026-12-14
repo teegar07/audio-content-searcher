@@ -1,8 +1,85 @@
 {
-  "generatedAt": "2026-12-13T09:58:59.040Z",
+  "generatedAt": "2026-12-14T00:47:27.889Z",
   "days": 30,
-  "count": 645,
+  "count": 626,
   "articles": [
+    {
+      "source": "Engadget",
+      "title": "5 Android Auto apps for listening to music and podcasts - Engadget",
+      "url": "https://www.engadget.com/2338822/android-auto-apps-listening-music-podcasts/",
+      "publishedAt": "2026-12-13T20:45:00.000Z",
+      "author": "Gabriela Vătu",
+      "description": "If you stream music or podcasts, you've probably heard of Spotify, Audible and YouTube Music, but have you tried Pocket Casts or Smart AudioBook Player?",
+      "image": "https://www.engadget.com/img/gallery/5-android-auto-apps-for-listening-to-music-and-podcasts/l-intro-1796414742.jpg",
+      "category": "其他音訊",
+      "articleType": "其他"
+    },
+    {
+      "source": "Engadget",
+      "title": "How far can Bluetooth actually reach? The real answer might surprise you - Engadget",
+      "url": "https://www.engadget.com/2338820/how-far-can-bluetooth-reach/",
+      "publishedAt": "2026-12-13T20:30:00.000Z",
+      "author": "Thomas Godwin",
+      "description": "Bluetooth in most regular, consumer products have a range of about 33 feet, but stronger types in optimal conditions can reach a little more than a kilometer.",
+      "image": "https://www.engadget.com/img/gallery/how-far-can-bluetooth-actually-reach-the-real-answer-might-surprise-you/l-intro-1796416416.jpg",
+      "category": "其他音訊",
+      "articleType": "其他"
+    },
+    {
+      "source": "The Verge",
+      "title": "Justice made more music for GTA VI than the rest of their albums combined",
+      "url": "https://www.theverge.com/entertainment/1055558/justice-gta-vi-bbc-interview",
+      "publishedAt": "2026-12-13T19:43:13.000Z",
+      "author": "Terrence O'Brien",
+      "description": "French duo Justice talked to the BBC about recording the score for GTA.",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Justice-X-Grand-Theft-Auto-6-art.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C82.450426680958&w=1200",
+      "category": "其他音訊",
+      "articleType": "其他"
+    },
+    {
+      "source": "BGR",
+      "title": "5 Reasons Why Your Smartwatch's Speaker Audio Quality Is Bad - BGR",
+      "url": "https://www.bgr.com/2338046/reasons-smartwatch-speaker-audio-quality-bad/",
+      "publishedAt": "2026-12-13T18:47:00.000Z",
+      "author": "José Adorno",
+      "description": "Smartwatch speaker sounding bad? Trapped water, tiny speaker size, wrist placement, cases, and auto volume settings can all hurt audio quality.",
+      "image": "https://www.bgr.com/img/gallery/5-reasons-why-your-smartwatchs-speaker-audio-quality-is-bad/l-intro-1796662119.jpg",
+      "category": "喇叭",
+      "articleType": "其他"
+    },
+    {
+      "source": "TechRadar",
+      "title": "Japanese hi-fi great TEAC has two new turntables with a 'knife-edge' tonearm — you just choose if you want direct drive or belt-driven",
+      "url": "https://www.techradar.com/audio/turntables/japanese-hi-fi-great-teac-has-two-new-turntables-with-a-knife-edge-tonearm-you-just-choose-if-you-want-direct-drive-or-belt-driven",
+      "publishedAt": "2026-12-13T18:00:00.000Z",
+      "author": "Carrie Marshall",
+      "description": "TEAC's tonearm is at the cutting edge of turntable tech",
+      "image": "https://cdn.mos.cms.futurecdn.net/Avk2mY7J9gm8ew3GNXri8W-2048-80.jpg",
+      "category": "黑膠／唱盤",
+      "articleType": "其他"
+    },
+    {
+      "source": "TechRadar",
+      "title": "I reviewed Samsung’s Music Studio 7 Dolby Atmos speaker, and I was blown away with its broad soundstage and immersive spatial audio — but its flexible connectivity is what takes it to the next level",
+      "url": "https://www.techradar.com/audio/wireless-bluetooth-speakers/samsung-music-studio-7-review",
+      "publishedAt": "2026-12-13T16:00:00.000Z",
+      "author": "",
+      "description": "The Music Studio 7 is Samsung’s most uncompromising wireless speaker yet — and we can’t get enough of them. Literally.",
+      "image": "https://cdn.mos.cms.futurecdn.net/qQGVGM6PLJtDfz8zvxDbnf-2560-80.jpg",
+      "category": "喇叭",
+      "articleType": "評測"
+    },
+    {
+      "source": "TechRadar",
+      "title": "‘We see the growth of smart glasses as a positive development’: Nuance Audio’s global head on the upsides of the smart glasses boom",
+      "url": "https://www.techradar.com/computing/virtual-reality-augmented-reality/we-see-the-growth-of-smart-glasses-as-a-positive-development-smart-glasses-maker-nuance-audios-global-head-on-how-innovation-in-the-space-is-a-good-thing-when-it-is-used-responsibly",
+      "publishedAt": "2026-12-13T15:00:00.000Z",
+      "author": "Matt Evans",
+      "description": "How innovation in the smart glasses space is a good thing — ‘when it is used responsibly’",
+      "image": "https://cdn.mos.cms.futurecdn.net/svoRqhfRas2odhQQtXobSi-2032-80.jpg",
+      "category": "其他音訊",
+      "articleType": "其他"
+    },
     {
       "source": "What Hi-Fi?",
       "title": "Forget TVs, soundbars and projectors – this is the home cinema product category that deserves more love in 2027",
@@ -23,28 +100,6 @@
       "description": "Swimming headphones like the Shokz OpenSwim Pro pair bone conduction with onboard MP3 storage, since IP68 earbuds and Bluetooth fall short underwater.",
       "image": "https://www.bgr.com/img/gallery/this-is-what-actually-makes-swimming-headphones-special/l-intro-1796836816.jpg",
       "category": "耳機",
-      "articleType": "其他"
-    },
-    {
-      "source": "Engadget",
-      "title": "Nothing Headphone 1 Pro vs. Apple AirPods Max 2: How do they compare? - Engadget",
-      "url": "https://www.engadget.com/2338692/nothing-headphone-1-pro-vs-apple-airpods-max-comparison/",
-      "publishedAt": "2026-12-12T22:15:00.000Z",
-      "author": "Luke James",
-      "description": "Nothing put three drivers in each ear cup, while Apple pairs one driver with its H2 chip.",
-      "image": "https://www.engadget.com/img/gallery/nothing-headphone-1-pro-vs-apple-airpods-max-2-how-do-they-compare/l-intro-1796422589.jpg",
-      "category": "耳機",
-      "articleType": "其他"
-    },
-    {
-      "source": "Engadget",
-      "title": "3 smart home speaker alternatives if Amazon isn't your cup of tea - Engadget",
-      "url": "https://www.engadget.com/2338042/amazon-smart-home-speaker-alternatives/",
-      "publishedAt": "2026-12-12T19:45:00.000Z",
-      "author": "Calvin Wankhede",
-      "description": "If you want to break away from Amazon, you might be happier with some of the smart speakers from other brands.",
-      "image": "https://www.engadget.com/img/gallery/3-smart-home-speaker-alternatives-if-amazon-isnt-your-cup-of-tea/l-intro-1796661903.jpg",
-      "category": "喇叭",
       "articleType": "其他"
     },
     {
@@ -431,17 +486,6 @@
       "image": "https://www.bgr.com/img/gallery/breggz-zohn-2-review-ive-never-heard-wireless-earbuds-like-these/l-intro-1796943164.jpg",
       "category": "耳機",
       "articleType": "評測"
-    },
-    {
-      "source": "The Verge",
-      "title": "Google’s new Gemini transcription models are built right into the app",
-      "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
-      "publishedAt": "2026-12-10T19:29:32.000Z",
-      "author": "Jay Peters",
-      "description": "They’re coming to YouTube for captions as well.",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/01/STK255_Google_Gemini_D.jpg?quality=90&strip=all&crop=0%2C9.9676601489831%2C100%2C80.064679702034&w=1200",
-      "category": "其他音訊",
-      "articleType": "新聞"
     },
     {
       "source": "What Hi-Fi?",
@@ -973,17 +1017,6 @@
     },
     {
       "source": "TechRadar",
-      "title": "Nothing unveils the Nothing Ear (Note), AI audio hardware that’s all business",
-      "url": "https://www.techradar.com/ai-platforms-assistants/nothing-unveils-nothing-ear-note",
-      "publishedAt": "2026-12-08T16:00:00.000Z",
-      "author": "Lance Ulanoff",
-      "description": "The Nothing Ear (Note) are high-powered Bluetooth earbuds that are also an AI audio-recording and transcription device, made for the prosumer business market.",
-      "image": "https://cdn.mos.cms.futurecdn.net/fUz3mWmqCDoThdhT3JFtii-1920-80.jpg",
-      "category": "耳機",
-      "articleType": "新聞"
-    },
-    {
-      "source": "TechRadar",
       "title": "Linn 343 Exakt Integrated active speaker system review: stunningly complete and convincing floorstanders",
       "url": "https://www.techradar.com/audio/speakers/linn-exact-integrated-active-speaker-review",
       "publishedAt": "2026-12-08T16:00:00.000Z",
@@ -992,6 +1025,17 @@
       "image": "https://cdn.mos.cms.futurecdn.net/ucnuZyjYZAe2dDna4Msmqd-2560-80.jpg",
       "category": "喇叭",
       "articleType": "評測"
+    },
+    {
+      "source": "TechRadar",
+      "title": "Nothing unveils the Nothing Ear (Note), AI audio hardware that’s all business",
+      "url": "https://www.techradar.com/ai-platforms-assistants/nothing-unveils-nothing-ear-note",
+      "publishedAt": "2026-12-08T16:00:00.000Z",
+      "author": "Lance Ulanoff",
+      "description": "The Nothing Ear (Note) are high-powered Bluetooth earbuds that are also an AI audio-recording and transcription device, made for the prosumer business market.",
+      "image": "https://cdn.mos.cms.futurecdn.net/fUz3mWmqCDoThdhT3JFtii-1920-80.jpg",
+      "category": "耳機",
+      "articleType": "新聞"
     },
     {
       "source": "SoundGuys",
@@ -1281,17 +1325,6 @@
     },
     {
       "source": "TechRadar",
-      "title": "'A small price to pay for open-back perfection': HEDD's superb new HEDDphone DX master the lows and gain five sweet stars",
-      "url": "https://www.techradar.com/audio/headphones/hedd-heddphone-dx-review",
-      "publishedAt": "2026-12-07T16:00:00.000Z",
-      "author": "",
-      "description": "The HEDDphone D1 headphones are a stunning pair of mid-budget over-ears, with a proprietary driver design that kills audiophile-grade options three times the price",
-      "image": "https://cdn.mos.cms.futurecdn.net/BbpZZgEp72o6Qxtp4j8tJ6-2327-80.jpg",
-      "category": "耳機",
-      "articleType": "評測"
-    },
-    {
-      "source": "TechRadar",
       "title": "Want to get into vinyl? Win a Majority turntable-speaker combo",
       "url": "https://www.techradar.com/audio/looking-to-get-into-vinyl-heres-your-chance-to-win-a-ready-to-play-turntable-and-speaker-starter-kit-from-majority",
       "publishedAt": "2026-12-07T16:00:00.000Z",
@@ -1300,6 +1333,17 @@
       "image": "https://cdn.mos.cms.futurecdn.net/LEuCidYSyckxB5Ft7yB27a-1920-80.jpg",
       "category": "喇叭",
       "articleType": "其他"
+    },
+    {
+      "source": "TechRadar",
+      "title": "'A small price to pay for open-back perfection': HEDD's superb new HEDDphone DX master the lows and gain five sweet stars",
+      "url": "https://www.techradar.com/audio/headphones/hedd-heddphone-dx-review",
+      "publishedAt": "2026-12-07T16:00:00.000Z",
+      "author": "",
+      "description": "The HEDDphone D1 headphones are a stunning pair of mid-budget over-ears, with a proprietary driver design that kills audiophile-grade options three times the price",
+      "image": "https://cdn.mos.cms.futurecdn.net/BbpZZgEp72o6Qxtp4j8tJ6-2327-80.jpg",
+      "category": "耳機",
+      "articleType": "評測"
     },
     {
       "source": "SoundGuys",
@@ -3740,17 +3784,6 @@
       "author": "Becky Scarrott",
       "description": "Sennheiser, JBL, Sony, Edifier and more",
       "image": "https://cdn.mos.cms.futurecdn.net/cfH6WyNK7wUEDQaDRgjpoc-2560-80.jpg",
-      "category": "耳機",
-      "articleType": "其他"
-    },
-    {
-      "source": "TechRadar",
-      "title": "Amazon’s sold-out Sony XM6 headphones deal has returned – here’s how you can still score that record-low price this Black Friday",
-      "url": "https://www.techradar.com/audio/wireless-headphones/amazons-sold-out-sony-xm6-headphones-deal-has-returned-heres-how-you-can-still-score-that-record-low-price-this-black-friday",
-      "publishedAt": "2026-11-27T05:23:06.000Z",
-      "author": "Max Langridge",
-      "description": "A handy Sony promo code brings our favourite headphones back down to their all-time low price",
-      "image": "https://cdn.mos.cms.futurecdn.net/ufErz9w3x8A9mHPLEGDuUb-1920-80.jpg",
       "category": "耳機",
       "articleType": "其他"
     },
@@ -6854,248 +6887,6 @@
       "description": "I love my commuting bubble",
       "image": "https://cdn.mos.cms.futurecdn.net/zDG7F7MVayYKKperaf3DhM-1920-80.jpg",
       "category": "耳機",
-      "articleType": "其他"
-    },
-    {
-      "source": "Tom's Guide",
-      "title": "3 best new to Netflix movies you should stream this weekend — including a new mystery thriller set in Music City that stars an Oscar winner (Nov. 13–15)",
-      "url": "https://www.tomsguide.com/entertainment/netflix/3-best-new-to-netflix-movies-you-should-stream-this-weekend-including-a-new-mystery-thriller-set-in-music-city-that-stars-an-oscar-winner-nov-13-15",
-      "publishedAt": "2026-11-13T21:30:00.000Z",
-      "author": "Christina Izzo",
-      "description": "These three Netflix flicks are worth adding to your watchlist",
-      "image": "https://cdn.mos.cms.futurecdn.net/aWwcYV3RyPwzDwep2mhEX4-2000-80.jpg",
-      "category": "其他音訊",
-      "articleType": "其他"
-    },
-    {
-      "source": "BGR",
-      "title": "Your Google Nest Speakers Quietly Updated Overnight - Here's What Changed - BGR",
-      "url": "https://www.bgr.com/2316408/google-nest-changed-speaker-sounds-overnight/",
-      "publishedAt": "2026-11-13T20:32:00.000Z",
-      "author": "Nichols deCourville",
-      "description": "Google Nest users are reporting a surprising update has dropped for their speaker, which seems to have activated some long-missing sounds.",
-      "image": "https://www.bgr.com/img/gallery/your-google-nest-speakers-quietly-updated-overnight-heres-what-changed/l-intro-1794597726.jpg",
-      "category": "喇叭",
-      "articleType": "其他"
-    },
-    {
-      "source": "BGR",
-      "title": "Amazon Echo Dot (6th Gen) Review: Better Audio, Twice The Price - BGR",
-      "url": "https://www.bgr.com/2316466/amazon-echo-dot-6th-gen-review/",
-      "publishedAt": "2026-11-13T19:55:35.000Z",
-      "author": "Christian de Looper",
-      "description": "Amazon's 2026 Echo Dot justifies a substantial price hike by doubling as a smart home hub and improving the audio quality, but is that enough?",
-      "image": "https://www.bgr.com/img/gallery/amazon-echo-dot-6th-gen-review-better-audio-twice-the-price/l-intro-1794599523.jpg",
-      "category": "其他音訊",
-      "articleType": "評測"
-    },
-    {
-      "source": "Tom's Guide",
-      "title": "7 best Bose deals to shop before Black Friday: Save up to 43% on Bose QuietComfort Ultra headphones, SoundLink Flex and more",
-      "url": "https://www.tomsguide.com/audio/7-best-bose-deals-to-shop-before-black-friday-save-up-to-43-percent-on-bose-quietcomfort-ultra-headphones-soundlink-flex-speaker-and-more",
-      "publishedAt": "2026-11-13T18:02:57.000Z",
-      "author": "Olivia Halevy",
-      "description": "Amazon is knocking up to 43% off Bose speakers and headphones ahead of Black Friday. Check out my favorite picks from the sale.",
-      "image": "https://cdn.mos.cms.futurecdn.net/NGCoZbnKv2HSugCLzuWB4d-2560-80.jpg",
-      "category": "耳機",
-      "articleType": "其他"
-    },
-    {
-      "source": "SoundGuys",
-      "title": "Save 38% on the CMF Headphone Pro, now at a record-low $49",
-      "url": "https://www.soundguys.com/cmf-headphone-pro-deal-black-friday-166221/",
-      "publishedAt": "2026-11-13T17:58:25.000Z",
-      "author": "Matt Horne",
-      "description": "The CMF Headphone Pro drops to a record-low $49 on Amazon, with hybrid ANC, LDAC, an Energy Slider, and up to 100 hours of battery.",
-      "image": "https://www.soundguys.com/wp-content/uploads/2025/10/cmf-headphone-pro-hero-scaled.jpg",
-      "category": "耳機",
-      "articleType": "其他"
-    },
-    {
-      "source": "SoundGuys",
-      "title": "Bose SoundLink Flex (2nd Gen) drops below $90 for the first time",
-      "url": "https://www.soundguys.com/bose-soundlink-flex-2nd-gen-deal-166218/",
-      "publishedAt": "2026-11-13T17:31:30.000Z",
-      "author": "Matt Horne",
-      "description": "Save $60 on the Bose SoundLink Flex (2nd Gen) at Amazon. The IP67 Bluetooth speaker drops to a new all-time low of $89 in Blue Dusk.",
-      "image": "https://www.soundguys.com/wp-content/uploads/2024/10/Bose-SoundLink-2nd-Gen_9-scaled.jpeg",
-      "category": "喇叭",
-      "articleType": "其他"
-    },
-    {
-      "source": "SoundGuys",
-      "title": "Save $90 on the Nothing Headphone (a), back at its lowest price",
-      "url": "https://www.soundguys.com/nothing-headphone-a-deal-amazon-166214/",
-      "publishedAt": "2026-11-13T17:14:42.000Z",
-      "author": "Matt Horne",
-      "description": "The Nothing Headphone (a) is 45% off on Amazon, matching its all-time low. Get adaptive ANC, LDAC, and up to 135 hours of battery.",
-      "image": "https://www.soundguys.com/wp-content/uploads/2026/03/Nothing-Headphone-a-5-scaled.jpeg",
-      "category": "耳機",
-      "articleType": "其他"
-    },
-    {
-      "source": "TechRadar",
-      "title": "Walmart's early Black Friday deals are here — I've found the 10 best offers on appliances, TVs, laptops, headphones, appliances, and more",
-      "url": "https://www.techradar.com/seasonal-sales/walmarts-early-black-friday-deals-are-here-ive-found-the-10-best-offers-on-appliances-tvs-laptops-headphones-appliances-and-more",
-      "publishedAt": "2026-11-13T16:35:44.000Z",
-      "author": "James Pickard",
-      "description": "Plus, up to 50% off toys, Christmas decor, and gift ideas.",
-      "image": "https://cdn.mos.cms.futurecdn.net/ThcT7JXM4nmphwiVgut4wN-2560-80.jpg",
-      "category": "耳機",
-      "articleType": "其他"
-    },
-    {
-      "source": "BGR",
-      "title": "I Tested AirPods' Live Translation In Japan – Here's How It Actually Worked - BGR",
-      "url": "https://www.bgr.com/2310629/apple-airpods-live-translation-test-japan/",
-      "publishedAt": "2026-11-13T16:17:00.000Z",
-      "author": "Connor Jewiss",
-      "description": "Apple's Live Translation isn't perfect or instant, like in sci-fi. But it worked in the real world, and without embarrassing mistakes.",
-      "image": "https://www.bgr.com/img/gallery/i-tested-airpods-live-translation-in-japan-heres-how-it-actually-worked/l-intro-1793997428.jpg",
-      "category": "耳機",
-      "articleType": "評測"
-    },
-    {
-      "source": "SoundGuys",
-      "title": "Early Black Friday deal cuts Nothing Ear (3a) to new low",
-      "url": "https://www.soundguys.com/nothing-ear-3a-deal-black-friday-166211/",
-      "publishedAt": "2026-11-13T15:46:40.000Z",
-      "author": "Matt Horne",
-      "description": "Nothing Ear (3a) drops to an all-time low of $69 on Amazon, bringing ANC, LDAC, and multipoint to a budget price.",
-      "image": "https://www.soundguys.com/wp-content/uploads/2026/07/Nothing_Jumpluff_ElevatedProductStills_Shot_03_16x9-scaled.jpg",
-      "category": "DAC／擴大機",
-      "articleType": "其他"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "£38k home cinema systems, Rockaoke and meeting more than a few hi-fi legends: our team reveal their fondest What Hi-Fi? moments",
-      "url": "https://www.whathifi.com/av/gbp38k-home-cinema-systems-rockaoke-and-meeting-more-than-a-few-hi-fi-legends-our-team-reveal-their-fondest-what-hi-fi-moments",
-      "publishedAt": "2026-11-13T15:35:28.000Z",
-      "author": "Alastair Stevenson",
-      "description": "A trip down Hi-Fi and AV memory lane, potholes and all, with the What Hi-Fi? team",
-      "image": "https://cdn.mos.cms.futurecdn.net/FVeZ9fuZMPR6Fv5cAZa8gK-1488-80.jpg",
-      "category": "其他音訊",
-      "articleType": "其他"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "The best deals on Product of the Year AV receivers, Award-winning projectors and five-star turntables, handpicked by our experts",
-      "url": "https://www.whathifi.com/av/the-best-deals-on-product-of-the-year-av-receivers-award-winning-projectors-and-five-star-turntables-handpicked-by-our-experts",
-      "publishedAt": "2026-11-13T15:31:18.000Z",
-      "author": "Daniel Furn",
-      "description": "The week of our latest Awards announcement has coincided with some rather good deals",
-      "image": "https://cdn.mos.cms.futurecdn.net/ePzHFwLso5J6YtHxMaDbXJ-1920-80.jpg",
-      "category": "黑膠／唱盤",
-      "articleType": "新聞"
-    },
-    {
-      "source": "SoundGuys",
-      "title": "Amazon slashes Nothing Headphone (1) by $130 to a record low",
-      "url": "https://www.soundguys.com/nothing-headphone-1-deal-amazon-166208/",
-      "publishedAt": "2026-11-13T14:46:23.000Z",
-      "author": "Matt Horne",
-      "description": "Nothing Headphone (1) hits a record-low $169 on Amazon, down from its $299 RRP with ANC, LDAC, and up to 80 hours battery.",
-      "image": "https://www.soundguys.com/wp-content/uploads/2025/06/Nothing-Headphone-1-halo.jpg",
-      "category": "耳機",
-      "articleType": "其他"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "19 multi-Award-winning products to seek out this Black Friday",
-      "url": "https://www.whathifi.com/seasonal-sales/19-multi-award-winning-products-to-seek-out-this-black-friday",
-      "publishedAt": "2026-11-13T14:06:26.000Z",
-      "author": "Joe Svetlik",
-      "description": "Because brilliance + age = higher likelihood of a great deal",
-      "image": "https://cdn.mos.cms.futurecdn.net/fFqjVrF2PNCxkeCcQorm3Y-1920-80.jpg",
-      "category": "其他音訊",
-      "articleType": "其他"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "Klipsch promises stratospheric sound and sky-high comfort from its latest duo of high-end headphones",
-      "url": "https://www.whathifi.com/headphones/wired-headphones/klipsch-promises-stratospheric-sound-and-sky-high-comfort-from-its-latest-duo-of-high-end-wired-headphones",
-      "publishedAt": "2026-11-13T14:00:00.000Z",
-      "author": "Harry McKerrell",
-      "description": "Klipsch launches the celebratory Strato HP-2 and HP-3",
-      "image": "https://cdn.mos.cms.futurecdn.net/GAdJD24F3vqt9qWF59Lj2L-2560-80.jpg",
-      "category": "耳機",
-      "articleType": "新聞"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "Onkyo's premium headphone amplifier touts flagship performance in a desk-friendly package",
-      "url": "https://www.whathifi.com/hi-fi/headphone-amplifiers/onkyos-premium-headphone-amplifier-touts-flagship-performance-in-a-desk-friendly-package",
-      "publishedAt": "2026-11-13T14:00:00.000Z",
-      "author": "Harry McKerrell",
-      "description": "Onkyo unveils the HA-70",
-      "image": "https://cdn.mos.cms.futurecdn.net/d7tT4ve2Gu7ZpH65cj3xUQ-1920-80.jpg",
-      "category": "耳機",
-      "articleType": "新聞"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "We've tested dozens of gaming TVs and soundbars – these are the best for GTA 6",
-      "url": "https://www.whathifi.com/speakers/dont-start-gta-6-without-this-upgrade-to-your-set-up-the-best-gaming-tvs-and-immersive-soundbars-for-the-biggest-game-of-the-decade",
-      "publishedAt": "2026-11-13T12:57:18.000Z",
-      "author": "Daniel Furn",
-      "description": "Travel to Vice City on the best home cinema tech out there",
-      "image": "https://cdn.mos.cms.futurecdn.net/GnhU5rZxd5j98F9BGm7zn8-1920-80.jpg",
-      "category": "Soundbar",
-      "articleType": "評測"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "Pro-Ject's Heinz Lichtenegger wins What Hi-Fi?'s Outstanding Contribution Award for 2026",
-      "url": "https://www.whathifi.com/hi-fi/pro-jects-heinz-lichtenegger-wins-what-hi-fi-s-outstanding-contribution-award-for-2026",
-      "publishedAt": "2026-11-13T12:29:03.000Z",
-      "author": "Ketan Bharadia",
-      "description": "Pro-Ject's founder is recognised for his impact on the world of record players and hi-fi in general",
-      "image": "https://cdn.mos.cms.futurecdn.net/KZ6cURoaCWmTwUeDkbvYCG-2560-80.jpg",
-      "category": "其他音訊",
-      "articleType": "其他"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "I've tested this year's top UST projectors – and it's good and bad news for cinephiles",
-      "url": "https://www.whathifi.com/tv-home-cinema/projectors/ive-tested-this-years-top-ust-projectors-and-its-good-and-bad-news-for-cinephiles",
-      "publishedAt": "2026-11-13T12:25:57.000Z",
-      "author": "Alastair Stevenson",
-      "description": "Plenty of improvements, but a few old niggling issues persist",
-      "image": "https://cdn.mos.cms.futurecdn.net/tx4CHx2iPq8FjARqHLsW65-1920-80.jpg",
-      "category": "其他音訊",
-      "articleType": "評測"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "This detachable soundbar system has a unique design – but can it beat our Award winner?",
-      "url": "https://www.whathifi.com/tv-home-cinema/soundbars/jbl-bar-1300mk2-soundbar",
-      "publishedAt": "2026-11-13T11:16:10.000Z",
-      "author": "",
-      "description": "Versatile and cinematic, there’s a lot to like about JBL’s premium soundbar system.",
-      "image": "https://cdn.mos.cms.futurecdn.net/Am4RyvKhVTcMqvhZ6FuANd-1920-80.jpg",
-      "category": "Soundbar",
-      "articleType": "其他"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "Innovation 2026",
-      "url": "https://www.whathifi.com/tv-home-cinema/soundbars/innovation-2026",
-      "publishedAt": "2026-11-13T10:14:28.000Z",
-      "author": "Alastair Stevenson",
-      "description": "What Hi-Fi? Awards 2026",
-      "image": "https://cdn.mos.cms.futurecdn.net/6KxLL2NoV7VVoW58AD485F-290-80.png",
-      "category": "Soundbar",
-      "articleType": "其他"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "We induct our reference ATC SCM50 speakers into the What Hi-Fi? Hall of Fame 2026 for their years of service",
-      "url": "https://www.whathifi.com/speakers/hi-fi-speakers/we-induct-our-reference-atc-scm50-speakers-into-the-what-hi-fi-hall-of-fame-2026-for-their-years-of-service",
-      "publishedAt": "2026-11-13T10:00:00.000Z",
-      "author": "Kashfia Kabir",
-      "description": "Partnered with hundreds of products as part of our reference set-up, these speakers have proved themselves time and again",
-      "image": "https://cdn.mos.cms.futurecdn.net/cWgzFBFa4PirZGiDkQKybF-2560-80.jpg",
-      "category": "喇叭",
       "articleType": "其他"
     }
   ]
