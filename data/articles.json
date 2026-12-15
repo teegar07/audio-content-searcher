@@ -1,8 +1,19 @@
 {
-  "generatedAt": "2026-12-15T13:47:21.411Z",
+  "generatedAt": "2026-12-15T14:38:18.197Z",
   "days": 30,
   "count": 643,
   "articles": [
+    {
+      "source": "The Verge",
+      "title": "Spotify announces a new Audiobooks Plus plan with an extra 30 hours of listening",
+      "url": "https://www.theverge.com/tech/1056252/spotify-premium-subscription-audiobooks-plus-30-hours-extra-listening",
+      "publishedAt": "2026-12-15T14:18:38.000Z",
+      "author": "Andrew Liszewski",
+      "description": "Spotify is giving audiobook fans new ways to listen for longer.",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/spotify.jpg?quality=90&strip=all&crop=0,10.715127532981,100,78.569744934037",
+      "category": "其他音訊",
+      "articleType": "新聞"
+    },
     {
       "source": "TechRadar",
       "title": "Apple Music Selfie Sing is the work tool I wish I'd had as a musical theater performer — and even for novices, it's a nice break from Siri Recap and Live Rewind",
@@ -133,17 +144,6 @@
       "description": "Snag Samsung's luxury brand for less",
       "image": "https://cdn.mos.cms.futurecdn.net/jU6oobp2HDabBzzfVMX96e-1208-80.png",
       "category": "DAC／擴大機",
-      "articleType": "其他"
-    },
-    {
-      "source": "The Verge",
-      "title": "The sweat-resistant Beats 360 headphones are back to their best price",
-      "url": "https://www.theverge.com/gadgets/1055700/beats-360-apple-watch-se-amazon-deal-sale",
-      "publishedAt": "2026-12-14T18:17:55.000Z",
-      "author": "Sheena Vasani",
-      "description": "The Fire TV Stick 4K is also just $25.",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Beats360deals.png?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-      "category": "耳機",
       "articleType": "其他"
     },
     {
@@ -1292,17 +1292,6 @@
     },
     {
       "source": "TechRadar",
-      "title": "Nothing unveils the Nothing Ear (Note), AI audio hardware that’s all business",
-      "url": "https://www.techradar.com/ai-platforms-assistants/nothing-unveils-nothing-ear-note",
-      "publishedAt": "2026-12-08T16:00:00.000Z",
-      "author": "Lance Ulanoff",
-      "description": "The Nothing Ear (Note) are high-powered Bluetooth earbuds that are also an AI audio-recording and transcription device, made for the prosumer business market.",
-      "image": "https://cdn.mos.cms.futurecdn.net/fUz3mWmqCDoThdhT3JFtii-1920-80.jpg",
-      "category": "耳機",
-      "articleType": "新聞"
-    },
-    {
-      "source": "TechRadar",
       "title": "Linn 343 Exakt Integrated active speaker system review: stunningly complete and convincing floorstanders",
       "url": "https://www.techradar.com/audio/speakers/linn-exact-integrated-active-speaker-review",
       "publishedAt": "2026-12-08T16:00:00.000Z",
@@ -1311,6 +1300,17 @@
       "image": "https://cdn.mos.cms.futurecdn.net/ucnuZyjYZAe2dDna4Msmqd-2560-80.jpg",
       "category": "喇叭",
       "articleType": "評測"
+    },
+    {
+      "source": "TechRadar",
+      "title": "Nothing unveils the Nothing Ear (Note), AI audio hardware that’s all business",
+      "url": "https://www.techradar.com/ai-platforms-assistants/nothing-unveils-nothing-ear-note",
+      "publishedAt": "2026-12-08T16:00:00.000Z",
+      "author": "Lance Ulanoff",
+      "description": "The Nothing Ear (Note) are high-powered Bluetooth earbuds that are also an AI audio-recording and transcription device, made for the prosumer business market.",
+      "image": "https://cdn.mos.cms.futurecdn.net/fUz3mWmqCDoThdhT3JFtii-1920-80.jpg",
+      "category": "耳機",
+      "articleType": "新聞"
     },
     {
       "source": "SoundGuys",
@@ -1600,17 +1600,6 @@
     },
     {
       "source": "TechRadar",
-      "title": "'A small price to pay for open-back perfection': HEDD's superb new HEDDphone DX master the lows and gain five sweet stars",
-      "url": "https://www.techradar.com/audio/headphones/hedd-heddphone-dx-review",
-      "publishedAt": "2026-12-07T16:00:00.000Z",
-      "author": "",
-      "description": "The HEDDphone D1 headphones are a stunning pair of mid-budget over-ears, with a proprietary driver design that kills audiophile-grade options three times the price",
-      "image": "https://cdn.mos.cms.futurecdn.net/BbpZZgEp72o6Qxtp4j8tJ6-2327-80.jpg",
-      "category": "耳機",
-      "articleType": "評測"
-    },
-    {
-      "source": "TechRadar",
       "title": "Want to get into vinyl? Win a Majority turntable-speaker combo",
       "url": "https://www.techradar.com/audio/looking-to-get-into-vinyl-heres-your-chance-to-win-a-ready-to-play-turntable-and-speaker-starter-kit-from-majority",
       "publishedAt": "2026-12-07T16:00:00.000Z",
@@ -1619,6 +1608,17 @@
       "image": "https://cdn.mos.cms.futurecdn.net/LEuCidYSyckxB5Ft7yB27a-1920-80.jpg",
       "category": "喇叭",
       "articleType": "其他"
+    },
+    {
+      "source": "TechRadar",
+      "title": "'A small price to pay for open-back perfection': HEDD's superb new HEDDphone DX master the lows and gain five sweet stars",
+      "url": "https://www.techradar.com/audio/headphones/hedd-heddphone-dx-review",
+      "publishedAt": "2026-12-07T16:00:00.000Z",
+      "author": "",
+      "description": "The HEDDphone D1 headphones are a stunning pair of mid-budget over-ears, with a proprietary driver design that kills audiophile-grade options three times the price",
+      "image": "https://cdn.mos.cms.futurecdn.net/BbpZZgEp72o6Qxtp4j8tJ6-2327-80.jpg",
+      "category": "耳機",
+      "articleType": "評測"
     },
     {
       "source": "SoundGuys",
