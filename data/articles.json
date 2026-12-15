@@ -1,8 +1,85 @@
 {
-  "generatedAt": "2026-12-15T00:50:34.202Z",
+  "generatedAt": "2026-12-15T13:47:21.411Z",
   "days": 30,
-  "count": 640,
+  "count": 643,
   "articles": [
+    {
+      "source": "TechRadar",
+      "title": "Apple Music Selfie Sing is the work tool I wish I'd had as a musical theater performer — and even for novices, it's a nice break from Siri Recap and Live Rewind",
+      "url": "https://www.techradar.com/audio/apple-music/forget-siri-recap-and-live-rewind-get-ready-to-laugh-like-its-2004-and-you-just-tried-skype-with-selfie-sing-on-apple-music-in-ios-27-3",
+      "publishedAt": "2026-12-15T11:45:38.000Z",
+      "author": "Becky Scarrott",
+      "description": "Worried our tech seems hellbent on constant vocal surveillance? Teach it a lesson: sing out, Louise!",
+      "image": "https://cdn.mos.cms.futurecdn.net/SYvg3PA89RRdZyyQcsQukk-2000-80.jpg",
+      "category": "其他音訊",
+      "articleType": "其他"
+    },
+    {
+      "source": "TechRadar",
+      "title": "The Division Echoes of Central Park composer says he wanted the park to be ‘almost a character in the story’ and ‘to be felt musically’ — ‘The overgrowth is integrating with what has been left behind after societal collapse, and the music had to feel similarly entangled, as though nature and technology were becoming one’",
+      "url": "https://www.techradar.com/gaming/the-division-2-echoes-of-central-park-composer-explains-how-the-music-reflects-how-a-place-synonymous-with-lush-life-and-growth-has-become-an-organic-sepulcher",
+      "publishedAt": "2026-12-15T11:00:00.000Z",
+      "author": "Demi Williams",
+      "description": "The Division 2: Echoes of Central Park composer Cody Matthew Johnson has explained why he wanted the expansion's score to reflect life and death.",
+      "image": "https://cdn.mos.cms.futurecdn.net/F63TQg5Wt9fFUQdadKKF96-1920-80.jpg",
+      "category": "其他音訊",
+      "articleType": "其他"
+    },
+    {
+      "source": "SoundGuys",
+      "title": "I tried the Dubbing AI Voice Changing Earbuds, and my coworkers couldn't tell it was me",
+      "url": "https://www.soundguys.com/dubbing-ai-voice-changing-earbuds-review-167361/",
+      "publishedAt": "2026-12-15T10:00:07.000Z",
+      "author": "Adam Birney",
+      "description": "I tested the Dubbing AI Voice Changing Earbuds. Here's how convincing the live voice changer really is for calls and game chats.",
+      "image": "https://www.soundguys.com/wp-content/uploads/2026/12/Dubbing-AI-top-down-earbuds-only-scaled.jpg",
+      "category": "耳機",
+      "articleType": "評測"
+    },
+    {
+      "source": "What Hi-Fi?",
+      "title": "Extraordinary engineering and stunning sound: our 5 favourite 'Temptation' hi-fi products of the year",
+      "url": "https://www.whathifi.com/hi-fi/tempting-5-of-our-favourite-high-end-hi-fi-products-of-2026",
+      "publishedAt": "2026-12-15T10:00:00.000Z",
+      "author": "Ketan Bharadia",
+      "description": "The high-end products that stole our collective hearts this year",
+      "image": "https://cdn.mos.cms.futurecdn.net/8cdij8KFviJWoGx5g82bmS-1920-80.jpg",
+      "category": "其他音訊",
+      "articleType": "其他"
+    },
+    {
+      "source": "SoundGuys",
+      "title": "AirPods Pro 3 are $149 again, and after a year of using them, I'd buy them again",
+      "url": "https://www.soundguys.com/airpods-pro-3-are-149-again-and-after-a-year-of-using-them-id-buy-them-again-167549/",
+      "publishedAt": "2026-12-15T09:00:03.000Z",
+      "author": "Dave Carr",
+      "description": "The AirPods Pro 3 are back down to $149. After a year of commuting, traveling, and testing flagship earbuds, here's why I'd buy them again.",
+      "image": "https://www.soundguys.com/wp-content/uploads/2026/06/apple-custom-eq_airpods-pro-3_on-table.jpg",
+      "category": "耳機",
+      "articleType": "其他"
+    },
+    {
+      "source": "What Hi-Fi?",
+      "title": "From Raye and Hans Zimmer to Muse, we pick our favourite test tracks of 2026",
+      "url": "https://www.whathifi.com/streaming-entertainment/music-streaming/now-playing-end-of-year-special-our-expert-team-pick-their-favourite-test-tracks-of-2026",
+      "publishedAt": "2026-12-15T09:00:00.000Z",
+      "author": "Harry McKerrell",
+      "description": "2026 signs off in style",
+      "image": "https://cdn.mos.cms.futurecdn.net/26PGZefuMrv3MYkdAK6yGK-1920-80.jpg",
+      "category": "串流播放器",
+      "articleType": "其他"
+    },
+    {
+      "source": "Tom's Guide",
+      "title": "17 new Apple devices coming in 2027 — iPhone 20, Apple Glasses, AirPods with cameras and more",
+      "url": "https://www.tomsguide.com/phones/iphones/17-new-apple-devices-coming-in-2027-iphone-20-apple-glasses-apple-watch-shake-up-airpods-with-cameras-and-more",
+      "publishedAt": "2026-12-15T05:30:00.000Z",
+      "author": "Jeff Parsons",
+      "description": "Apple is planning a 'product frenzy' in 2027",
+      "image": "https://cdn.mos.cms.futurecdn.net/sTDBQSgzZKANHK3AZ4km5h-2000-80.jpg",
+      "category": "耳機",
+      "articleType": "其他"
+    },
     {
       "source": "SoundGuys",
       "title": "Campfire Audio brings back an old favorite with the Andromeda 5",
@@ -246,28 +323,6 @@
       "articleType": "其他"
     },
     {
-      "source": "Engadget",
-      "title": "5 Android Auto apps for listening to music and podcasts - Engadget",
-      "url": "https://www.engadget.com/2338822/android-auto-apps-listening-music-podcasts/",
-      "publishedAt": "2026-12-13T20:45:00.000Z",
-      "author": "Gabriela Vătu",
-      "description": "If you stream music or podcasts, you've probably heard of Spotify, Audible and YouTube Music, but have you tried Pocket Casts or Smart AudioBook Player?",
-      "image": "https://www.engadget.com/img/gallery/5-android-auto-apps-for-listening-to-music-and-podcasts/l-intro-1796414742.jpg",
-      "category": "其他音訊",
-      "articleType": "其他"
-    },
-    {
-      "source": "Engadget",
-      "title": "How far can Bluetooth actually reach? The real answer might surprise you - Engadget",
-      "url": "https://www.engadget.com/2338820/how-far-can-bluetooth-reach/",
-      "publishedAt": "2026-12-13T20:30:00.000Z",
-      "author": "Thomas Godwin",
-      "description": "Bluetooth in most regular, consumer products have a range of about 33 feet, but stronger types in optimal conditions can reach a little more than a kilometer.",
-      "image": "https://www.engadget.com/img/gallery/how-far-can-bluetooth-actually-reach-the-real-answer-might-surprise-you/l-intro-1796416416.jpg",
-      "category": "其他音訊",
-      "articleType": "其他"
-    },
-    {
       "source": "BGR",
       "title": "5 Reasons Why Your Smartwatch's Speaker Audio Quality Is Bad - BGR",
       "url": "https://www.bgr.com/2338046/reasons-smartwatch-speaker-audio-quality-bad/",
@@ -343,17 +398,6 @@
       "image": "https://cdn.mos.cms.futurecdn.net/CWRzZa6mvXhyjk9bCZfswA-2560-80.jpg",
       "category": "串流播放器",
       "articleType": "其他"
-    },
-    {
-      "source": "The Verge",
-      "title": "Teenage Engineering’s KO-Amp is almost a knockout",
-      "url": "https://www.theverge.com/tech/1054701/teenage-engineering-ko-amp-35-review",
-      "publishedAt": "2026-12-12T14:00:00.000Z",
-      "author": "Terrence O'Brien",
-      "description": "Teenage Engineering’s KO-Amp 35 is fun and quirky, but limited.",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSCF1479.jpg?quality=90&strip=all&crop=0%2C10.751163467132%2C100%2C78.497673065736&w=1200",
-      "category": "DAC／擴大機",
-      "articleType": "評測"
     },
     {
       "source": "TechRadar",
@@ -1248,17 +1292,6 @@
     },
     {
       "source": "TechRadar",
-      "title": "Linn 343 Exakt Integrated active speaker system review: stunningly complete and convincing floorstanders",
-      "url": "https://www.techradar.com/audio/speakers/linn-exact-integrated-active-speaker-review",
-      "publishedAt": "2026-12-08T16:00:00.000Z",
-      "author": "",
-      "description": "Linn has crammed all of its very many bespoke technologies into a remarkably compact pair of active loudspeakers with the aim of producing a system worthy of the description ‘reference’...",
-      "image": "https://cdn.mos.cms.futurecdn.net/ucnuZyjYZAe2dDna4Msmqd-2560-80.jpg",
-      "category": "喇叭",
-      "articleType": "評測"
-    },
-    {
-      "source": "TechRadar",
       "title": "Nothing unveils the Nothing Ear (Note), AI audio hardware that’s all business",
       "url": "https://www.techradar.com/ai-platforms-assistants/nothing-unveils-nothing-ear-note",
       "publishedAt": "2026-12-08T16:00:00.000Z",
@@ -1267,6 +1300,17 @@
       "image": "https://cdn.mos.cms.futurecdn.net/fUz3mWmqCDoThdhT3JFtii-1920-80.jpg",
       "category": "耳機",
       "articleType": "新聞"
+    },
+    {
+      "source": "TechRadar",
+      "title": "Linn 343 Exakt Integrated active speaker system review: stunningly complete and convincing floorstanders",
+      "url": "https://www.techradar.com/audio/speakers/linn-exact-integrated-active-speaker-review",
+      "publishedAt": "2026-12-08T16:00:00.000Z",
+      "author": "",
+      "description": "Linn has crammed all of its very many bespoke technologies into a remarkably compact pair of active loudspeakers with the aim of producing a system worthy of the description ‘reference’...",
+      "image": "https://cdn.mos.cms.futurecdn.net/ucnuZyjYZAe2dDna4Msmqd-2560-80.jpg",
+      "category": "喇叭",
+      "articleType": "評測"
     },
     {
       "source": "SoundGuys",
@@ -1556,17 +1600,6 @@
     },
     {
       "source": "TechRadar",
-      "title": "Want to get into vinyl? Win a Majority turntable-speaker combo",
-      "url": "https://www.techradar.com/audio/looking-to-get-into-vinyl-heres-your-chance-to-win-a-ready-to-play-turntable-and-speaker-starter-kit-from-majority",
-      "publishedAt": "2026-12-07T16:00:00.000Z",
-      "author": "Amelia Schwanke",
-      "description": "Be in with a chance of winning a Majority Auto Bluetooth turntable and D50X speakers.",
-      "image": "https://cdn.mos.cms.futurecdn.net/LEuCidYSyckxB5Ft7yB27a-1920-80.jpg",
-      "category": "喇叭",
-      "articleType": "其他"
-    },
-    {
-      "source": "TechRadar",
       "title": "'A small price to pay for open-back perfection': HEDD's superb new HEDDphone DX master the lows and gain five sweet stars",
       "url": "https://www.techradar.com/audio/headphones/hedd-heddphone-dx-review",
       "publishedAt": "2026-12-07T16:00:00.000Z",
@@ -1575,6 +1608,17 @@
       "image": "https://cdn.mos.cms.futurecdn.net/BbpZZgEp72o6Qxtp4j8tJ6-2327-80.jpg",
       "category": "耳機",
       "articleType": "評測"
+    },
+    {
+      "source": "TechRadar",
+      "title": "Want to get into vinyl? Win a Majority turntable-speaker combo",
+      "url": "https://www.techradar.com/audio/looking-to-get-into-vinyl-heres-your-chance-to-win-a-ready-to-play-turntable-and-speaker-starter-kit-from-majority",
+      "publishedAt": "2026-12-07T16:00:00.000Z",
+      "author": "Amelia Schwanke",
+      "description": "Be in with a chance of winning a Majority Auto Bluetooth turntable and D50X speakers.",
+      "image": "https://cdn.mos.cms.futurecdn.net/LEuCidYSyckxB5Ft7yB27a-1920-80.jpg",
+      "category": "喇叭",
+      "articleType": "其他"
     },
     {
       "source": "SoundGuys",
@@ -7029,17 +7073,6 @@
       "author": "Krishi Chowdhary",
       "description": "Wayne Rooney, Leigh Francis, and Chloe Burrows battle for the jungle crown",
       "image": "https://cdn.mos.cms.futurecdn.net/wW3sVBxVFun3TTDRBhE4jR-830-80.jpg",
-      "category": "串流播放器",
-      "articleType": "其他"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "How to watch Rugby League World Cup final 2026: live stream for FREE",
-      "url": "https://www.whathifi.com/streaming-entertainment/how-to-watch/rugby-league-world-cup-final-2026-live-stream-australia-vs-new-zealand-free",
-      "publishedAt": "2026-11-15T03:00:00.000Z",
-      "author": "Aatif Sulleyman",
-      "description": "How to watch Rugby League World Cup final 2026 live streams from anywhere. Australia vs New Zealand free coverage, TV channels and broadcast details.",
-      "image": "https://cdn.mos.cms.futurecdn.net/9JFwajTk8zqwpgiXYS2K7k-1920-80.jpg",
       "category": "串流播放器",
       "articleType": "其他"
     }
