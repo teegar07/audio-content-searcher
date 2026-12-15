@@ -1,8 +1,30 @@
 {
-  "generatedAt": "2026-12-15T15:22:21.865Z",
+  "generatedAt": "2026-12-15T16:01:04.306Z",
   "days": 30,
-  "count": 645,
+  "count": 647,
   "articles": [
+    {
+      "source": "SoundGuys",
+      "title": "Save $40 on the Shokz OpenFit Air 2, a lightweight pick for your workouts",
+      "url": "https://www.soundguys.com/shokz-openfit-air-2-amazon-deal-167604/",
+      "publishedAt": "2026-12-15T15:40:06.000Z",
+      "author": "Matt Horne",
+      "description": "Get 31% off the Shokz OpenFit Air 2 on Amazon. These open earbuds weigh 7.2g each and carry IP55 sweat and water resistance.",
+      "image": "https://www.soundguys.com/wp-content/uploads/2026/08/Shokz-OpenFit-Air-2_4.jpg",
+      "category": "耳機",
+      "articleType": "其他"
+    },
+    {
+      "source": "SoundGuys",
+      "title": "Get clearer dialogue and deeper bass with $150 off the TCL S60K soundbar",
+      "url": "https://www.soundguys.com/tcl-s60k-deal-167599/",
+      "publishedAt": "2026-12-15T15:21:44.000Z",
+      "author": "Matt Horne",
+      "description": "Upgrade your TV audio for $149.99. The TCL S60K 3.1-channel soundbar brings Dolby Atmos, DTS:X, and a wireless sub on Amazon.",
+      "image": "https://www.soundguys.com/wp-content/uploads/2026/12/TCL-S60K-Soundbar-Featured.jpg",
+      "category": "Soundbar",
+      "articleType": "其他"
+    },
     {
       "source": "SoundGuys",
       "title": "Nothing Headphone (a) drops to $109, matching its best price on Amazon",
@@ -1336,17 +1358,6 @@
     },
     {
       "source": "TechRadar",
-      "title": "Linn 343 Exakt Integrated active speaker system review: stunningly complete and convincing floorstanders",
-      "url": "https://www.techradar.com/audio/speakers/linn-exact-integrated-active-speaker-review",
-      "publishedAt": "2026-12-08T16:00:00.000Z",
-      "author": "",
-      "description": "Linn has crammed all of its very many bespoke technologies into a remarkably compact pair of active loudspeakers with the aim of producing a system worthy of the description ‘reference’...",
-      "image": "https://cdn.mos.cms.futurecdn.net/ucnuZyjYZAe2dDna4Msmqd-2560-80.jpg",
-      "category": "喇叭",
-      "articleType": "評測"
-    },
-    {
-      "source": "TechRadar",
       "title": "Nothing unveils the Nothing Ear (Note), AI audio hardware that’s all business",
       "url": "https://www.techradar.com/ai-platforms-assistants/nothing-unveils-nothing-ear-note",
       "publishedAt": "2026-12-08T16:00:00.000Z",
@@ -1355,6 +1366,17 @@
       "image": "https://cdn.mos.cms.futurecdn.net/fUz3mWmqCDoThdhT3JFtii-1920-80.jpg",
       "category": "耳機",
       "articleType": "新聞"
+    },
+    {
+      "source": "TechRadar",
+      "title": "Linn 343 Exakt Integrated active speaker system review: stunningly complete and convincing floorstanders",
+      "url": "https://www.techradar.com/audio/speakers/linn-exact-integrated-active-speaker-review",
+      "publishedAt": "2026-12-08T16:00:00.000Z",
+      "author": "",
+      "description": "Linn has crammed all of its very many bespoke technologies into a remarkably compact pair of active loudspeakers with the aim of producing a system worthy of the description ‘reference’...",
+      "image": "https://cdn.mos.cms.futurecdn.net/ucnuZyjYZAe2dDna4Msmqd-2560-80.jpg",
+      "category": "喇叭",
+      "articleType": "評測"
     },
     {
       "source": "SoundGuys",
@@ -1644,17 +1666,6 @@
     },
     {
       "source": "TechRadar",
-      "title": "Want to get into vinyl? Win a Majority turntable-speaker combo",
-      "url": "https://www.techradar.com/audio/looking-to-get-into-vinyl-heres-your-chance-to-win-a-ready-to-play-turntable-and-speaker-starter-kit-from-majority",
-      "publishedAt": "2026-12-07T16:00:00.000Z",
-      "author": "Amelia Schwanke",
-      "description": "Be in with a chance of winning a Majority Auto Bluetooth turntable and D50X speakers.",
-      "image": "https://cdn.mos.cms.futurecdn.net/LEuCidYSyckxB5Ft7yB27a-1920-80.jpg",
-      "category": "喇叭",
-      "articleType": "其他"
-    },
-    {
-      "source": "TechRadar",
       "title": "'A small price to pay for open-back perfection': HEDD's superb new HEDDphone DX master the lows and gain five sweet stars",
       "url": "https://www.techradar.com/audio/headphones/hedd-heddphone-dx-review",
       "publishedAt": "2026-12-07T16:00:00.000Z",
@@ -1663,6 +1674,17 @@
       "image": "https://cdn.mos.cms.futurecdn.net/BbpZZgEp72o6Qxtp4j8tJ6-2327-80.jpg",
       "category": "耳機",
       "articleType": "評測"
+    },
+    {
+      "source": "TechRadar",
+      "title": "Want to get into vinyl? Win a Majority turntable-speaker combo",
+      "url": "https://www.techradar.com/audio/looking-to-get-into-vinyl-heres-your-chance-to-win-a-ready-to-play-turntable-and-speaker-starter-kit-from-majority",
+      "publishedAt": "2026-12-07T16:00:00.000Z",
+      "author": "Amelia Schwanke",
+      "description": "Be in with a chance of winning a Majority Auto Bluetooth turntable and D50X speakers.",
+      "image": "https://cdn.mos.cms.futurecdn.net/LEuCidYSyckxB5Ft7yB27a-1920-80.jpg",
+      "category": "喇叭",
+      "articleType": "其他"
     },
     {
       "source": "SoundGuys",
