@@ -1,8 +1,19 @@
 {
-  "generatedAt": "2026-12-15T14:38:18.197Z",
+  "generatedAt": "2026-12-15T14:55:00.396Z",
   "days": 30,
-  "count": 643,
+  "count": 644,
   "articles": [
+    {
+      "source": "SoundGuys",
+      "title": "Save $50 on the Samsung Galaxy Buds 4, now at a new low",
+      "url": "https://www.soundguys.com/samsung-galaxy-buds-4-deal-amazon-167597/",
+      "publishedAt": "2026-12-15T14:37:44.000Z",
+      "author": "Matt Horne",
+      "description": "Samsung's Galaxy Buds 4 are 28% off on Amazon. These open-fit earbuds bring adaptive ANC, head gestures, and an IP54 rating.",
+      "image": "https://www.soundguys.com/wp-content/uploads/2026/03/Samsung-Galaxy-Buds4-18.jpg",
+      "category": "耳機",
+      "articleType": "其他"
+    },
     {
       "source": "The Verge",
       "title": "Spotify announces a new Audiobooks Plus plan with an extra 30 hours of listening",
