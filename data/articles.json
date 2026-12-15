@@ -1,8 +1,19 @@
 {
-  "generatedAt": "2026-12-15T16:01:04.306Z",
+  "generatedAt": "2026-12-15T16:31:31.102Z",
   "days": 30,
-  "count": 647,
+  "count": 646,
   "articles": [
+    {
+      "source": "SoundGuys",
+      "title": "Soundcore P31i translation earbuds drop under $35 on Amazon",
+      "url": "https://www.soundguys.com/soundcore-p31i-deal-167606/",
+      "publishedAt": "2026-12-15T16:23:29.000Z",
+      "author": "Matt Horne",
+      "description": "Save $27 on the Soundcore P31i on Amazon. These earbuds offer adaptive ANC, LDAC, AI translation, and up to 50 hours of playback.",
+      "image": "https://www.soundguys.com/wp-content/uploads/2026/07/Anker-Soundcore-P31i-Translation-Earbuds-Press-Image.jpg",
+      "category": "耳機",
+      "articleType": "其他"
+    },
     {
       "source": "SoundGuys",
       "title": "Save $40 on the Shokz OpenFit Air 2, a lightweight pick for your workouts",
@@ -177,17 +188,6 @@
       "description": "Instead of silicone tips for the AirPods Pro models, use foam options instead. They're often more comfortable and block out more noise too.",
       "image": "https://www.bgr.com/img/gallery/airpods-keep-falling-out-try-these-replacement-ear-tips/l-intro-1796681660.jpg",
       "category": "耳機",
-      "articleType": "其他"
-    },
-    {
-      "source": "Engadget",
-      "title": "Apple is delaying the Siri Recap and Live Rewind features for newer Apple Watch models - Engadget",
-      "url": "https://www.engadget.com/2345768/apple-is-delaing-siri-recap-and-live-rewind-audio-intelligence-apple-watch-features/",
-      "publishedAt": "2026-12-14T19:51:45.000Z",
-      "author": "Lawrence Bonk",
-      "description": "If you opt in, these features will eventually turn the Series 12 and Ultra 4 into always-listening devices.",
-      "image": "https://www.engadget.com/img/gallery/apple-is-delaying-the-siri-recap-and-live-rewind-features-for-newer-apple-watch-models/l-intro-1797277741.jpg",
-      "category": "其他音訊",
       "articleType": "其他"
     },
     {
@@ -2414,17 +2414,6 @@
     },
     {
       "source": "TechRadar",
-      "title": "My 5 favorite Spotify Wrapped 2026 features in this year's recap — from Time Machine to Sound Status",
-      "url": "https://www.techradar.com/audio/spotify/spotify-wrapped-2026-is-live-heres-how-to-find-it-and-my-5-favorite-new-features",
-      "publishedAt": "2026-12-02T13:00:00.000Z",
-      "author": "David Nield",
-      "description": "Spotify users, you now have the opportunity to look back on the year that was, and remember what you listened to.",
-      "image": "https://cdn.mos.cms.futurecdn.net/TdCLwWkepvudMpMuAnF8Jj-2560-80.jpg",
-      "category": "其他音訊",
-      "articleType": "其他"
-    },
-    {
-      "source": "TechRadar",
       "title": "Can't find your Spotify Wrapped 2026? These tried-and-tested fixes to help it to show up",
       "url": "https://www.techradar.com/audio/spotify/spotify-wrapped-2026-not-working-try-these-3-fixes-to-help-it-show-up",
       "publishedAt": "2026-12-02T13:00:00.000Z",
@@ -2433,6 +2422,17 @@
       "image": "https://cdn.mos.cms.futurecdn.net/z8roqBoyBfedvkhv4ZryzT-2000-80.jpg",
       "category": "其他音訊",
       "articleType": "評測"
+    },
+    {
+      "source": "TechRadar",
+      "title": "My 5 favorite Spotify Wrapped 2026 features in this year's recap — from Time Machine to Sound Status",
+      "url": "https://www.techradar.com/audio/spotify/spotify-wrapped-2026-is-live-heres-how-to-find-it-and-my-5-favorite-new-features",
+      "publishedAt": "2026-12-02T13:00:00.000Z",
+      "author": "David Nield",
+      "description": "Spotify users, you now have the opportunity to look back on the year that was, and remember what you listened to.",
+      "image": "https://cdn.mos.cms.futurecdn.net/TdCLwWkepvudMpMuAnF8Jj-2560-80.jpg",
+      "category": "其他音訊",
+      "articleType": "其他"
     },
     {
       "source": "Tom's Guide",
@@ -7108,17 +7108,6 @@
       "image": "https://www.bgr.com/img/gallery/5-workout-headphones-to-buy-instead-of-galaxy-buds/l-intro-1794419290.jpg",
       "category": "耳機",
       "articleType": "其他"
-    },
-    {
-      "source": "TechRadar",
-      "title": "‘These aren’t just any earbuds, they’re FlyBuds’: Tribit’s super-cheap buds offer great audio for the money, but this one disappointing issue means I can’t recommend them",
-      "url": "https://www.techradar.com/audio/earbuds-airpods/tribit-flybuds-c3-review",
-      "publishedAt": "2026-11-15T16:00:00.000Z",
-      "author": "",
-      "description": "Tribit’s new wireless earbuds sound pretty Fly, and their modest asking price makes them pretty tempting — but they fall short of their rivals in one crucial area.",
-      "image": "https://cdn.mos.cms.futurecdn.net/7BxdhsJjuoMt9UyeaBqPu6-2560-80.jpg",
-      "category": "耳機",
-      "articleType": "評測"
     }
   ]
 }
