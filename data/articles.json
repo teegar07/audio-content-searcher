@@ -1,8 +1,250 @@
 {
-  "generatedAt": "2026-12-14T10:34:37.911Z",
+  "generatedAt": "2026-12-15T00:50:34.202Z",
   "days": 30,
-  "count": 625,
+  "count": 640,
   "articles": [
+    {
+      "source": "SoundGuys",
+      "title": "Campfire Audio brings back an old favorite with the Andromeda 5",
+      "url": "https://www.soundguys.com/campfire-audio-andromeda-5-167552/",
+      "publishedAt": "2026-12-14T23:28:55.000Z",
+      "author": "Jhaycee Calvez",
+      "description": "Campfire Audio's Andromeda is back. See what's new about one of their most recognizable IEMs, and what else launched.",
+      "image": "https://www.soundguys.com/wp-content/uploads/2026/12/Campfire-Audio-Andromeda-5-scaled.jpg",
+      "category": "耳機",
+      "articleType": "新聞"
+    },
+    {
+      "source": "BGR",
+      "title": "AirPods Keep Falling Out? Try These Replacement Ear Tips - BGR",
+      "url": "https://www.bgr.com/2338823/airpods-keep-falling-out-replacement-ear-tips/",
+      "publishedAt": "2026-12-14T23:17:00.000Z",
+      "author": "Ethan Stinson",
+      "description": "Instead of silicone tips for the AirPods Pro models, use foam options instead. They're often more comfortable and block out more noise too.",
+      "image": "https://www.bgr.com/img/gallery/airpods-keep-falling-out-try-these-replacement-ear-tips/l-intro-1796681660.jpg",
+      "category": "耳機",
+      "articleType": "其他"
+    },
+    {
+      "source": "Engadget",
+      "title": "Apple is delaying the Siri Recap and Live Rewind features for newer Apple Watch models - Engadget",
+      "url": "https://www.engadget.com/2345768/apple-is-delaing-siri-recap-and-live-rewind-audio-intelligence-apple-watch-features/",
+      "publishedAt": "2026-12-14T19:51:45.000Z",
+      "author": "Lawrence Bonk",
+      "description": "If you opt in, these features will eventually turn the Series 12 and Ultra 4 into always-listening devices.",
+      "image": "https://www.engadget.com/img/gallery/apple-is-delaying-the-siri-recap-and-live-rewind-features-for-newer-apple-watch-models/l-intro-1797277741.jpg",
+      "category": "其他音訊",
+      "articleType": "其他"
+    },
+    {
+      "source": "BGR",
+      "title": "Which JBL Headphones Have The Best Battery Life? - BGR",
+      "url": "https://www.bgr.com/2343074/which-jbl-headphones-have-best-battery-life/",
+      "publishedAt": "2026-12-14T19:47:00.000Z",
+      "author": "Marinel Sigue",
+      "description": "JBL is a headphones brand offering better battery life than most competitors, and you can expect to get over 45 hours on many of the JBL models.",
+      "image": "https://www.bgr.com/img/gallery/which-jbl-headphones-have-the-best-battery-life/l-intro-1796977171.jpg",
+      "category": "耳機",
+      "articleType": "其他"
+    },
+    {
+      "source": "Tom's Guide",
+      "title": "Hurry! You can save $2,500 on this luxury Dacor refrigerator at Best Buy",
+      "url": "https://www.tomsguide.com/home/home-appliances/hurry-you-can-save-usd2-500-on-this-luxury-dacor-refrigerator-at-best-buy",
+      "publishedAt": "2026-12-14T18:59:17.000Z",
+      "author": "Grace Dean",
+      "description": "Snag Samsung's luxury brand for less",
+      "image": "https://cdn.mos.cms.futurecdn.net/jU6oobp2HDabBzzfVMX96e-1208-80.png",
+      "category": "DAC／擴大機",
+      "articleType": "其他"
+    },
+    {
+      "source": "The Verge",
+      "title": "The sweat-resistant Beats 360 headphones are back to their best price",
+      "url": "https://www.theverge.com/gadgets/1055700/beats-360-apple-watch-se-amazon-deal-sale",
+      "publishedAt": "2026-12-14T18:17:55.000Z",
+      "author": "Sheena Vasani",
+      "description": "The Fire TV Stick 4K is also just $25.",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Beats360deals.png?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "category": "耳機",
+      "articleType": "其他"
+    },
+    {
+      "source": "TechRadar",
+      "title": "Sonos users on Android can can try out left and right front surround speakers if you want — Sonify is a 3rd-party app that enables this, and it's available to all on the Google Play Store for the first time",
+      "url": "https://www.techradar.com/audio/multi-room/the-sonos-app-alternative-with-a-front-surround-home-theater-option-is-available-on-the-google-play-store-sonify-is-officially-out-no-beta-installation-required",
+      "publishedAt": "2026-12-14T18:10:05.000Z",
+      "author": "Carrie Marshall",
+      "description": "Sonify 3 has emerged from beta on Android, with the same features as its iOS/iPad version but Google's native interface",
+      "image": "https://cdn.mos.cms.futurecdn.net/Ehn9Df9AN46CyfWmswEHmN-1920-80.jpg",
+      "category": "喇叭",
+      "articleType": "其他"
+    },
+    {
+      "source": "TechRadar",
+      "title": "The Division 2 Echoes of Central Park composer embraced the ‘synthetic, technological sensibility’ of SHD tech’s sounds from the original score for the DLC and explored ‘parallel between that technological destabilization and the destabilization of society itself’",
+      "url": "https://www.techradar.com/gaming/that-synthetic-technological-sensibility-is-quite-persistent-how-the-sounds-of-shd-tech-degrading-vhs-tape-loops-and-physical-deterioration-influenced-and-shaped-the-division-2-echoes-of-central-parks-music",
+      "publishedAt": "2026-12-14T17:41:30.000Z",
+      "author": "Demi Williams",
+      "description": "The Division 2's music is imbued with SHD Tech and Echoes of Central Park composer Cody Matthew Johnson explored those synthetic foundations for the DLC score.",
+      "image": "https://cdn.mos.cms.futurecdn.net/izSYQTicW7kDiPbGPCrfkj-1920-80.jpg",
+      "category": "其他音訊",
+      "articleType": "其他"
+    },
+    {
+      "source": "SoundGuys",
+      "title": "Sonos Roam 2 is $40 off, matching its Black Friday price",
+      "url": "https://www.soundguys.com/sonos-roam-2-deal-167542/",
+      "publishedAt": "2026-12-14T17:34:15.000Z",
+      "author": "Matt Horne",
+      "description": "The Sonos Roam 2 portable speaker is 22% off on Amazon, with Wi-Fi and Bluetooth, IP67 protection, and up to 10 hours per charge.",
+      "image": "https://www.soundguys.com/wp-content/uploads/2024/07/Sonos-Roam-2-verticle-scaled.jpeg",
+      "category": "喇叭",
+      "articleType": "其他"
+    },
+    {
+      "source": "SoundGuys",
+      "title": "Score $72 off Sony's ULT Field 1, a rugged stocking stuffer",
+      "url": "https://www.soundguys.com/sony-ult-field-1-smoke-blue-deal-167541/",
+      "publishedAt": "2026-12-14T17:22:37.000Z",
+      "author": "Matt Horne",
+      "description": "Sony's ULT Field 1 Bluetooth speaker is $68 on Amazon in Smoke Blue, with IP67 protection, shockproofing, and 12 hours of battery.",
+      "image": "https://www.soundguys.com/wp-content/uploads/2026/09/sony-ult-field-1-smoke-blue-color-hero-image.jpg",
+      "category": "喇叭",
+      "articleType": "其他"
+    },
+    {
+      "source": "TechRadar",
+      "title": "Best Buy's holiday sale ends Friday — 13 best last-minute deals on headphones, laptops, TVs, appliances, and gift ideas",
+      "url": "https://www.techradar.com/seasonal-sales/best-buys-holiday-sale-ends-friday-13-best-last-minute-deals-on-headphones-laptops-tvs-appliances-and-gift-ideas",
+      "publishedAt": "2026-12-14T16:50:46.000Z",
+      "author": "James Pickard",
+      "description": "Complete your Christmas shopping with one of these top deals",
+      "image": "https://cdn.mos.cms.futurecdn.net/egvoaKRkioi7HVBMkX6Xe3-1920-80.jpg",
+      "category": "耳機",
+      "articleType": "其他"
+    },
+    {
+      "source": "What Hi-Fi?",
+      "title": "Campfire Audio launches two new IEMs with characteristically bold designs, and a portable DAC with better sound customisation",
+      "url": "https://www.whathifi.com/headphones/wired-earbuds/campfire-audio-launches-two-new-iems-with-characteristically-bold-designs-and-a-portable-dac-with-better-sound-customisation",
+      "publishedAt": "2026-12-14T16:28:14.000Z",
+      "author": "Joe Svetlik",
+      "description": "They're certainly a colourful bunch...",
+      "image": "https://cdn.mos.cms.futurecdn.net/ZCmhTriobvfs4More4wM2S-2560-80.jpg",
+      "category": "耳機",
+      "articleType": "新聞"
+    },
+    {
+      "source": "What Hi-Fi?",
+      "title": "I tested one of LG’s biggest and brightest OLED TVs, and it’s a must-see for cinephiles and serious gamers",
+      "url": "https://www.whathifi.com/tv-home-cinema/televisions/lg-c6-77-inch-oled77c6",
+      "publishedAt": "2026-12-14T16:18:02.000Z",
+      "author": "",
+      "description": "Can LG’s mid-range OLED TV win us over for a fourth time this year?",
+      "image": "https://cdn.mos.cms.futurecdn.net/votwoJeZh4HtVN7sedizZU-1920-80.jpg",
+      "category": "其他音訊",
+      "articleType": "評測"
+    },
+    {
+      "source": "SoundGuys",
+      "title": "Soundcore Space One drop to $69.99, matching their lowest price",
+      "url": "https://www.soundguys.com/soundcore-space-one-headphones-deal-167539/",
+      "publishedAt": "2026-12-14T16:00:47.000Z",
+      "author": "Matt Horne",
+      "description": "The Soundcore Space One noise canceling headphones are 30% off on Amazon, with LDAC, adaptive ANC, and up to 55 hours of playback.",
+      "image": "https://www.soundguys.com/wp-content/uploads/2024/03/Anker-Soundcore-Space-One-hero-2.jpg",
+      "category": "耳機",
+      "articleType": "其他"
+    },
+    {
+      "source": "SoundGuys",
+      "title": "JBL Charge 6 hits $119.95 in Red, its lowest price yet",
+      "url": "https://www.soundguys.com/jbl-charge-6-red-deal-167540/",
+      "publishedAt": "2026-12-14T15:40:07.000Z",
+      "author": "Matt Horne",
+      "description": "The JBL Charge 6 in Red is 40% off on Amazon, bringing AI Sound Boost, Auracast, lossless USB-C audio, and IP68 for less.",
+      "image": "https://www.soundguys.com/wp-content/uploads/2025/02/Charge-6-17-scaled.jpeg",
+      "category": "其他音訊",
+      "articleType": "其他"
+    },
+    {
+      "source": "What Hi-Fi?",
+      "title": "Need a speaker for your Christmas parties? Our audio experts just reviewed this KEF Bluetooth speaker and it’s an appealing all-rounder",
+      "url": "https://www.whathifi.com/speakers/wireless-speakers/kef-muo-2-deal-december-2026",
+      "publishedAt": "2026-12-14T15:36:47.000Z",
+      "author": "Daniel Furn",
+      "description": "Detailed sound from an attractive, water-resistant design",
+      "image": "https://cdn.mos.cms.futurecdn.net/jfo6wRJUHiK64WwUvo9h8a-1920-80.jpg",
+      "category": "喇叭",
+      "articleType": "其他"
+    },
+    {
+      "source": "SoundGuys",
+      "title": "Save $75 on the Shokz OpenFit Pro, back at their lowest price",
+      "url": "https://www.soundguys.com/shokz-openfit-pro-deal-167533/",
+      "publishedAt": "2026-12-14T15:19:12.000Z",
+      "author": "Matt Horne",
+      "description": "Shokz OpenFit Pro open-ear earbuds are 30% off on Amazon, with open-ear noise reduction, head-tracked Dolby Atmos, and an IP55 rating.",
+      "image": "https://www.soundguys.com/wp-content/uploads/2025/12/shokz-openfit-pro-in-case-scaled.jpg",
+      "category": "耳機",
+      "articleType": "其他"
+    },
+    {
+      "source": "TechRadar",
+      "title": "Campfire Audio's new IEMs are the most stunning wired earbuds I've ever seen, and the firm wants you to pair them with its OLED screen-toting Relay 2 DAC",
+      "url": "https://www.techradar.com/audio/earbuds-airpods/campfire-audio-just-released-the-most-beautiful-iems-ive-ever-seen-plus-a-tiny-portable-headphone-dac-with-an-oled-screen",
+      "publishedAt": "2026-12-14T15:17:05.000Z",
+      "author": "Becky Scarrott",
+      "description": "Just when you thought Campfire Audio buds couldn't get any more gorgeous",
+      "image": "https://cdn.mos.cms.futurecdn.net/LscHSDsbK8dmFkKymxJpYH-2000-80.jpg",
+      "category": "耳機",
+      "articleType": "新聞"
+    },
+    {
+      "source": "TechRadar",
+      "title": "The Nothing Ear (Note) effectively bridges the gap between audio and AI hardware for a winning listening and transcription combination",
+      "url": "https://www.techradar.com/audio/earbuds-airpods/nothing-ear-note-review",
+      "publishedAt": "2026-12-14T15:05:00.000Z",
+      "author": "",
+      "description": "These Nothing earbuds add up to more than just one something",
+      "image": "https://cdn.mos.cms.futurecdn.net/8F9TxUQBmvAQrq6DccbRT7-1920-80.jpg",
+      "category": "耳機",
+      "articleType": "評測"
+    },
+    {
+      "source": "SoundGuys",
+      "title": "Score $102 off Sony's WH-CH720N for quieter holiday travel",
+      "url": "https://www.soundguys.com/sony-wh-ch720n-offer-167534/",
+      "publishedAt": "2026-12-14T14:52:22.000Z",
+      "author": "Matt Horne",
+      "description": "Sony WH-CH720N noise canceling headphones are down to $78 on Amazon, with 35-hour battery life, multipoint, and a light 192g build.",
+      "image": "https://www.soundguys.com/wp-content/uploads/2023/09/Sony-WH-CH720N-Featured-Image-3-scaled.jpg",
+      "category": "耳機",
+      "articleType": "其他"
+    },
+    {
+      "source": "What Hi-Fi?",
+      "title": "Fluance's latest belt-drive turntable is built to \"reveal more of your music\"",
+      "url": "https://www.whathifi.com/hi-fi/turntables/fluances-latest-belt-drive-turntable-is-built-to-reveal-more-of-your-music",
+      "publishedAt": "2026-12-14T12:30:04.000Z",
+      "author": "Ioan Hazell",
+      "description": "The RT86 is now available to pre-order",
+      "image": "https://cdn.mos.cms.futurecdn.net/a9wVthg6JQFZz5gVvW3Wqf-2560-80.jpg",
+      "category": "黑膠／唱盤",
+      "articleType": "新聞"
+    },
+    {
+      "source": "What Hi-Fi?",
+      "title": "Audiolab bolsters its flagship streaming series with its tech-packed duo of premium network players",
+      "url": "https://www.whathifi.com/hi-fi/music-streamers/audiolab-bolsters-its-flagship-streaming-series-with-a-tech-packed-duo-of-premium-network-players",
+      "publishedAt": "2026-12-14T10:49:42.000Z",
+      "author": "Harry McKerrell",
+      "description": "Audiolab introduces the 9000NT and 9000NQ music streamers",
+      "image": "https://cdn.mos.cms.futurecdn.net/huNpG9ByReGu8o7VZG9jRf-2560-80.jpg",
+      "category": "串流播放器",
+      "articleType": "其他"
+    },
     {
       "source": "Engadget",
       "title": "5 Android Auto apps for listening to music and podcasts - Engadget",
@@ -22,17 +264,6 @@
       "author": "Thomas Godwin",
       "description": "Bluetooth in most regular, consumer products have a range of about 33 feet, but stronger types in optimal conditions can reach a little more than a kilometer.",
       "image": "https://www.engadget.com/img/gallery/how-far-can-bluetooth-actually-reach-the-real-answer-might-surprise-you/l-intro-1796416416.jpg",
-      "category": "其他音訊",
-      "articleType": "其他"
-    },
-    {
-      "source": "The Verge",
-      "title": "Justice made more music for GTA VI than the rest of their albums combined",
-      "url": "https://www.theverge.com/entertainment/1055558/justice-gta-vi-bbc-interview",
-      "publishedAt": "2026-12-13T19:43:13.000Z",
-      "author": "Terrence O'Brien",
-      "description": "French duo Justice talked to the BBC about recording the score for GTA.",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Justice-X-Grand-Theft-Auto-6-art.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C82.450426680958&w=1200",
       "category": "其他音訊",
       "articleType": "其他"
     },
@@ -3700,17 +3931,6 @@
       "articleType": "新聞"
     },
     {
-      "source": "TechRadar",
-      "title": "'OK, now it's Black Friday': Sony WH-1000XM6 just hit a record-low price and if you're after headphones, you needn't look any further",
-      "url": "https://www.techradar.com/audio/wireless-headphones/the-ultimate-black-friday-sony-wh-1000xm6-deal-is-in-we-love-them-we-all-use-them-and-now-theyre-gbp48-cheaper-than-their-lowest-seen-sale-price",
-      "publishedAt": "2026-11-27T10:20:12.000Z",
-      "author": "Becky Scarrott",
-      "description": "The Sony WH-1000XM6 just hit a ludicrously low price",
-      "image": "https://cdn.mos.cms.futurecdn.net/PbXWxcKuccd86mzGvAaaxN-1920-80.jpg",
-      "category": "耳機",
-      "articleType": "其他"
-    },
-    {
       "source": "BGR",
       "title": "4 Earbuds With Helpful Sleep Features - BGR",
       "url": "https://www.bgr.com/2318889/earbuds-helpful-sleeping-features/",
@@ -3773,17 +3993,6 @@
       "author": "Christian Thomas",
       "description": "If you're hoping to score a deal this Black Friday, why not listen to our lab tester's opinion on what's worth your time — and what isn't?",
       "image": "https://www.soundguys.com/wp-content/uploads/2025/06/nothing-headphone-1-lifestyle-wearing_4.jpg",
-      "category": "耳機",
-      "articleType": "其他"
-    },
-    {
-      "source": "TechRadar",
-      "title": "As an audio expert, these are the only cheap headphone and hi-fi deals I want you to consider this Black Friday — and I've been doing this for some time",
-      "url": "https://www.techradar.com/seasonal-sales/im-an-audio-editor-and-these-are-the-cheap-hi-fi-and-headphone-deals-you-need-this-black-friday",
-      "publishedAt": "2026-11-27T08:00:00.000Z",
-      "author": "Becky Scarrott",
-      "description": "Sennheiser, JBL, Sony, Edifier and more",
-      "image": "https://cdn.mos.cms.futurecdn.net/cfH6WyNK7wUEDQaDRgjpoc-2560-80.jpg",
       "category": "耳機",
       "articleType": "其他"
     },
@@ -6832,50 +7041,6 @@
       "description": "How to watch Rugby League World Cup final 2026 live streams from anywhere. Australia vs New Zealand free coverage, TV channels and broadcast details.",
       "image": "https://cdn.mos.cms.futurecdn.net/9JFwajTk8zqwpgiXYS2K7k-1920-80.jpg",
       "category": "串流播放器",
-      "articleType": "其他"
-    },
-    {
-      "source": "BGR",
-      "title": "5 Android Tablets That Still Have A Headphone Jack In 2026 - BGR",
-      "url": "https://www.bgr.com/2313192/android-tablets-with-headphone-jack-available-now/",
-      "publishedAt": "2026-11-14T23:47:00.000Z",
-      "author": "Andrew Morrisey",
-      "description": "Despite a trend toward wireless connections, some Android tablets still have a headphone jack in 2026. Among them are models from TCL, Samsung, and Lenovo.",
-      "image": "https://www.bgr.com/img/gallery/5-android-tablets-that-still-have-a-headphone-jack-in-2026/l-intro-1794400517.jpg",
-      "category": "耳機",
-      "articleType": "其他"
-    },
-    {
-      "source": "TechRadar",
-      "title": "'It’s time to retire the stereotype that gaming is a waste of time': Logitech is giving workers the day off to play video games — just as GTA VI is set to launch",
-      "url": "https://www.techradar.com/pro/its-time-to-retire-the-stereotype-that-gaming-is-a-waste-of-time-logitech-is-giving-workers-the-day-off-to-play-video-games-just-as-gta-vi-is-set-to-launch",
-      "publishedAt": "2026-11-14T19:05:00.000Z",
-      "author": "Mike Moore",
-      "description": "Better gamers make better workers, Logitech finds",
-      "image": "https://cdn.mos.cms.futurecdn.net/BqQtezEiLZaYHLpwR3rtsm-960-80.jpg",
-      "category": "其他音訊",
-      "articleType": "新聞"
-    },
-    {
-      "source": "BGR",
-      "title": "Ripping Your Old Discs Gets You Lossless Music That No Subscription Can Take Away - BGR",
-      "url": "https://www.bgr.com/2312110/ripping-old-cd-discs-lossless-music-no-subscription/",
-      "publishedAt": "2026-11-14T18:17:00.000Z",
-      "author": "Jordan Gloor",
-      "description": "Rip CDs into lossless FLAC or ALAC with Windows Media Player, Apple Music, or Android’s Discs app, then tag your music files using MusicBrainz Picard.",
-      "image": "https://www.bgr.com/img/gallery/ripping-your-old-discs-gets-you-lossless-music-that-no-subscription-can-take-away/l-intro-1794326629.jpg",
-      "category": "其他音訊",
-      "articleType": "其他"
-    },
-    {
-      "source": "TechRadar",
-      "title": "Get wired: the best IEMs, earbuds, headphones and hi-fi gifts of 2026, all chosen by TechRadar's audio expert",
-      "url": "https://www.techradar.com/audio/earbuds-airpods/get-wired-the-12-best-wired-headphones-earbuds-iems-players-and-hi-fi-gifts-of-2026-all-picked-by-an-audio-expert",
-      "publishedAt": "2026-11-14T11:00:00.000Z",
-      "author": "Becky Scarrott",
-      "description": "Whether you want to gift cheap wired earbuds, elite open-back cans, passive tower speakers or any kind of portable DAC, these are the best we've used the year",
-      "image": "https://cdn.mos.cms.futurecdn.net/PzsLRu2GCHsF57LbFkSHhc-2050-80.jpg",
-      "category": "耳機",
       "articleType": "其他"
     }
   ]
