@@ -1,8 +1,41 @@
 {
-  "generatedAt": "2026-12-15T14:55:00.396Z",
+  "generatedAt": "2026-12-15T15:22:21.865Z",
   "days": 30,
-  "count": 644,
+  "count": 645,
   "articles": [
+    {
+      "source": "SoundGuys",
+      "title": "Nothing Headphone (a) drops to $109, matching its best price on Amazon",
+      "url": "https://www.soundguys.com/nothing-headphone-a-offer-167598/",
+      "publishedAt": "2026-12-15T15:02:27.000Z",
+      "author": "Matt Horne",
+      "description": "Save $90 on the Nothing Headphone (a) on Amazon. These over-ears offer adaptive ANC, LDAC, and up to 135 hours of battery life.",
+      "image": "https://www.soundguys.com/wp-content/uploads/2026/03/Nothing-Headphone-a-5-scaled.jpeg",
+      "category": "耳機",
+      "articleType": "其他"
+    },
+    {
+      "source": "BGR",
+      "title": "9 Cheap Audio Upgrades For Your Home That Punch Well Above Their Price - BGR",
+      "url": "https://www.bgr.com/2340557/cheap-audio-upgrades-for-home-that-punch-above-their-price/",
+      "publishedAt": "2026-12-15T15:02:00.000Z",
+      "author": "Aaron Mamiit",
+      "description": "Some cheap audio upgrades for your home punch well above their price. Among the best are a TCL soundbar, Bubos acoustic wall panels, and a Bluetooth receiver.",
+      "image": "https://www.bgr.com/img/gallery/9-cheap-audio-upgrades-for-your-home-that-punch-well-above-their-price/l-intro-1796819106.jpg",
+      "category": "Soundbar",
+      "articleType": "其他"
+    },
+    {
+      "source": "What Hi-Fi?",
+      "title": "Shopping for a frequent flyer or long commuter? These five-star earbuds are our top pick for noise cancelling",
+      "url": "https://www.whathifi.com/headphones/wireless-earbuds/bose-qc-ultra-2nd-gen-deal-december-2026",
+      "publishedAt": "2026-12-15T14:53:45.000Z",
+      "author": "Daniel Furn",
+      "description": "Give someone the gift of peace and quiet this Christmas",
+      "image": "https://cdn.mos.cms.futurecdn.net/S5fgt3r6MEWrnCYdrehfK-2560-80.jpg",
+      "category": "耳機",
+      "articleType": "其他"
+    },
     {
       "source": "SoundGuys",
       "title": "Save $50 on the Samsung Galaxy Buds 4, now at a new low",
@@ -7064,28 +7097,6 @@
       "image": "https://cdn.mos.cms.futurecdn.net/7BxdhsJjuoMt9UyeaBqPu6-2560-80.jpg",
       "category": "耳機",
       "articleType": "評測"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "How to watch Grey Cup 2026: live stream Elks vs Alouettes for free online from anywhere",
-      "url": "https://www.whathifi.com/streaming-entertainment/how-to-watch/how-to-watch-grey-cup-2026-live-stream-elks-vs-alouettes-for-free",
-      "publishedAt": "2026-11-15T15:00:00.000Z",
-      "author": "Tom Bailey",
-      "description": "Anticipation is off the scale with Dupont set to start the blockbuster clash at fly-half",
-      "image": "https://cdn.mos.cms.futurecdn.net/tFnLPTEjnW6WLWzfBPgSZS-2560-80.jpg",
-      "category": "串流播放器",
-      "articleType": "其他"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "How to watch I’m A Celebrity…Get Me Out of Here! 2026 Final: Live stream for free from anywhere",
-      "url": "https://www.whathifi.com/streaming-entertainment/how-to-watch-im-a-celebrity-get-me-out-of-here-2026-free",
-      "publishedAt": "2026-11-15T15:00:00.000Z",
-      "author": "Krishi Chowdhary",
-      "description": "Wayne Rooney, Leigh Francis, and Chloe Burrows battle for the jungle crown",
-      "image": "https://cdn.mos.cms.futurecdn.net/wW3sVBxVFun3TTDRBhE4jR-830-80.jpg",
-      "category": "串流播放器",
-      "articleType": "其他"
     }
   ]
 }
