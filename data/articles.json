@@ -1,8 +1,63 @@
 {
-  "generatedAt": "2026-12-15T16:31:31.102Z",
+  "generatedAt": "2026-12-16T00:54:13.938Z",
   "days": 30,
-  "count": 646,
+  "count": 648,
   "articles": [
+    {
+      "source": "The Verge",
+      "title": "Of course the Avengers sat down with Kai Cenat",
+      "url": "https://www.theverge.com/entertainment/1056025/avenders-doomsday-kai-cenat-content-creators-streamers",
+      "publishedAt": "2026-12-15T19:00:00.000Z",
+      "author": "Charles Pulliam-Moore",
+      "description": "Traditional press tours are evolving the studios like Marvel are finding audiences where they are.",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-14-at-3.57.31-PM.png?quality=90&strip=all&crop=36.183750915527%2C23.875885681781%2C63.816249084473%2C66.942182456757&w=1200",
+      "category": "串流播放器",
+      "articleType": "其他"
+    },
+    {
+      "source": "The Verge",
+      "title": "Google’s Lyria 4 lays out a song’s structure before generating it",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music",
+      "publishedAt": "2026-12-15T18:12:17.000Z",
+      "author": "Stevie Bonifield",
+      "description": "Easier AI music editing.",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/google-lyria-4-editing.jpg?quality=90&strip=all&crop=0.3474609375%2C0%2C99.305078125%2C100&w=1200",
+      "category": "其他音訊",
+      "articleType": "其他"
+    },
+    {
+      "source": "SoundGuys",
+      "title": "Save $60 on the Bose QuietComfort Earbuds on Amazon",
+      "url": "https://www.soundguys.com/bose-quietcomfort-earbuds-deal-amazon-167608/",
+      "publishedAt": "2026-12-15T17:03:41.000Z",
+      "author": "Matt Horne",
+      "description": "Get 34% off the Bose QuietComfort Earbuds on Amazon. These ANC earbuds offer multipoint, IPX4, and a wireless charging case.",
+      "image": "https://www.soundguys.com/wp-content/uploads/2024/09/Bose-QuietComfort-Earbuds-next-to-case-3-1-scaled.jpg",
+      "category": "耳機",
+      "articleType": "其他"
+    },
+    {
+      "source": "SoundGuys",
+      "title": "Get the rugged Ultimate Ears Boom 4 for 37% off on Amazon",
+      "url": "https://www.soundguys.com/ultimate-ears-boom-4-deal-167607/",
+      "publishedAt": "2026-12-15T16:38:55.000Z",
+      "author": "Matt Horne",
+      "description": "Save $55 on the Ultimate Ears Boom 4 on Amazon. This IP67 speaker floats, survives drops, and delivers 360-degree sound for 15 hours.",
+      "image": "https://www.soundguys.com/wp-content/uploads/2026/12/Ultimate-Ears-Boom-4-Lifestyle-Featured.jpg",
+      "category": "喇叭",
+      "articleType": "其他"
+    },
+    {
+      "source": "What Hi-Fi?",
+      "title": "Can newcomer Takumi make a strong impression in the premium turntable market?",
+      "url": "https://www.whathifi.com/hi-fi/turntables/takumi-tt-level-2-1-dc-aka-mc",
+      "publishedAt": "2026-12-15T16:27:48.000Z",
+      "author": "",
+      "description": "The Takumi TT Level 2.1 DC turntable cuts a striking figure with its acrylic design, titanium tonearm and ambitious nature – can it stand its ground against formidable competition?",
+      "image": "https://cdn.mos.cms.futurecdn.net/AsCePNknnGFJMCUkiiQqWS-1920-80.jpg",
+      "category": "黑膠／唱盤",
+      "articleType": "其他"
+    },
     {
       "source": "SoundGuys",
       "title": "Soundcore P31i translation earbuds drop under $35 on Amazon",
@@ -7074,39 +7129,6 @@
       "description": "Bluetooth trackers are great for keeping tabs on all manner of everyday items, but does it also make sense to put one in your luggage?",
       "image": "https://www.bgr.com/img/gallery/who-needs-a-bluetooth-tracker-for-their-luggage/l-intro-1794510073.jpg",
       "category": "其他音訊",
-      "articleType": "其他"
-    },
-    {
-      "source": "TechRadar",
-      "title": "Merlin's beard: are those AirPods? Nope, but they look close enough, and offer some key extra features",
-      "url": "https://www.techradar.com/audio/earbuds-airpods/one-of-our-favorite-cheap-earbuds-brands-just-launched-airpods-pro-3-rivals-costing-half-as-much-as-apples-buds-but-with-decent-battery-life",
-      "publishedAt": "2026-11-16T00:05:00.000Z",
-      "author": "Tom Bedford",
-      "description": "The Soundpeats Air6 Pro look like AirPods Pro 3s but cost half as much, and have multiple drivers, LDAC support and a much longer-lasting battery.",
-      "image": "https://cdn.mos.cms.futurecdn.net/DYLvQa9JR9i3bjpN79HmjL-2479-80.jpg",
-      "category": "耳機",
-      "articleType": "新聞"
-    },
-    {
-      "source": "BGR",
-      "title": "3 Open-Ear Wireless Earbuds To Buy Instead Of The Samsung Galaxy Buds On - BGR",
-      "url": "https://www.bgr.com/2310033/open-ear-wireless-earbuds-buy-instead-samsung-galaxy-buds-on/",
-      "publishedAt": "2026-11-15T17:17:00.000Z",
-      "author": "Michael Bizzaco",
-      "description": "The Samsung Galaxy Buds are a great audio choice, but there are some good earbud alternatives too.",
-      "image": "https://www.bgr.com/img/gallery/3-open-ear-wireless-earbuds-to-buy-instead-of-the-samsung-galaxy-buds-on/l-intro-1794025593.jpg",
-      "category": "耳機",
-      "articleType": "其他"
-    },
-    {
-      "source": "BGR",
-      "title": "5 Workout Headphones To Buy Instead Of Galaxy Buds - BGR",
-      "url": "https://www.bgr.com/2313819/workout-headphones-should-buy-instead-galaxy-buds/",
-      "publishedAt": "2026-11-15T16:47:00.000Z",
-      "author": "José Adorno",
-      "description": "Galaxy Buds aren't for everyone, especially when it comes to fit. These workout headphones give you more options for the gym or your next run.",
-      "image": "https://www.bgr.com/img/gallery/5-workout-headphones-to-buy-instead-of-galaxy-buds/l-intro-1794419290.jpg",
-      "category": "耳機",
       "articleType": "其他"
     }
   ]
