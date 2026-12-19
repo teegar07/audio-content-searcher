@@ -1,8 +1,63 @@
 {
-  "generatedAt": "2026-12-19T02:00:21.920Z",
+  "generatedAt": "2026-12-19T20:56:07.256Z",
   "days": 30,
-  "count": 646,
+  "count": 628,
   "articles": [
+    {
+      "source": "BGR",
+      "title": "Bose QuietComfort Headphones Vs. AirPods Pro: Which One Should You Buy? - BGR",
+      "url": "https://www.bgr.com/2344395/bose-quiet-comfort-headphones-vs-airpod-pro-which-best/",
+      "publishedAt": "2026-12-19T16:17:00.000Z",
+      "author": "Shahmeer Shahzad",
+      "description": "Bose QuietComfort Headphones and Apple's Airpods Pro are both great options for enjoying high quality audio on the go, but which should you buy?",
+      "image": "https://www.bgr.com/img/gallery/bose-quietcomfort-headphones-vs-airpods-pro-which-one-should-you-buy/l-intro-1797109590.jpg",
+      "category": "耳機",
+      "articleType": "其他"
+    },
+    {
+      "source": "Engadget",
+      "title": "Why new electric toothbrushes now include Bluetooth - Engadget",
+      "url": "https://www.engadget.com/2345221/why-new-electric-toothbrush-include-bluetooth/",
+      "publishedAt": "2026-12-19T15:30:00.000Z",
+      "author": "Christine Persaud",
+      "description": "Your next electric toothbrush may want to connect to your phone. Here's what Bluetooth adds to your daily routine and whether you really need it.",
+      "image": "https://www.engadget.com/img/gallery/why-new-electric-toothbrushes-now-include-bluetooth/l-intro-1797013456.jpg",
+      "category": "其他音訊",
+      "articleType": "其他"
+    },
+    {
+      "source": "TechRadar",
+      "title": "Roberts Revere 300 review: a DAB radio with a CD-shaped ace up its sleeve",
+      "url": "https://www.techradar.com/audio/dab-radios/roberts-revere-300-review",
+      "publishedAt": "2026-12-19T15:00:00.000Z",
+      "author": "",
+      "description": "There's even a physical media option… like the old days!",
+      "image": "https://cdn.mos.cms.futurecdn.net/qNtNsbqJpRqtiQ6DXuVmQ3-2560-80.jpg",
+      "category": "其他音訊",
+      "articleType": "評測"
+    },
+    {
+      "source": "TechRadar",
+      "title": "I tested GTA VI spatial audio in a luxury Dolby Atmos listening lounge – here’s how you can experience the sound of Leonida in 3D",
+      "url": "https://www.techradar.com/gaming/i-played-gta-6-in-a-luxury-dolby-atmos-listening-room-heres-why-spatial-audio-is-worth-investing-in-for-gamers",
+      "publishedAt": "2026-12-19T14:00:00.000Z",
+      "author": "Jamie Richards",
+      "description": "Spatial Audio makes GTA VI feel like a whole new game - here's how you can experience it without breaking the bank",
+      "image": "https://cdn.mos.cms.futurecdn.net/JorySwzNjhDvE33cP9PzzF-1920-80.jpg",
+      "category": "其他音訊",
+      "articleType": "評測"
+    },
+    {
+      "source": "BGR",
+      "title": "5 Headphones With Hearing Protection For Noisy Job Sites - BGR",
+      "url": "https://www.bgr.com/2346315/headphones-hearing-protection-noisy-job-site/",
+      "publishedAt": "2026-12-19T02:17:00.000Z",
+      "author": "Marcus Mears III",
+      "description": "Headphones with an NRR have undergone lab testing to see exactly how effective they are at reducing exposure to noise that could otherwise damage your hearing.",
+      "image": "https://www.bgr.com/img/gallery/5-headphones-with-hearing-protection-for-noisy-job-sites/l-intro-1797336115.jpg",
+      "category": "耳機",
+      "articleType": "其他"
+    },
     {
       "source": "BGR",
       "title": "Don't Clean Your AirPods Without Keeping These Tips In Mind - BGR",
@@ -438,8 +493,8 @@
       "url": "https://www.whathifi.com/streaming-entertainment/how-to-watch/australia-vs-new-zealand-2nd-test-cricket-free",
       "publishedAt": "2026-12-16T17:30:00.000Z",
       "author": "Krishi Chowdhary",
-      "description": "Travis Head on 65 as Australia reach 108/2 in reply to New Zealand's 384",
-      "image": "https://cdn.mos.cms.futurecdn.net/VaP3mscowHxysQr6Qu45sa-2560-80.jpg",
+      "description": "Head's 151 and Inglis' 99 keep Australia in the contest",
+      "image": "https://cdn.mos.cms.futurecdn.net/ErxYzy6d4SP8ZV66XLs3eD-2560-80.jpg",
       "category": "串流播放器",
       "articleType": "其他"
     },
@@ -1431,17 +1486,6 @@
       "description": "Julianne Moore and Paul Giamatti star in Jesse Eisenberg's ill-conceived musical theater tribute and/or takedown",
       "image": "https://cdn.mos.cms.futurecdn.net/rA62U59RuwSXyRPbXqfKpB-2000-80.jpg",
       "category": "其他音訊",
-      "articleType": "評測"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "Bowers & Wilkins 803 D5 floorstanding speakers [Australian review] review",
-      "url": "https://www.whathifi.com/speakers/hi-fi-speakers/bowers-and-wilkins-803-d5-floorstanding-speakers",
-      "publishedAt": "2026-12-11T03:54:59.000Z",
-      "author": "",
-      "description": "Exceptional insight, effortless power and a thoroughly entertaining listen",
-      "image": "https://cdn.mos.cms.futurecdn.net/5PgS5CEDLRMwZxQx8EQNPS-2000-80.jpg",
-      "category": "喇叭",
       "articleType": "評測"
     },
     {
@@ -3030,17 +3074,6 @@
     },
     {
       "source": "TechRadar",
-      "title": "My 5 favorite Spotify Wrapped 2026 features in this year's recap — from Time Machine to Sound Status",
-      "url": "https://www.techradar.com/audio/spotify/spotify-wrapped-2026-is-live-heres-how-to-find-it-and-my-5-favorite-new-features",
-      "publishedAt": "2026-12-02T13:00:00.000Z",
-      "author": "David Nield",
-      "description": "Spotify users, you now have the opportunity to look back on the year that was, and remember what you listened to.",
-      "image": "https://cdn.mos.cms.futurecdn.net/TdCLwWkepvudMpMuAnF8Jj-2560-80.jpg",
-      "category": "其他音訊",
-      "articleType": "其他"
-    },
-    {
-      "source": "TechRadar",
       "title": "Can't find your Spotify Wrapped 2026? These tried-and-tested fixes to help it to show up",
       "url": "https://www.techradar.com/audio/spotify/spotify-wrapped-2026-not-working-try-these-3-fixes-to-help-it-show-up",
       "publishedAt": "2026-12-02T13:00:00.000Z",
@@ -3049,6 +3082,17 @@
       "image": "https://cdn.mos.cms.futurecdn.net/z8roqBoyBfedvkhv4ZryzT-2000-80.jpg",
       "category": "其他音訊",
       "articleType": "評測"
+    },
+    {
+      "source": "TechRadar",
+      "title": "My 5 favorite Spotify Wrapped 2026 features in this year's recap — from Time Machine to Sound Status",
+      "url": "https://www.techradar.com/audio/spotify/spotify-wrapped-2026-is-live-heres-how-to-find-it-and-my-5-favorite-new-features",
+      "publishedAt": "2026-12-02T13:00:00.000Z",
+      "author": "David Nield",
+      "description": "Spotify users, you now have the opportunity to look back on the year that was, and remember what you listened to.",
+      "image": "https://cdn.mos.cms.futurecdn.net/TdCLwWkepvudMpMuAnF8Jj-2560-80.jpg",
+      "category": "其他音訊",
+      "articleType": "其他"
     },
     {
       "source": "Tom's Guide",
@@ -3949,17 +3993,6 @@
       "author": "Ashley Thieme",
       "description": "The best cheap headphones just got even cheaper",
       "image": "https://cdn.mos.cms.futurecdn.net/fiyEHAjbPzPDi5d3GxmUSf-2560-80.png",
-      "category": "耳機",
-      "articleType": "其他"
-    },
-    {
-      "source": "TechRadar",
-      "title": "I’ve found the best AirPods 3 Pro deal of Cyber Monday — get in fast to nab them for an Aussie all-time low price",
-      "url": "https://www.techradar.com/audio/earbuds-airpods/ive-found-the-best-airpods-3-pro-deal-of-cyber-monday-get-in-fast-to-nab-them-for-an-aussie-all-time-low-price",
-      "publishedAt": "2026-11-30T01:17:56.000Z",
-      "author": "Max Langridge",
-      "description": "Waiting for a better Black Friday deal is a gamble — but this AU$279 AirPods Pro 3 deal proves it can pay off",
-      "image": "https://cdn.mos.cms.futurecdn.net/zzsGpSFoDmpiAXasBoTsUm-2000-80.jpg",
       "category": "耳機",
       "articleType": "其他"
     },
@@ -6875,237 +6908,6 @@
       "author": "Adam Birney",
       "description": "Cleer’s ARC 5 open-ear earbuds bring THX Certified sound, aptX Lossless, IPX7 waterproofing, and a touchscreen smart case for $219.99.",
       "image": "https://www.soundguys.com/wp-content/uploads/2026/11/cleer-arc-5-hello-screen-scaled.jpg",
-      "category": "耳機",
-      "articleType": "其他"
-    },
-    {
-      "source": "SoundGuys",
-      "title": "Bose Ultra Open Earbuds (2nd Gen) get their first Black Friday discount",
-      "url": "https://www.soundguys.com/ultra-open-earbuds-2nd-gen-deal-166508/",
-      "publishedAt": "2026-11-19T20:44:25.000Z",
-      "author": "Matt Horne",
-      "description": "The Bose Ultra Open Earbuds (2nd Gen) are down to $249 on Amazon. Get up to nine hours per charge, 28.5 hours with the case, and IPX4.",
-      "image": "https://www.soundguys.com/wp-content/uploads/2026/11/Bose-Ultra-Open-Earbuds-2nd-Gen-Featured.jpg",
-      "category": "耳機",
-      "articleType": "其他"
-    },
-    {
-      "source": "SoundGuys",
-      "title": "We've tested the new wave of USB-C wired earbuds, and these are the best to buy in 2026",
-      "url": "https://www.soundguys.com/best-wired-earbuds-under-20-10059/",
-      "publishedAt": "2026-11-19T16:25:00.000Z",
-      "author": "Adam Birney",
-      "description": "The best wired earbuds of 2026: plug-and-play USB-C picks from Sony, Bose, and more, with no charging, pairing, or dongle needed.",
-      "image": "https://www.soundguys.com/wp-content/uploads/2026/11/wired-earbuds-in-box-scaled-e1793914895171.jpg",
-      "category": "耳機",
-      "articleType": "評測"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "Take advantage of bundle discounts to build a room-filling Sony Dolby Atmos system that will put a solo soundbar to shame",
-      "url": "https://www.whathifi.com/tv-home-cinema/surround-sound-systems/take-advantage-of-bundle-discounts-to-build-a-room-filling-sony-dolby-atmos-system-that-will-put-a-solo-soundbar-to-shame",
-      "publishedAt": "2026-11-19T16:07:26.000Z",
-      "author": "Tom Parsons",
-      "description": "Save hundreds by combining Black Friday and bundle deals",
-      "image": "https://cdn.mos.cms.futurecdn.net/sQECcBo4ckxDojcNzj45SZ-1920-80.jpg",
-      "category": "Soundbar",
-      "articleType": "其他"
-    },
-    {
-      "source": "Tom's Guide",
-      "title": "Up to 40% off Shokz open-ear headphones and a further 5% off with this exclusive code",
-      "url": "https://www.tomsguide.com/sales-events/up-to-40-percent-off-shokz-open-ear-headphones-and-a-further-5-percent-off-with-this-exclusive-code",
-      "publishedAt": "2026-11-19T15:18:35.000Z",
-      "author": "Paul Hatton",
-      "description": "Treat yourself or a loved one this Black Friday",
-      "image": "https://cdn.mos.cms.futurecdn.net/iMri2UEhQuMe67runAWXuY-2000-80.png",
-      "category": "耳機",
-      "articleType": "其他"
-    },
-    {
-      "source": "SoundGuys",
-      "title": "Sony WH-1000XM6 drop to $348 in an early Black Friday deal",
-      "url": "https://www.soundguys.com/sony-xm6-black-friday-deal-166475/",
-      "publishedAt": "2026-11-19T14:36:59.000Z",
-      "author": "Matt Horne",
-      "description": "Save $112 on the Sony WH-1000XM6 on Amazon. You get excellent noise canceling, LDAC support, and up to 30 hours of battery with ANC on.",
-      "image": "https://www.soundguys.com/wp-content/uploads/2025/05/sony-wh-1000xm6-hero.jpg",
-      "category": "DAC／擴大機",
-      "articleType": "其他"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "Rega Replay vs Rega Planar 1: which budget turntable should you pick?",
-      "url": "https://www.whathifi.com/hi-fi/turntables/rega-replay-vs-rega-planar-1-which-budget-turntable-should-you-pick",
-      "publishedAt": "2026-11-19T13:11:06.000Z",
-      "author": "Harry McKerrell",
-      "description": "The battle of the budget Regas",
-      "image": "https://cdn.mos.cms.futurecdn.net/g7xTTyZcjNouyKCr4fhgpQ-1920-80.jpg",
-      "category": "黑膠／唱盤",
-      "articleType": "其他"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "I tried this streaming service – and it's a must-have for classical music fans",
-      "url": "https://www.whathifi.com/streaming-entertainment/tv-streaming-services/this-niche-streaming-service-brings-dolby-atmos-classical-concerts-to-your-living-room-and-it-blew-me-away",
-      "publishedAt": "2026-11-19T12:13:37.000Z",
-      "author": "Robyn Quick",
-      "description": "Add this one to your Liszt",
-      "image": "https://cdn.mos.cms.futurecdn.net/jhqFyRaEnDdqHnZqWpxTgM-2560-80.jpg",
-      "category": "串流播放器",
-      "articleType": "其他"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "The Volumio Rivo Ultra streaming transport promises to “set a new bar” for audio",
-      "url": "https://www.whathifi.com/hi-fi/music-streamers/the-volumio-rivo-ultra-streaming-transport-promises-to-set-a-new-bar-for-audio",
-      "publishedAt": "2026-11-19T11:51:10.000Z",
-      "author": "Joe Svetlik",
-      "description": "Costing £3500, it sits above the more compact Rivo Plus",
-      "image": "https://cdn.mos.cms.futurecdn.net/TWWAQDTZEW5Kv3MrZi6enX-2560-80.jpg",
-      "category": "串流播放器",
-      "articleType": "其他"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "Want to get into vinyl but don’t know where to start? The budget Rega Replay turntable could be the ideal diving-off point for hi-fi newbies",
-      "url": "https://www.whathifi.com/hi-fi/turntables/rega-replay",
-      "publishedAt": "2026-11-19T11:49:21.000Z",
-      "author": "",
-      "description": "Rega has brought its considerable pedigree to a new entry-level turntable – and the results are masterful.",
-      "image": "https://cdn.mos.cms.futurecdn.net/DaKPEyGBSo5njFacoVapeh-1920-80.jpg",
-      "category": "黑膠／唱盤",
-      "articleType": "其他"
-    },
-    {
-      "source": "SoundGuys",
-      "title": "Beats Studio Pro are 53% off for Black Friday",
-      "url": "https://www.soundguys.com/beats-studio-pro-headphones-deal-166415/",
-      "publishedAt": "2026-11-19T11:48:03.000Z",
-      "author": "Matt Horne",
-      "description": "Beats Studio Pro are down to $140 on Amazon. Get adaptive ANC, Transparency mode, USB-C lossless audio, and up to 40 hours of battery.",
-      "image": "https://www.soundguys.com/wp-content/uploads/2023/07/beats-studio-pro-reverse-e1690900885278.jpg",
-      "category": "耳機",
-      "articleType": "其他"
-    },
-    {
-      "source": "SoundGuys",
-      "title": "Bose's tiny SoundLink Micro (2nd Gen) is $50 off on Amazon",
-      "url": "https://www.soundguys.com/deal-bose-soundlink-micro-2nd-gen-166407/",
-      "publishedAt": "2026-11-19T11:19:44.000Z",
-      "author": "Matt Horne",
-      "description": "Bose SoundLink Micro (2nd Gen) is 39% off on Amazon. This IP67 speaker clips onto your bag with up to 12 hours of battery, now just $79.",
-      "image": "https://www.soundguys.com/wp-content/uploads/2025/09/Bose-SoundLink-Micro-2nd-Gen-9-scaled.jpeg",
-      "category": "喇叭",
-      "articleType": "其他"
-    },
-    {
-      "source": "Tom's Guide",
-      "title": "I asked ChatGPT & Gemini to find the best gifts for a drummer who loves vinyl — here’s the winner",
-      "url": "https://www.tomsguide.com/ai/i-asked-chatgpt-and-gemini-to-find-the-perfect-gifts-for-a-drummer-who-loves-vinyl-heres-the-chatbot-that-gave-me-better-recommendations",
-      "publishedAt": "2026-11-19T11:00:00.000Z",
-      "author": "Elton Jones",
-      "description": "With two of my father’s most prominent loves in mind, I tested two chatbots to see which one could give me the best Christmas gift picks worth considering.",
-      "image": "https://cdn.mos.cms.futurecdn.net/AGsshAvGWjBdNuT2o3PWXG-2560-80.jpg",
-      "category": "黑膠／唱盤",
-      "articleType": "評測"
-    },
-    {
-      "source": "SoundGuys",
-      "title": "Belkin SoundForm Dot ANC earbuds drop to $28.49 in Black Friday deal",
-      "url": "https://www.soundguys.com/belkin-soundform-dot-anc-deal-166417/",
-      "publishedAt": "2026-11-19T10:52:38.000Z",
-      "author": "Matt Horne",
-      "description": "Save $11 on the Belkin SoundForm Dot ANC on Amazon. These earbuds add ANC, multipoint, IPX5 protection, and 30 hours of battery.",
-      "image": "https://www.soundguys.com/wp-content/uploads/2026/11/Belkin-SoundForm-Dot-ANC-Featured.jpg",
-      "category": "耳機",
-      "articleType": "其他"
-    },
-    {
-      "source": "SoundGuys",
-      "title": "Samsung HW-Q600F soundbar is 24% off on Amazon",
-      "url": "https://www.soundguys.com/samsung-q600f-soundbar-amazon-deal-166396/",
-      "publishedAt": "2026-11-19T10:47:40.000Z",
-      "author": "Matt Horne",
-      "description": "The Samsung HW-Q600F soundbar is $379.99 on Amazon, bringing 3.1.2-channel Dolby Atmos, a center channel, and a wireless subwoofer for less.",
-      "image": "https://www.soundguys.com/wp-content/uploads/2026/10/Samsung-HW-Q600F-Q-Series-Soundbar-Press-Image.jpg",
-      "category": "Soundbar",
-      "articleType": "其他"
-    },
-    {
-      "source": "TechRadar",
-      "title": "Don't buy cheap old stock this Black Friday; these top-end headphone makers just released stunning new products",
-      "url": "https://www.techradar.com/audio/headphones/forget-black-friday-for-headphones-meet-two-new-wired-and-oddly-wireless-headphones-and-iems-from-the-audiophile-worlds-heavy-hitters",
-      "publishedAt": "2026-11-19T10:42:49.000Z",
-      "author": "Tom Bedford",
-      "description": "Grado and Campfire Audio have ignored the black hole that is Black Friday, and are releasing brand-new audiophile kit to get excited about.",
-      "image": "https://cdn.mos.cms.futurecdn.net/oARdtNmr6f8HJzDj6xuCWb-2000-80.jpg",
-      "category": "耳機",
-      "articleType": "新聞"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "Looking to build your first proper home cinema? This stellar value, five-star system is one to watch over Black Friday",
-      "url": "https://www.whathifi.com/tv-home-cinema/looking-to-build-your-first-proper-home-cinema-this-stellar-value-five-star-system-is-one-to-watch-over-black-friday",
-      "publishedAt": "2026-11-19T10:32:52.000Z",
-      "author": "Alastair Stevenson",
-      "description": "Featuring former and current Award-winners, we expect its price will drop even further next week",
-      "image": "https://cdn.mos.cms.futurecdn.net/45km6NRNiSwxD7tvg8Z27L-1920-80.jpg",
-      "category": "其他音訊",
-      "articleType": "其他"
-    },
-    {
-      "source": "SoundGuys",
-      "title": "Score $100 off Beats Solo 4 on-ear headphones on Amazon",
-      "url": "https://www.soundguys.com/beats-solo-4-headphones-deal-166416/",
-      "publishedAt": "2026-11-19T10:11:50.000Z",
-      "author": "Matt Horne",
-      "description": "Beats Solo 4 headphones are 50% off on Amazon, with up to 50 hours of battery, Spatial Audio, and lossless audio via USB-C or 3.5mm.",
-      "image": "https://www.soundguys.com/wp-content/uploads/2024/05/beats-solo-4-wireless-hero.jpg",
-      "category": "耳機",
-      "articleType": "其他"
-    },
-    {
-      "source": "SoundGuys",
-      "title": "Save $60 on the Sonos Play, the portable speaker built for home and away",
-      "url": "https://www.soundguys.com/sonos-play-deal-amazon-166352/",
-      "publishedAt": "2026-11-19T10:08:23.000Z",
-      "author": "Matt Horne",
-      "description": "Get $60 off the Sonos Play portable speaker on Amazon, with stereo sound, 24 hours of battery, IP67 protection, and Wi-Fi plus Bluetooth.",
-      "image": "https://www.soundguys.com/wp-content/uploads/2026/03/Sonos-Play-2-1-scaled.jpeg",
-      "category": "喇叭",
-      "articleType": "其他"
-    },
-    {
-      "source": "SoundGuys",
-      "title": "Soundcore P20i earbuds return to their all-time low of $19.92",
-      "url": "https://www.soundguys.com/soundcore-p20i-deal-166427/",
-      "publishedAt": "2026-11-19T09:47:11.000Z",
-      "author": "Matt Horne",
-      "description": "The Soundcore P20i are $19.92 on Amazon, matching their lowest price. Get 10mm drivers, 30 hours of playtime, and IPX5 protection.",
-      "image": "https://www.soundguys.com/wp-content/uploads/2026/11/Soundcore-P20i-Featured.jpg",
-      "category": "耳機",
-      "articleType": "其他"
-    },
-    {
-      "source": "SoundGuys",
-      "title": "Soundcore Space 2 ANC headphones drop under $100 for the first time",
-      "url": "https://www.soundguys.com/soundcore-space-2-deal-166425/",
-      "publishedAt": "2026-11-19T09:39:03.000Z",
-      "author": "Matt Horne",
-      "description": "Soundcore Space 2 headphones are 23% off on Amazon. Get adaptive ANC, LDAC, Bluetooth 6.1, and up to 70 hours of battery for $99.99.",
-      "image": "https://www.soundguys.com/wp-content/uploads/2026/04/anker-soundcore-space-2-on-neck-scaled.jpg",
-      "category": "耳機",
-      "articleType": "其他"
-    },
-    {
-      "source": "SoundGuys",
-      "title": "3 headphones I would buy instead of the Nothing Headphone (1) Pro",
-      "url": "https://www.soundguys.com/nothing-headphone-1-pro-alternatives-166384/",
-      "publishedAt": "2026-11-19T09:00:03.000Z",
-      "author": "Christian Thomas",
-      "description": "Interested in the Nothing Headphone (1) Pro, but not enough to buy? I've been testing headphones for 15 years; here are 3 alternatives.",
-      "image": "https://www.soundguys.com/wp-content/uploads/2026/09/nothing-headphone-1-pro-case-open.jpg",
       "category": "耳機",
       "articleType": "其他"
     }
