@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-19T20:56:07.256Z",
+  "generatedAt": "2026-12-19T21:50:52.709Z",
   "days": 30,
-  "count": 628,
+  "count": 626,
   "articles": [
     {
       "source": "BGR",
@@ -6887,28 +6887,6 @@
       "description": "The fourth and final season of the hit horror show is finally here",
       "image": "https://cdn.mos.cms.futurecdn.net/MBXVmcrT3RNtBegYcx8KcY-1920-80.jpg",
       "category": "串流播放器",
-      "articleType": "其他"
-    },
-    {
-      "source": "SoundGuys",
-      "title": "Cleer ARC 5 Gaming brings THX Spatial Audio with Head Tracking to open-ear gaming earbuds",
-      "url": "https://www.soundguys.com/cleer-arc-5-gaming-brings-thx-spatial-audio-with-head-tracking-to-open-ear-gaming-earbuds-166151/",
-      "publishedAt": "2026-11-19T21:45:34.000Z",
-      "author": "Adam Birney",
-      "description": "Cleer's ARC 5 Gaming open-ear earbuds pair THX Spatial Audio with Head Tracking, a sub-30ms USB-C dongle, and 60 hours of playback.",
-      "image": "https://www.soundguys.com/wp-content/uploads/2026/11/cleer-arc-5-gaming-hero-scaled.jpg",
-      "category": "耳機",
-      "articleType": "其他"
-    },
-    {
-      "source": "SoundGuys",
-      "title": "Cleer ARC 5 brings THX Certified sound to open-ear earbuds for $219.99",
-      "url": "https://www.soundguys.com/cleer-arc-5-open-ear-earbuds-165927/",
-      "publishedAt": "2026-11-19T21:42:41.000Z",
-      "author": "Adam Birney",
-      "description": "Cleer’s ARC 5 open-ear earbuds bring THX Certified sound, aptX Lossless, IPX7 waterproofing, and a touchscreen smart case for $219.99.",
-      "image": "https://www.soundguys.com/wp-content/uploads/2026/11/cleer-arc-5-hello-screen-scaled.jpg",
-      "category": "耳機",
       "articleType": "其他"
     }
   ]
