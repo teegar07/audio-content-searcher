@@ -1,8 +1,19 @@
 {
-  "generatedAt": "2026-12-19T00:12:11.478Z",
+  "generatedAt": "2026-12-19T01:06:32.327Z",
   "days": 30,
   "count": 646,
   "articles": [
+    {
+      "source": "BGR",
+      "title": "Don't Clean Your AirPods Without Keeping These Tips In Mind - BGR",
+      "url": "https://www.bgr.com/2346556/dont-clean-airpods-without-these-tips/",
+      "publishedAt": "2026-12-19T00:17:00.000Z",
+      "author": "Marinel Sigue",
+      "description": "Cleaning your AirPods the wrong way can muffle the sound or damage them for good. Here's what to avoid, and the method Apple actually recommends instead.",
+      "image": "https://www.bgr.com/img/gallery/dont-clean-your-airpods-without-keeping-these-tips-in-mind/l-intro-1797347165.jpg",
+      "category": "耳機",
+      "articleType": "其他"
+    },
     {
       "source": "BGR",
       "title": "How To Stop Apple CarPlay From Auto-Playing Music In Your Car - BGR",
@@ -7097,17 +7108,6 @@
       "image": "https://www.soundguys.com/wp-content/uploads/2026/09/nothing-headphone-1-pro-case-open.jpg",
       "category": "耳機",
       "articleType": "其他"
-    },
-    {
-      "source": "BGR",
-      "title": "Amazon Echo Time Review: Less Audio, More Visual - BGR",
-      "url": "https://www.bgr.com/2321333/amazon-echo-time-review/",
-      "publishedAt": "2026-11-19T01:00:00.000Z",
-      "author": "Christian de Looper",
-      "description": "Amazon's Echo Time is rather pricey for an Alexa-powered smart clock, but the touchscreen does open it up to features you won't find on an Echo Dot.",
-      "image": "https://www.bgr.com/img/gallery/amazon-echo-time-review-less-audio-more-visual/l-intro-1795045853.jpg",
-      "category": "其他音訊",
-      "articleType": "評測"
     }
   ]
 }
