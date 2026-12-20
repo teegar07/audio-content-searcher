@@ -1,8 +1,19 @@
 {
-  "generatedAt": "2026-12-19T23:48:21.855Z",
+  "generatedAt": "2026-12-20T00:37:17.975Z",
   "days": 30,
-  "count": 627,
+  "count": 628,
   "articles": [
+    {
+      "source": "TechRadar",
+      "title": "I tested Klipsch’s Dolby Atmos soundbar to see if it could compare to the likes of Sonos, and its immersive sound absolutely blew me away — here’s why I’d recommend it after days of use",
+      "url": "https://www.techradar.com/televisions/soundbars/klipsch-flexus-core-200-review",
+      "publishedAt": "2026-12-20T00:00:00.000Z",
+      "author": "",
+      "description": "The Klipsch Flexus Core 200 is a great 3.1.2 channel soundbar, and although it leaves out one crucial connectivity option, I still think it’s well worth picking up.",
+      "image": "https://cdn.mos.cms.futurecdn.net/Vrappsy28mTEnmFCtbgpAU-1920-80.jpg",
+      "category": "Soundbar",
+      "articleType": "評測"
+    },
     {
       "source": "BGR",
       "title": "Can Your Samsung Galaxy Buds Play Lossless Audio? - BGR",
