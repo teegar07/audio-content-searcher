@@ -1,8 +1,19 @@
 {
-  "generatedAt": "2026-12-20T00:37:17.975Z",
+  "generatedAt": "2026-12-20T01:49:03.818Z",
   "days": 30,
-  "count": 628,
+  "count": 629,
   "articles": [
+    {
+      "source": "TechRadar",
+      "title": "‘Gives you everything it’s got immediately, in the most unequivocal fashion’ — the Bose Lifestyle Ultra Soundbar engulfed me in energetic spatial sound that still felt satisfyingly cohesive",
+      "url": "https://www.techradar.com/televisions/soundbars/bose-lifestyle-ultra-soundbar-review",
+      "publishedAt": "2026-12-20T01:00:00.000Z",
+      "author": "",
+      "description": "The Lifestyle Ultra Soundbar represents your latest opportunity to spend a grand on a spatial audio soundbar that promises sonic fireworks — does the Bose deliver?",
+      "image": "https://cdn.mos.cms.futurecdn.net/f8tK6794dtgmjpRGcKR7B3-2560-80.jpg",
+      "category": "Soundbar",
+      "articleType": "評測"
+    },
     {
       "source": "TechRadar",
       "title": "I tested Klipsch’s Dolby Atmos soundbar to see if it could compare to the likes of Sonos, and its immersive sound absolutely blew me away — here’s why I’d recommend it after days of use",
