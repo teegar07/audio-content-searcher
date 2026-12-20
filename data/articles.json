@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-20T21:06:26.658Z",
+  "generatedAt": "2026-12-20T22:03:53.539Z",
   "days": 30,
-  "count": 611,
+  "count": 610,
   "articles": [
     {
       "source": "What Hi-Fi?",
@@ -3195,17 +3195,6 @@
     },
     {
       "source": "TechRadar",
-      "title": "My 5 favorite Spotify Wrapped 2026 features in this year's recap — from Time Machine to Sound Status",
-      "url": "https://www.techradar.com/audio/spotify/spotify-wrapped-2026-is-live-heres-how-to-find-it-and-my-5-favorite-new-features",
-      "publishedAt": "2026-12-02T13:00:00.000Z",
-      "author": "David Nield",
-      "description": "Spotify users, you now have the opportunity to look back on the year that was, and remember what you listened to.",
-      "image": "https://cdn.mos.cms.futurecdn.net/TdCLwWkepvudMpMuAnF8Jj-2560-80.jpg",
-      "category": "其他音訊",
-      "articleType": "其他"
-    },
-    {
-      "source": "TechRadar",
       "title": "Can't find your Spotify Wrapped 2026? These tried-and-tested fixes to help it to show up",
       "url": "https://www.techradar.com/audio/spotify/spotify-wrapped-2026-not-working-try-these-3-fixes-to-help-it-show-up",
       "publishedAt": "2026-12-02T13:00:00.000Z",
@@ -3214,6 +3203,17 @@
       "image": "https://cdn.mos.cms.futurecdn.net/z8roqBoyBfedvkhv4ZryzT-2000-80.jpg",
       "category": "其他音訊",
       "articleType": "評測"
+    },
+    {
+      "source": "TechRadar",
+      "title": "My 5 favorite Spotify Wrapped 2026 features in this year's recap — from Time Machine to Sound Status",
+      "url": "https://www.techradar.com/audio/spotify/spotify-wrapped-2026-is-live-heres-how-to-find-it-and-my-5-favorite-new-features",
+      "publishedAt": "2026-12-02T13:00:00.000Z",
+      "author": "David Nield",
+      "description": "Spotify users, you now have the opportunity to look back on the year that was, and remember what you listened to.",
+      "image": "https://cdn.mos.cms.futurecdn.net/TdCLwWkepvudMpMuAnF8Jj-2560-80.jpg",
+      "category": "其他音訊",
+      "articleType": "其他"
     },
     {
       "source": "Tom's Guide",
@@ -6711,17 +6711,6 @@
       "description": "The booming bass is a blessing and a curse",
       "image": "https://cdn.mos.cms.futurecdn.net/8bCALHxWbk3xKao8SASnmj-1920-80.jpg",
       "category": "Soundbar",
-      "articleType": "評測"
-    },
-    {
-      "source": "SoundGuys",
-      "title": "Cleer ARC 5 review: Feature-packed, but on the heavy side",
-      "url": "https://www.soundguys.com/cleer-arc-5-review-166232/",
-      "publishedAt": "2026-11-20T21:56:47.000Z",
-      "author": "Dave Carr",
-      "description": "The Cleer ARC 5 earbuds offer THX Spatial Audio, an open-ear design, and a touchscreen case. Are they worth $219.99? Find out in our review",
-      "image": "https://www.soundguys.com/wp-content/uploads/2026/11/Cleer-Arc-5-with-case-scaled-e1795036631885.jpg",
-      "category": "耳機",
       "articleType": "評測"
     }
   ]
