@@ -1,8 +1,195 @@
 {
-  "generatedAt": "2026-12-21T01:57:13.380Z",
+  "generatedAt": "2026-12-22T00:06:45.499Z",
   "days": 30,
-  "count": 611,
+  "count": 616,
   "articles": [
+    {
+      "source": "Engadget",
+      "title": "Samsung unveils 2027 soundbar lineup ahead of CES - Engadget",
+      "url": "https://www.engadget.com/2353144/samsung-unveils-2027-soundbar-lineup-ahead-of-ces/",
+      "publishedAt": "2026-12-21T23:00:00.000Z",
+      "author": "Lawrence Bonk",
+      "description": "Samsung's HW-Q1000J will adds “ground-level effects” like footsteps and impacts to the audio field.",
+      "image": "https://www.engadget.com/img/gallery/samsung-unveils-2027-soundbar-lineup-ahead-of-ces/l-intro-1797882895.jpg",
+      "category": "Soundbar",
+      "articleType": "新聞"
+    },
+    {
+      "source": "What Hi-Fi?",
+      "title": "Samsung’s new flagship Dolby Atmos soundbar system comes with two subwoofers – and they have a unique trick up their sleeves",
+      "url": "https://www.whathifi.com/tv-home-cinema/soundbars/samsungs-new-flagship-dolby-atmos-soundbar-system-comes-with-two-subwoofers-with-full-range-drivers-for-floor-level-sound",
+      "publishedAt": "2026-12-21T23:00:00.000Z",
+      "author": "Tom Parsons",
+      "description": "The HW-Q1000J sits above the Q990H and adds a new layer of audio",
+      "image": "https://cdn.mos.cms.futurecdn.net/xBKR2bSNCSwkdJxaqyFe7D-1600-80.jpg",
+      "category": "Soundbar",
+      "articleType": "其他"
+    },
+    {
+      "source": "SoundGuys",
+      "title": "Save $500 on the Sony HT-A5000 for a big home theater upgrade",
+      "url": "https://www.soundguys.com/sony-ht-a5000-deal-167760/",
+      "publishedAt": "2026-12-21T17:50:15.000Z",
+      "author": "Matt Horne",
+      "description": "Save $500 on the Sony HT-A5000 at Best Buy. This 5.1.2-channel soundbar brings Dolby Atmos, DTS:X, and up-firing speakers for $499.99.",
+      "image": "https://www.soundguys.com/wp-content/uploads/2026/12/Sony-HT-A5000-Featured-2.jpg",
+      "category": "Soundbar",
+      "articleType": "其他"
+    },
+    {
+      "source": "Engadget",
+      "title": "5 ways your AirPods changed with iOS 27 - Engadget",
+      "url": "https://www.engadget.com/2346275/ways-airpods-changed-with-ios-27/",
+      "publishedAt": "2026-12-21T17:45:00.000Z",
+      "author": "Erin Carson",
+      "description": "What new features does iOS 27 bring to your AirPods?",
+      "image": "https://www.engadget.com/img/gallery/5-ways-your-airpods-changed-with-ios-27/l-intro-1797326617.jpg",
+      "category": "耳機",
+      "articleType": "其他"
+    },
+    {
+      "source": "SoundGuys",
+      "title": "Turtle Beach's Stealth 500 wireless gaming headset is 17% off on Amazon",
+      "url": "https://www.soundguys.com/turtle-beach-stealth-500-xbox-deal-167755/",
+      "publishedAt": "2026-12-21T16:34:18.000Z",
+      "author": "Matt Horne",
+      "description": "Take $15 off the Turtle Beach Stealth 500 for Xbox. You get 2.4GHz wireless, Bluetooth 5.2, and up to 40 hours of battery life.",
+      "image": "https://www.soundguys.com/wp-content/uploads/2026/12/Turtle-Beach-Stealth-500-Featured-2.jpg",
+      "category": "其他音訊",
+      "articleType": "其他"
+    },
+    {
+      "source": "SoundGuys",
+      "title": "Save $81 on the JBL Live 680NC, ANC headphones with a 50-hour battery",
+      "url": "https://www.soundguys.com/jbl-live-680nc-offer-167754/",
+      "publishedAt": "2026-12-21T16:24:04.000Z",
+      "author": "Matt Horne",
+      "description": "The JBL Live 680NC (2026) are 51% off on Amazon. Adaptive ANC, LDAC, and up to 80 hours of battery for travel and long days.",
+      "image": "https://www.soundguys.com/wp-content/uploads/2026/11/JBL-Live-680NC-Featured.jpg",
+      "category": "耳機",
+      "articleType": "其他"
+    },
+    {
+      "source": "SoundGuys",
+      "title": "Save $64 on the SoundPEATS Air 5 Pro Plus LDAC earbuds",
+      "url": "https://www.soundguys.com/soundpeats-air-5-pro-plus-deal-167751/",
+      "publishedAt": "2026-12-21T15:46:08.000Z",
+      "author": "Matt Horne",
+      "description": "Get the SoundPEATS Air 5 Pro Plus for 49% off on Amazon. These ANC earbuds pair xMEMS and 10mm drivers with LDAC and aptX Lossless.",
+      "image": "https://www.soundguys.com/wp-content/uploads/2026/12/SoundPEATS-Air-5-Pro-Plus-Featured.jpg",
+      "category": "耳機",
+      "articleType": "其他"
+    },
+    {
+      "source": "What Hi-Fi?",
+      "title": "Still need a last minute gift? These Award-winning Bose earbuds can be delivered before Christmas – if you’re quick enough",
+      "url": "https://www.whathifi.com/headphones/wireless-earbuds/bose-quietcomfort-earbuds-2024-deal-december-2026",
+      "publishedAt": "2026-12-21T15:46:01.000Z",
+      "author": "Daniel Furn",
+      "description": "Give the gift of great sound and top-notch noise cancelling",
+      "image": "https://cdn.mos.cms.futurecdn.net/9CbjtszDE4uYiFuhnY7NiA-1920-80.jpg",
+      "category": "耳機",
+      "articleType": "其他"
+    },
+    {
+      "source": "The Verge",
+      "title": "The AirPods Max 2 are still down to their lowest price",
+      "url": "https://www.theverge.com/gadgets/1060151/airpods-max-2-apple-pixel-watch-pc-amd-cpu-ram-deal-sale",
+      "publishedAt": "2026-12-21T15:42:24.000Z",
+      "author": "Cameron Faulkner",
+      "description": "Plus, other great holiday deals.",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/05/AirPods-Max-2-Deal-Image.png?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "category": "耳機",
+      "articleType": "其他"
+    },
+    {
+      "source": "What Hi-Fi?",
+      "title": "Revox celebrates 50 years of Pink Floyd’s Animals with three super limited-edition hi-fi releases",
+      "url": "https://www.whathifi.com/hi-fi/revox-celebrates-50-years-of-pink-floyds-animals-with-a-limited-edition-tape-deck-turntable-and-speaker",
+      "publishedAt": "2026-12-21T15:41:19.000Z",
+      "author": "Ioan Hazell",
+      "description": "Super rare products (three different ones)",
+      "image": "https://cdn.mos.cms.futurecdn.net/qKKPyAfQdsn3E9u2dXDN7g-2560-80.jpg",
+      "category": "喇叭",
+      "articleType": "新聞"
+    },
+    {
+      "source": "What Hi-Fi?",
+      "title": "This high-end Pathos amplifier has a stunning appearance and delivers a beguiling sound performance",
+      "url": "https://www.whathifi.com/hi-fi/stereo-amplifiers/pathos-acoustics-inpol2-mkii",
+      "publishedAt": "2026-12-21T15:27:39.000Z",
+      "author": "",
+      "description": "Pathos’s InPol2 MkII is a real charmer with a distinctive appearance, clever circuit design and a sound that’s a match for anything at this level.",
+      "image": "https://cdn.mos.cms.futurecdn.net/XdujMzfRDeVDxhYZyVwaRj-1920-80.jpg",
+      "category": "DAC／擴大機",
+      "articleType": "其他"
+    },
+    {
+      "source": "SoundGuys",
+      "title": "Shokz OpenDots 2 drop back to $139.95, matching their lowest price",
+      "url": "https://www.soundguys.com/shokz-opendots-2-offer-167746/",
+      "publishedAt": "2026-12-21T14:42:32.000Z",
+      "author": "Matt Horne",
+      "description": "Take $60 off the Shokz OpenDots 2 on Amazon. These open-ear clip-on earbuds offer Dolby Audio, IP57 protection, and 40 hours of play.",
+      "image": "https://www.soundguys.com/wp-content/uploads/2026/06/wearing-shokz-opendots-2-scaled-e1780530831648.jpg",
+      "category": "耳機",
+      "articleType": "其他"
+    },
+    {
+      "source": "SoundGuys",
+      "title": "Save $110 on Bose's flagship QuietComfort Ultra Headphones (2nd Gen)",
+      "url": "https://www.soundguys.com/bose-quietcomfort-ultra-headphones-2nd-gen-white-smoke-deal-167745/",
+      "publishedAt": "2026-12-21T14:30:13.000Z",
+      "author": "Matt Horne",
+      "description": "Get Bose's best noise canceling headphones for 24% less: the QuietComfort Ultra Headphones (2nd Gen) in White Smoke are on sale.",
+      "image": "https://www.soundguys.com/wp-content/uploads/2025/09/bose-quietcomfort-ultra-2nd-gen007-scaled.jpg",
+      "category": "耳機",
+      "articleType": "其他"
+    },
+    {
+      "source": "TechRadar",
+      "title": "Don't give someone a tech-support headache for Christmas — here's how to pick a gadget they'll actually enjoy using",
+      "url": "https://www.techradar.com/tech/dont-give-someone-a-tech-support-headache-for-christmas-heres-how-to-pick-a-gadget-theyll-actually-enjoy-using",
+      "publishedAt": "2026-12-21T12:08:44.000Z",
+      "author": "Max Slater-Robins",
+      "description": "The best tech gifts are the ones people actually use",
+      "image": "https://cdn.mos.cms.futurecdn.net/wXsmpxBUUXMFSpS9s3pMrh-2560-80.jpg",
+      "category": "DAC／擴大機",
+      "articleType": "其他"
+    },
+    {
+      "source": "TechRadar",
+      "title": "Is the world ready for earbuds with eyes? AirPods with cameras are once again being touted for a 2027 launch and despite new privacy feature predictions, I’m not so sure",
+      "url": "https://www.techradar.com/audio/earbuds-airpods/airpods-or-spypods-a-new-leak-points-to-camera-equipped-apple-airpods-arriving-in-2027-and-im-not-sure-these-added-privacy-predictions-are-enough",
+      "publishedAt": "2026-12-21T11:40:33.000Z",
+      "author": "Tom Bedford",
+      "description": "For a long time now, we've been hearing rumors of camera-toting AirPods Pro, and another leaker has joined the chorus with some extra information.",
+      "image": "https://cdn.mos.cms.futurecdn.net/ptrHXwKSuqumraPcmXQonB-2560-80.jpg",
+      "category": "耳機",
+      "articleType": "新聞"
+    },
+    {
+      "source": "Tom's Guide",
+      "title": "I ran over 100 miles in the $42 JLab Go Sport ANC — forget spending more on Beats Powerbeats Pro 2 for your budget workout buds",
+      "url": "https://www.tomsguide.com/audio/headphones/jlab-go-sport-anc-review",
+      "publishedAt": "2026-12-21T05:30:00.000Z",
+      "author": "",
+      "description": "The JLab Go Sport ANC headphones offer a great combination of features for runners and gym-goers, all at an affordable price.",
+      "image": "https://cdn.mos.cms.futurecdn.net/3np7HDRDzZop9pr7UE6F9h-2560-80.jpg",
+      "category": "耳機",
+      "articleType": "評測"
+    },
+    {
+      "source": "BGR",
+      "title": "Lost Your Bose Earbuds? Your Tracking Options Are Shockingly Sparse - BGR",
+      "url": "https://www.bgr.com/2349164/bose-earbuds-tracking-methods-explained/",
+      "publishedAt": "2026-12-21T03:47:00.000Z",
+      "author": "Michael Bizzaco",
+      "description": "If you happen to misplace your wearable Bose tech, you can really only use Find My Buds, but it's only available on the Bose SoundSport Free.",
+      "image": "https://www.bgr.com/img/gallery/lost-your-bose-earbuds-your-tracking-options-are-shockingly-sparse/l-intro-1797519350.jpg",
+      "category": "耳機",
+      "articleType": "其他"
+    },
     {
       "source": "BGR",
       "title": "Your Passengers Can Control The Music On Apple CarPlay - Here's How - BGR",
@@ -68,17 +255,6 @@
       "image": "https://www.bgr.com/img/gallery/10-of-the-best-home-audio-solutions-if-you-dont-have-room-for-surround-sound/l-intro-1797366705.jpg",
       "category": "Soundbar",
       "articleType": "其他"
-    },
-    {
-      "source": "The Verge",
-      "title": "Sonos’ original Ace headphones are a great buy at $120 off",
-      "url": "https://www.theverge.com/gadgets/1059387/sonos-ace-noise-canceling-headphones-holiday-2026-deal-sale",
-      "publishedAt": "2026-12-20T14:00:00.000Z",
-      "author": "Cameron Faulkner",
-      "description": "And they’ve only gotten a lot better since launch.",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25475342/DSCF7284.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-      "category": "耳機",
-      "articleType": "新聞"
     },
     {
       "source": "TechRadar",
@@ -2150,17 +2326,6 @@
     },
     {
       "source": "TechRadar",
-      "title": "Linn 343 Exakt Integrated active speaker system review: stunningly complete and convincing floorstanders",
-      "url": "https://www.techradar.com/audio/speakers/linn-exact-integrated-active-speaker-review",
-      "publishedAt": "2026-12-08T16:00:00.000Z",
-      "author": "",
-      "description": "Linn has crammed all of its very many bespoke technologies into a remarkably compact pair of active loudspeakers with the aim of producing a system worthy of the description ‘reference’...",
-      "image": "https://cdn.mos.cms.futurecdn.net/ucnuZyjYZAe2dDna4Msmqd-2560-80.jpg",
-      "category": "喇叭",
-      "articleType": "評測"
-    },
-    {
-      "source": "TechRadar",
       "title": "Nothing unveils the Nothing Ear (Note), AI audio hardware that’s all business",
       "url": "https://www.techradar.com/ai-platforms-assistants/nothing-unveils-nothing-ear-note",
       "publishedAt": "2026-12-08T16:00:00.000Z",
@@ -2169,6 +2334,17 @@
       "image": "https://cdn.mos.cms.futurecdn.net/fUz3mWmqCDoThdhT3JFtii-1920-80.jpg",
       "category": "耳機",
       "articleType": "新聞"
+    },
+    {
+      "source": "TechRadar",
+      "title": "Linn 343 Exakt Integrated active speaker system review: stunningly complete and convincing floorstanders",
+      "url": "https://www.techradar.com/audio/speakers/linn-exact-integrated-active-speaker-review",
+      "publishedAt": "2026-12-08T16:00:00.000Z",
+      "author": "",
+      "description": "Linn has crammed all of its very many bespoke technologies into a remarkably compact pair of active loudspeakers with the aim of producing a system worthy of the description ‘reference’...",
+      "image": "https://cdn.mos.cms.futurecdn.net/ucnuZyjYZAe2dDna4Msmqd-2560-80.jpg",
+      "category": "喇叭",
+      "articleType": "評測"
     },
     {
       "source": "SoundGuys",
@@ -2458,17 +2634,6 @@
     },
     {
       "source": "TechRadar",
-      "title": "Want to get into vinyl? Win a Majority turntable-speaker combo",
-      "url": "https://www.techradar.com/audio/looking-to-get-into-vinyl-heres-your-chance-to-win-a-ready-to-play-turntable-and-speaker-starter-kit-from-majority",
-      "publishedAt": "2026-12-07T16:00:00.000Z",
-      "author": "Amelia Schwanke",
-      "description": "Be in with a chance of winning a Majority Auto Bluetooth turntable and D50X speakers.",
-      "image": "https://cdn.mos.cms.futurecdn.net/LEuCidYSyckxB5Ft7yB27a-1920-80.jpg",
-      "category": "喇叭",
-      "articleType": "其他"
-    },
-    {
-      "source": "TechRadar",
       "title": "'A small price to pay for open-back perfection': HEDD's superb new HEDDphone DX master the lows and gain five sweet stars",
       "url": "https://www.techradar.com/audio/headphones/hedd-heddphone-dx-review",
       "publishedAt": "2026-12-07T16:00:00.000Z",
@@ -2477,6 +2642,17 @@
       "image": "https://cdn.mos.cms.futurecdn.net/BbpZZgEp72o6Qxtp4j8tJ6-2327-80.jpg",
       "category": "耳機",
       "articleType": "評測"
+    },
+    {
+      "source": "TechRadar",
+      "title": "Want to get into vinyl? Win a Majority turntable-speaker combo",
+      "url": "https://www.techradar.com/audio/looking-to-get-into-vinyl-heres-your-chance-to-win-a-ready-to-play-turntable-and-speaker-starter-kit-from-majority",
+      "publishedAt": "2026-12-07T16:00:00.000Z",
+      "author": "Amelia Schwanke",
+      "description": "Be in with a chance of winning a Majority Auto Bluetooth turntable and D50X speakers.",
+      "image": "https://cdn.mos.cms.futurecdn.net/LEuCidYSyckxB5Ft7yB27a-1920-80.jpg",
+      "category": "喇叭",
+      "articleType": "其他"
     },
     {
       "source": "SoundGuys",
@@ -6602,127 +6778,6 @@
       "image": "https://www.bgr.com/img/gallery/the-5-most-common-problems-with-smart-speakers-and-how-to-fix-them/l-intro-1795030006.jpg",
       "category": "喇叭",
       "articleType": "其他"
-    },
-    {
-      "source": "TechRadar",
-      "title": "I've covered Black Friday for years — here are the 40+ early deals worth your cash today, including TVs, laptops, headphones, appliances, and more",
-      "url": "https://www.techradar.com/seasonal-sales/ive-covered-black-friday-for-years-here-are-the-40-early-deals-worth-your-cash-today-including-tvs-laptops-headphones-appliances-and-more",
-      "publishedAt": "2026-11-21T17:00:00.000Z",
-      "author": "Alex Whitelock",
-      "description": "The annual sales have already started at leading retailers",
-      "image": "https://cdn.mos.cms.futurecdn.net/qgnMJMAFECzWVQZ55eFSgK-1920-80.jpg",
-      "category": "耳機",
-      "articleType": "其他"
-    },
-    {
-      "source": "TechRadar",
-      "title": "I tested Soundcore’s new headphones and ANC doesn’t get much better at this price-point — but their middling sound quality and downgraded battery life left me thinking Nothing and Sony can do it better, at the level",
-      "url": "https://www.techradar.com/audio/wireless-headphones/anker-soundcore-space-2-pro-review",
-      "publishedAt": "2026-11-21T16:00:00.000Z",
-      "author": "",
-      "description": "Soundcore’s new headphones aren’t quite the upgrade I was hoping for, but their amazing ANC and call quality still help them to stand as a solid option.",
-      "image": "https://cdn.mos.cms.futurecdn.net/YCza38ys4nD6jstSckhs8R-1920-80.jpg",
-      "category": "耳機",
-      "articleType": "評測"
-    },
-    {
-      "source": "TechRadar",
-      "title": "Ready to join the wired earbuds trend? I already loved this affordable Sennheiser set — and they just got even cheaper",
-      "url": "https://www.techradar.com/audio/earbuds-airpods/i-already-loved-these-cheap-sennheiser-wired-earbuds-but-at-half-price-theyre-a-must-buy-heres-why-theyre-so-good",
-      "publishedAt": "2026-11-21T13:43:00.000Z",
-      "author": "Harry Padoan",
-      "description": "The Sennheiser CX 80U offer exceptional sound quality and impressive noise isolation at an ultra-affordable price.",
-      "image": "https://cdn.mos.cms.futurecdn.net/npthWChY2U3qkCPBDAwpQZ-1920-80.jpg",
-      "category": "耳機",
-      "articleType": "其他"
-    },
-    {
-      "source": "Tom's Guide",
-      "title": "I'm tracking the best Black Friday soundbar deals — here are my top 6 picks from Bose, Sonos, Marshall and more",
-      "url": "https://www.tomsguide.com/audio/im-tracking-the-best-black-friday-soundbar-deals-here-are-my-top-6-picks-from-bose-sonos-marshall-and-more",
-      "publishedAt": "2026-11-21T12:56:05.000Z",
-      "author": "Tammy Rogers",
-      "description": "Soundbar mega deals",
-      "image": "https://cdn.mos.cms.futurecdn.net/debLjoAcrzcQa6dKaoCdD4-1920-80.jpg",
-      "category": "Soundbar",
-      "articleType": "其他"
-    },
-    {
-      "source": "TechRadar",
-      "title": "Which earbuds should I buy this Black Friday? I’m an audio editor and I tested five best-selling options to find the ultimate winner",
-      "url": "https://www.techradar.com/audio/earbuds-airpods/apple-airpods-5-bose-qc-ultra-earbuds-gen-2-technics-eah-az100-nothing-ear-a-or-shokz-openfit-pro-ive-found-the-earbuds-you-should-buy-this-black-friday",
-      "publishedAt": "2026-11-21T12:00:00.000Z",
-      "author": "Becky Scarrott",
-      "description": "I put five of the best wireless earbuds of 2026 in a group test for sound, ANC, stamina and features — and one set shines above the rest",
-      "image": "https://cdn.mos.cms.futurecdn.net/goRJTnv4FztG6HmdtkLDcf-2560-80.jpg",
-      "category": "耳機",
-      "articleType": "評測"
-    },
-    {
-      "source": "Tom's Guide",
-      "title": "I've been searching for the best Black Friday earbuds deals: You can save up to $140 off Sony, Bose, Beats and more",
-      "url": "https://www.tomsguide.com/audio/earbuds/black-friday-best-earbuds-deals-november-21-2026",
-      "publishedAt": "2026-11-21T11:35:17.000Z",
-      "author": "Tammy Rogers",
-      "description": "In-ear savings for life",
-      "image": "https://cdn.mos.cms.futurecdn.net/RNBGJHKxC3SfcBrsxBvdvU-1920-80.jpg",
-      "category": "耳機",
-      "articleType": "其他"
-    },
-    {
-      "source": "BGR",
-      "title": "This Bluetooth Accessory Is One Of The Best Entertainment Solutions For Your Old Car - BGR",
-      "url": "https://www.bgr.com/2319880/bluetooth-accessories-keep-older-car/",
-      "publishedAt": "2026-11-21T10:17:00.000Z",
-      "author": "Michael Bizzaco",
-      "description": "If your existing car stereo has a 3.5mm auxiliary port, you can get the COMSOON J22 Bluetooth receiver for $17, Amazon's best-selling Bluetooth car kit.",
-      "image": "https://www.bgr.com/img/gallery/this-bluetooth-accessory-is-one-of-the-best-entertainment-solutions-for-your-old-car/l-intro-1794949847.jpg",
-      "category": "DAC／擴大機",
-      "articleType": "其他"
-    },
-    {
-      "source": "SoundGuys",
-      "title": "Ozlo Sleepbuds 2 drop to $239 with a free holiday gift",
-      "url": "https://www.soundguys.com/ozlo-sleepbuds-2-deal-black-friday-166437/",
-      "publishedAt": "2026-11-21T10:00:57.000Z",
-      "author": "Adam Birney",
-      "description": "Save $40 on the Ozlo Sleepbuds 2, now $239 with a free holiday gift. Tiny sleep earbuds with a 14-hour battery and a private alarm.",
-      "image": "https://www.soundguys.com/wp-content/uploads/2026/11/Ozlo_Angle_03-1-1-scaled.jpg",
-      "category": "耳機",
-      "articleType": "其他"
-    },
-    {
-      "source": "SoundGuys",
-      "title": "I’d skip the Sony WH-1000XM6 for these 3 Black Friday headphone deals",
-      "url": "https://www.soundguys.com/sony-wh-1000xm6-black-friday-alternatives-166340/",
-      "publishedAt": "2026-11-21T10:00:48.000Z",
-      "author": "Dave Carr",
-      "description": "Before buying the Sony WH-1000XM6 this Black Friday, I'd check these three alternatives from Sony, Bose, and Sennheiser first.",
-      "image": "https://www.soundguys.com/wp-content/uploads/2026/11/WH-1000XM6-BF-alternatives-1-scaled.jpeg",
-      "category": "耳機",
-      "articleType": "其他"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "Blu-ray vs. streaming: which is the better way to watch this 50-year-old movie?",
-      "url": "https://www.whathifi.com/streaming-entertainment/this-classic-film-just-turned-50-but-the-4k-disc-is-out-of-my-budget-should-i-turn-to-streaming",
-      "publishedAt": "2026-11-21T08:00:00.000Z",
-      "author": "Robyn Quick",
-      "description": "Enjoying this classic film in the best quality possible",
-      "image": "https://cdn.mos.cms.futurecdn.net/aTUTfLziPVPMeAYqWmAF3f-1920-80.jpg",
-      "category": "串流播放器",
-      "articleType": "其他"
-    },
-    {
-      "source": "Tom's Guide",
-      "title": "Amazon’s all-in-one cheap soundbar has a built-in subwoofer for under $250 — there's just one thing holding it back",
-      "url": "https://www.tomsguide.com/audio/soundbars/amazon-fire-tv-soundbar-plus-review",
-      "publishedAt": "2026-11-21T08:00:00.000Z",
-      "author": "",
-      "description": "The booming bass is a blessing and a curse",
-      "image": "https://cdn.mos.cms.futurecdn.net/8bCALHxWbk3xKao8SASnmj-1920-80.jpg",
-      "category": "Soundbar",
-      "articleType": "評測"
     }
   ]
 }
