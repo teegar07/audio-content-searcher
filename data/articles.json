@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-22T03:12:20.285Z",
+  "generatedAt": "2026-12-22T03:51:24.600Z",
   "days": 30,
-  "count": 615,
+  "count": 614,
   "articles": [
     {
       "source": "TechRadar",
@@ -6755,17 +6755,6 @@
       "description": "It’s the year of wired earbuds and Black Friday is the perfect time to make the switch",
       "image": "https://cdn.mos.cms.futurecdn.net/wSw7LFg3RCLHRXurbvJHnA-1920-80.jpg",
       "category": "耳機",
-      "articleType": "其他"
-    },
-    {
-      "source": "BGR",
-      "title": "Here's How Spotify's SongDNA Is The Rabbit Hole For Better Music Discovery - BGR",
-      "url": "https://www.bgr.com/2318180/spotify-songdna-is-rabbit-hole-for-better-music-discovery/",
-      "publishedAt": "2026-11-22T03:17:00.000Z",
-      "author": "Ethan Stinson",
-      "description": "Curious to learn more about the music that you're listening to on Spotify? The app's SongDNA feature will help you understand the songs.",
-      "image": "https://www.bgr.com/img/gallery/heres-how-spotifys-songdna-is-the-rabbit-hole-for-better-music-discovery/l-intro-1794856305.jpg",
-      "category": "其他音訊",
       "articleType": "其他"
     }
   ]
