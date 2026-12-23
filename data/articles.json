@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-23T02:04:08.134Z",
+  "generatedAt": "2026-12-23T03:14:28.435Z",
   "days": 30,
-  "count": 616,
+  "count": 603,
   "articles": [
     {
       "source": "SoundGuys",
@@ -3536,17 +3536,6 @@
     },
     {
       "source": "TechRadar",
-      "title": "Can't find your Spotify Wrapped 2026? These tried-and-tested fixes to help it to show up",
-      "url": "https://www.techradar.com/audio/spotify/spotify-wrapped-2026-not-working-try-these-3-fixes-to-help-it-show-up",
-      "publishedAt": "2026-12-02T13:00:00.000Z",
-      "author": "Mark Wilson",
-      "description": "Spotify Wrapped 2026 is rolling out now, but what if you can't see your recap? Try these potential fixes to help you join the party.",
-      "image": "https://cdn.mos.cms.futurecdn.net/z8roqBoyBfedvkhv4ZryzT-2000-80.jpg",
-      "category": "其他音訊",
-      "articleType": "評測"
-    },
-    {
-      "source": "TechRadar",
       "title": "My 5 favorite Spotify Wrapped 2026 features in this year's recap — from Time Machine to Sound Status",
       "url": "https://www.techradar.com/audio/spotify/spotify-wrapped-2026-is-live-heres-how-to-find-it-and-my-5-favorite-new-features",
       "publishedAt": "2026-12-02T13:00:00.000Z",
@@ -3555,6 +3544,17 @@
       "image": "https://cdn.mos.cms.futurecdn.net/TdCLwWkepvudMpMuAnF8Jj-2560-80.jpg",
       "category": "其他音訊",
       "articleType": "其他"
+    },
+    {
+      "source": "TechRadar",
+      "title": "Can't find your Spotify Wrapped 2026? These tried-and-tested fixes to help it to show up",
+      "url": "https://www.techradar.com/audio/spotify/spotify-wrapped-2026-not-working-try-these-3-fixes-to-help-it-show-up",
+      "publishedAt": "2026-12-02T13:00:00.000Z",
+      "author": "Mark Wilson",
+      "description": "Spotify Wrapped 2026 is rolling out now, but what if you can't see your recap? Try these potential fixes to help you join the party.",
+      "image": "https://cdn.mos.cms.futurecdn.net/z8roqBoyBfedvkhv4ZryzT-2000-80.jpg",
+      "category": "其他音訊",
+      "articleType": "評測"
     },
     {
       "source": "Tom's Guide",
@@ -3931,17 +3931,6 @@
       "articleType": "新聞"
     },
     {
-      "source": "BGR",
-      "title": "Do This If You Want Your Projector's Bluetooth Audio To Stop Lagging - BGR",
-      "url": "https://www.bgr.com/2326559/how-to-avoid-bluetooth-projector-audio-lag/",
-      "publishedAt": "2026-11-30T18:17:00.000Z",
-      "author": "Michael Bizzaco",
-      "description": "Bluetooth speakers upgrade your home projector sound quality, but they also introduce lag. You can often stop that problem in its tracks using re-syncing tools.",
-      "image": "https://www.bgr.com/img/gallery/do-this-if-you-want-your-projectors-bluetooth-audio-to-stop-lagging/l-intro-1795532560.jpg",
-      "category": "喇叭",
-      "articleType": "其他"
-    },
-    {
       "source": "TechRadar",
       "title": "These Sennheiser wired earbuds are the best cheap set I’ve ever tested, and now is your final chance to get them at a record-low price",
       "url": "https://www.techradar.com/audio/earbuds-airpods/last-chance-get-the-greatest-cheap-wired-earbuds-ive-ever-tested-at-a-record-low-price-before-cyber-monday-ends",
@@ -4126,17 +4115,6 @@
       "description": "A banger of a Bose bargain",
       "image": "https://cdn.mos.cms.futurecdn.net/jVvuTAu5oGUj476yZZM9wi-1920-80.jpg",
       "category": "喇叭",
-      "articleType": "其他"
-    },
-    {
-      "source": "BGR",
-      "title": "6 Cheap Skullcandy Audio Gadgets Actually Worth Buying - BGR",
-      "url": "https://www.bgr.com/2328906/best-cheap-skullcandy-audio-gadgets-worth-buying/",
-      "publishedAt": "2026-11-30T15:02:00.000Z",
-      "author": "Asad Khan",
-      "description": "Not all cheap Skullcandy audio gadgets are actually worth buying, but some definitely fit the bill if you're willing to compromise on some features, like ANC.",
-      "image": "https://www.bgr.com/img/gallery/6-cheap-skullcandy-audio-gadgets-actually-worth-buying/l-intro-1795646740.jpg",
-      "category": "其他音訊",
       "articleType": "其他"
     },
     {
@@ -4459,17 +4437,6 @@
       "articleType": "其他"
     },
     {
-      "source": "BGR",
-      "title": "Your Bose SoundLink Is An Extra Speaker Away From Stereo Sound - BGR",
-      "url": "https://www.bgr.com/2327861/how-bose-soundlink-extra-speaker-stereo-sound/",
-      "publishedAt": "2026-11-29T15:47:00.000Z",
-      "author": "Ethan Stinson",
-      "description": "If you've invested in one Bose SoundLink Max speaker, then you're already halfway to filling your home with your favorite music in stereo.",
-      "image": "https://www.bgr.com/img/gallery/your-bose-soundlink-is-an-extra-speaker-away-from-stereo-sound/l-intro-1795614419.jpg",
-      "category": "喇叭",
-      "articleType": "其他"
-    },
-    {
       "source": "SoundGuys",
       "title": "Shokz OpenRun Pro 2 Mini running headphones are $55 off",
       "url": "https://www.soundguys.com/shokz-openrun-pro-2-mini-deal-166975/",
@@ -4591,17 +4558,6 @@
       "articleType": "其他"
     },
     {
-      "source": "BGR",
-      "title": "5 Workout Headphones To Buy Instead Of AirPods - BGR",
-      "url": "https://www.bgr.com/2327137/workout-headphones-should-buy-instead-airpods/",
-      "publishedAt": "2026-11-28T21:17:00.000Z",
-      "author": "José Adorno",
-      "description": "AirPods are't for everyone. Good alternatives include audio headwear from Apple-owned Beats, as well as competitors Sony, and JLab.",
-      "image": "https://www.bgr.com/img/gallery/5-workout-headphones-to-buy-instead-of-airpods/l-intro-1795549945.jpg",
-      "category": "耳機",
-      "articleType": "其他"
-    },
-    {
       "source": "TechRadar",
       "title": "Walmart's Black Friday event ends tomorrow — see the 20 best last chance deals on TVs, appliances, laptops, headphones, ahead of Cyber Monday",
       "url": "https://www.techradar.com/seasonal-sales/walmarts-black-friday-event-ends-tomorrow-see-the-20-best-last-chance-deals-on-tvs-appliances-laptops-headphones-ahead-of-cyber-monday",
@@ -4632,17 +4588,6 @@
       "description": "Save $120 on Skullcandy Crusher ANC 2 noise canceling headphones on Amazon, within $5 of their lowest price, this Black Friday season.",
       "image": "https://www.soundguys.com/wp-content/uploads/2023/05/skullcandy-crusher-anc-2-with-phone-scaled.jpg",
       "category": "耳機",
-      "articleType": "其他"
-    },
-    {
-      "source": "BGR",
-      "title": "8 Essential Audio Upgrades That Actually Make Gaming Better - BGR",
-      "url": "https://www.bgr.com/2326604/audio-upgrades-essential-make-gaming-better/",
-      "publishedAt": "2026-11-28T15:02:00.000Z",
-      "author": "Joe Hindy",
-      "description": "Audio is an essential part of your gaming setup at the enthusiast level, but even some more basic purchases can vastly improve your experience in any game.",
-      "image": "https://www.bgr.com/img/gallery/8-essential-audio-upgrades-that-actually-make-gaming-better/l-intro-1795534409.jpg",
-      "category": "其他音訊",
       "articleType": "其他"
     },
     {
@@ -4732,17 +4677,6 @@
       "image": "https://cdn.mos.cms.futurecdn.net/UTHnxGKfJ9a3c4vv739nkk-2560-80.jpg",
       "category": "串流播放器",
       "articleType": "其他"
-    },
-    {
-      "source": "BGR",
-      "title": "Nothing's New Earbuds Aren't For Music - Here's What They Do Instead - BGR",
-      "url": "https://www.bgr.com/2329441/nothing-ear-note-earbuds-explained/",
-      "publishedAt": "2026-11-27T21:32:00.000Z",
-      "author": "Jonathan Sayers",
-      "description": "Nothing's new earbuds, the Ear (note) are designed with AI technology that will generate a transcription of your conversations as well as let you record.",
-      "image": "https://www.bgr.com/img/gallery/nothings-new-earbuds-arent-for-music-heres-what-they-do-instead/l-intro-1795789536.jpg",
-      "category": "耳機",
-      "articleType": "新聞"
     },
     {
       "source": "What Hi-Fi?",
@@ -4841,17 +4775,6 @@
       "description": "I seriously rate this streaming set-up",
       "image": "https://cdn.mos.cms.futurecdn.net/aAGzjQQm9X3mjMt5udPieS-2560-80.jpg",
       "category": "喇叭",
-      "articleType": "其他"
-    },
-    {
-      "source": "BGR",
-      "title": "6 Ways To Find New Songs With Apple Music - BGR",
-      "url": "https://www.bgr.com/2322510/ways-find-new-songs-apple-music/",
-      "publishedAt": "2026-11-27T17:17:00.000Z",
-      "author": "José Adorno",
-      "description": "Apple's music service has many corners designed to discover new sounds, including related artists, similar songs, and even Siri playlists.",
-      "image": "https://www.bgr.com/img/gallery/6-ways-to-find-new-songs-with-apple-music/l-intro-1795124490.jpg",
-      "category": "其他音訊",
       "articleType": "其他"
     },
     {
@@ -5009,17 +4932,6 @@
       "articleType": "其他"
     },
     {
-      "source": "BGR",
-      "title": "What To Do If Your Wireless Headphones Stop Holding A Charge - BGR",
-      "url": "https://www.bgr.com/2325578/what-to-do-wireless-headphones-stop-holding-charge/",
-      "publishedAt": "2026-11-27T13:47:00.000Z",
-      "author": "Suzanne Bonnett",
-      "description": "If your wireless headphones won't hold a charge anymore, check for problems with the hardware and software before replacing them.",
-      "image": "https://www.bgr.com/img/gallery/what-to-do-if-your-wireless-headphones-stop-holding-a-charge/l-intro-1795461076.jpg",
-      "category": "耳機",
-      "articleType": "其他"
-    },
-    {
       "source": "What Hi-Fi?",
       "title": "Over two-thirds of our readers want hi-fi separates Black Friday deals – these are the nine best I’ve spotted",
       "url": "https://www.whathifi.com/hi-fi/black-friday-hifi-separates-2026",
@@ -5139,17 +5051,6 @@
       "image": "https://cdn.mos.cms.futurecdn.net/AkWPJuZsiuAoJNTjio5nVL-1175-80.jpg",
       "category": "耳機",
       "articleType": "新聞"
-    },
-    {
-      "source": "BGR",
-      "title": "4 Earbuds With Helpful Sleep Features - BGR",
-      "url": "https://www.bgr.com/2318889/earbuds-helpful-sleeping-features/",
-      "publishedAt": "2026-11-27T10:17:00.000Z",
-      "author": "Suzanne Bonnett",
-      "description": "Getting a good night's sleep can be tough, but tech can make the difference. The best earbuds with helpful sleep features include models from Anker and Ozlo.",
-      "image": "https://www.bgr.com/img/gallery/4-earbuds-with-helpful-sleep-features/l-intro-1794917956.jpg",
-      "category": "耳機",
-      "articleType": "其他"
     },
     {
       "source": "What Hi-Fi?",
@@ -5691,17 +5592,6 @@
       "articleType": "評測"
     },
     {
-      "source": "BGR",
-      "title": "Tidal Just Went Further Than Spotify Ever Has On AI-Generated Music - BGR",
-      "url": "https://www.bgr.com/2328627/tidal-went-further-than-spotify-ai-generated-music/",
-      "publishedAt": "2026-11-25T20:47:00.000Z",
-      "author": "Joshua Hawkins",
-      "description": "Almost half the music submitted to Tidal over a three-month period was made entirely by AI. The company is now taking drastic action.",
-      "image": "https://www.bgr.com/img/gallery/tidal-just-went-further-than-spotify-ever-has-on-ai-generated-music/l-intro-1795636824.jpg",
-      "category": "其他音訊",
-      "articleType": "其他"
-    },
-    {
       "source": "SoundGuys",
       "title": "Apple AirPods Max 2 review: Whatever happened to thinking different?",
       "url": "https://www.soundguys.com/apple-airpods-max-2-review-155613/",
@@ -6172,17 +6062,6 @@
       "description": "And it includes several Product of the Year winners",
       "image": "https://cdn.mos.cms.futurecdn.net/EU2QQPM8ePBZvdJV6WNjCj-1376-80.png",
       "category": "其他音訊",
-      "articleType": "其他"
-    },
-    {
-      "source": "BGR",
-      "title": "8 Of The Best Yamaha Home Audio Speakers - BGR",
-      "url": "https://www.bgr.com/2325390/best-yamaha-home-audio-speakers/",
-      "publishedAt": "2026-11-24T15:02:00.000Z",
-      "author": "Branden Lizardi",
-      "description": "Yamaha has built its reputation on incredible audio hardware, and while its not inexpensive, the premium you pay unlocks incredible sound quality.",
-      "image": "https://www.bgr.com/img/gallery/8-of-the-best-yamaha-home-audio-speakers/l-intro-1795455749.jpg",
-      "category": "喇叭",
       "articleType": "其他"
     },
     {
@@ -6756,28 +6635,6 @@
       "image": "https://cdn.mos.cms.futurecdn.net/U3FD6SVKJVuqxoUmx4Nyx-1920-80.jpg",
       "category": "黑膠／唱盤",
       "articleType": "評測"
-    },
-    {
-      "source": "BGR",
-      "title": "The Wireless Earbud Battery Problem That Still Isn't Solved - BGR",
-      "url": "https://www.bgr.com/2322215/wireless-earbud-battery-problem-isnt-solved/",
-      "publishedAt": "2026-11-23T03:47:00.000Z",
-      "author": "Michael Bizzaco",
-      "description": "Wireless earbuds are steadily becoming the go-to way to consume audio on mobile devices, but they still come with a huge, so far unsolved, battery problem.",
-      "image": "https://www.bgr.com/img/gallery/the-wireless-earbud-battery-problem-that-still-isnt-solved/l-intro-1795115437.jpg",
-      "category": "耳機",
-      "articleType": "其他"
-    },
-    {
-      "source": "BGR",
-      "title": "This Open-Source App Lets You Use Your AirPods As A Mouse - BGR",
-      "url": "https://www.bgr.com/2322343/use-airpods-as-mouse-air-cursor-app/",
-      "publishedAt": "2026-11-23T02:47:00.000Z",
-      "author": "Ethan Stinson",
-      "description": "An open-source app can put the motion sensors in your AirPods to use as a mostly hands-free alternative to a mouse or trackpad.",
-      "image": "https://www.bgr.com/img/gallery/this-open-source-app-lets-you-use-your-airpods-as-a-mouse/l-intro-1795119415.jpg",
-      "category": "耳機",
-      "articleType": "其他"
     }
   ]
 }
