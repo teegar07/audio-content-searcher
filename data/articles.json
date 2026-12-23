@@ -1,8 +1,239 @@
 {
-  "generatedAt": "2026-12-23T03:14:28.435Z",
+  "generatedAt": "2026-12-23T22:35:19.137Z",
   "days": 30,
-  "count": 603,
+  "count": 610,
   "articles": [
+    {
+      "source": "Tom's Guide",
+      "title": "Forget the all-glass iPhone 20 Pro: AirPods with cameras could be Apple's 'flagship AI device' in 2027",
+      "url": "https://www.tomsguide.com/audio/airpods/airpods-with-cameras-could-be-apples-flagship-ai-device-in-2027-before-smart-glasses",
+      "publishedAt": "2026-12-23T21:36:12.000Z",
+      "author": "Scott Younker",
+      "description": "Analyst predicts Apple will lean big on camera-laden AirPods in 2027",
+      "image": "https://cdn.mos.cms.futurecdn.net/xJ4RUY5FK6sWykcPS2s8tS-2000-80.jpg",
+      "category": "耳機",
+      "articleType": "其他"
+    },
+    {
+      "source": "SoundGuys",
+      "title": "How SLAM and ANC are reshaping Audeze's headphones, from gaming headsets to studio flagships",
+      "url": "https://www.soundguys.com/audeze-slam-anc-headphone-lineup-166442/",
+      "publishedAt": "2026-12-23T19:53:20.000Z",
+      "author": "Adam Birney",
+      "description": "Audeze’s SLAM acoustic tech and new ANC now span its lineup, from the Maxwell 2 ANC gaming headset to the LCD-5s. Here’s how they work.",
+      "image": "https://www.soundguys.com/wp-content/uploads/2026/11/01_Header__MAXWELL_2-ANC_3QRTR__527-1-scaled.jpg",
+      "category": "耳機",
+      "articleType": "其他"
+    },
+    {
+      "source": "TechRadar",
+      "title": "11 holiday party tech essentials to get everyone rockin' around the Christmas tree — from party speakers to instant cameras to colorful lighting",
+      "url": "https://www.techradar.com/tech/11-holiday-party-tech-essentials-to-get-everyone-rockin-around-the-christmas-tree-from-party-speakers-to-instant-cameras-to-colorful-lighting",
+      "publishedAt": "2026-12-23T17:34:58.000Z",
+      "author": "John McCann",
+      "description": "If you're hosting a party this holiday season, these tech essentials will help it go off without a hitch",
+      "image": "https://cdn.mos.cms.futurecdn.net/cpinYGMZj9ukKxDsB9w7Bc-1920-80.jpg",
+      "category": "喇叭",
+      "articleType": "其他"
+    },
+    {
+      "source": "TechRadar",
+      "title": "The best tech gifts for travel fans — from headphones to instant cameras to smarter charging",
+      "url": "https://www.techradar.com/tech/the-best-tech-gifts-for-travel-fans-from-headphones-to-instant-cameras-to-smarter-charging",
+      "publishedAt": "2026-12-23T17:34:55.000Z",
+      "author": "John McCann",
+      "description": "Our top tech picks for those who love to be on the move",
+      "image": "https://cdn.mos.cms.futurecdn.net/zhsSGFp5LyzNKeSW5Ze4JY-1920-80.jpg",
+      "category": "耳機",
+      "articleType": "其他"
+    },
+    {
+      "source": "TechRadar",
+      "title": "I tested the Apple HomePod mini 2 with Siri AI: 6 years on, Apple’s small speaker looks and sounds as good as ever, but a 50% price jump isn't matched by game-changing upgrades",
+      "url": "https://www.techradar.com/home/smart-speakers/apple-homepod-mini-2-review",
+      "publishedAt": "2026-12-23T17:27:24.000Z",
+      "author": "",
+      "description": "The HomePod mini 2 is an excellent Apple smart speaker that looks better than ever, but its increased price puts it in competition with better-sounding rivals.",
+      "image": "https://cdn.mos.cms.futurecdn.net/hJeNTFb97JhpxVHUunvUMP-2364-80.jpg",
+      "category": "喇叭",
+      "articleType": "評測"
+    },
+    {
+      "source": "SoundGuys",
+      "title": "TCL's 580W Q65H soundbar with a wireless subwoofer is 29% off",
+      "url": "https://www.soundguys.com/tcl-q65h-deal-167818/",
+      "publishedAt": "2026-12-23T16:18:55.000Z",
+      "author": "Matt Horne",
+      "description": "Save $100 on the TCL Q65H on Amazon. The 5.1-channel soundbar has Dolby Atmos, DTS:X, room calibration, and a wireless subwoofer.",
+      "image": "https://www.soundguys.com/wp-content/uploads/2026/12/TCL-Q65H-Soundbar-Lifestyle-Featured.jpg",
+      "category": "Soundbar",
+      "articleType": "其他"
+    },
+    {
+      "source": "TechRadar",
+      "title": "On paper these are the ultimate creative headphones; on your head, not so much",
+      "url": "https://www.techradar.com/audio/wireless-headphones/lewitt-lw6-review",
+      "publishedAt": "2026-12-23T16:00:00.000Z",
+      "author": "",
+      "description": "The Lewitt LW6 offer loads of features that a creative professional might need, but they fall short in a few major ways.",
+      "image": "https://cdn.mos.cms.futurecdn.net/EBG6Hs5jS5AfHArHJ5JNuJ-2103-80.jpg",
+      "category": "耳機",
+      "articleType": "評測"
+    },
+    {
+      "source": "What Hi-Fi?",
+      "title": "Bigger OLEDs, improved RGB Mini LEDs and upgraded Dolby Atmos soundbars – here's what to expect from CES 2027",
+      "url": "https://www.whathifi.com/av/bigger-oleds-improved-rgb-mini-leds-and-upgraded-dolby-atmos-soundbars-heres-what-to-expect-from-ces-2027",
+      "publishedAt": "2026-12-23T15:39:16.000Z",
+      "author": "Lewis Empson",
+      "description": "Big AV announcements inbound...",
+      "image": "https://cdn.mos.cms.futurecdn.net/6ekameEgHxRjsiTJM8VZ2W-2560-80.jpg",
+      "category": "Soundbar",
+      "articleType": "新聞"
+    },
+    {
+      "source": "SoundGuys",
+      "title": "Half-price SoundPEATS Cove Pro ANC headphones hit an all-time low",
+      "url": "https://www.soundguys.com/soundpeats-cove-pro-deal-167813/",
+      "publishedAt": "2026-12-23T15:20:30.000Z",
+      "author": "Matt Horne",
+      "description": "Save $20 on the SoundPEATS Cove Pro on Amazon. They offer hybrid noise canceling, LDAC, and up to 58 hours of playback with ANC on.",
+      "image": "https://www.soundguys.com/wp-content/uploads/2026/12/SoundPEATS-Cove-Pro-Lifestyle-Featured.jpg",
+      "category": "耳機",
+      "articleType": "其他"
+    },
+    {
+      "source": "The Verge",
+      "title": "Pikmin 4 is one of Nintendo’s best Switch games, and it’s $20 off",
+      "url": "https://www.theverge.com/gadgets/1061429/pikmin-4-nintendo-switch-2-airpods-pro-3-deal-sale",
+      "publishedAt": "2026-12-23T15:15:42.000Z",
+      "author": "Cameron Faulkner",
+      "description": "Woot is also discounting a slate of Pokémon-themed instant cameras.",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/vergepikmin4.png?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "category": "耳機",
+      "articleType": "其他"
+    },
+    {
+      "source": "SoundGuys",
+      "title": "We said to wait for a Bose Sport Open Earbuds sale, and it's here",
+      "url": "https://www.soundguys.com/bose-sport-open-earbuds-deal-167809/",
+      "publishedAt": "2026-12-23T14:56:43.000Z",
+      "author": "Matt Horne",
+      "description": "Save $50 on the Bose Sport Open Earbuds on Amazon. They beat their battery rating in our testing and stay open to the world around you.",
+      "image": "https://www.soundguys.com/wp-content/uploads/2026/10/Bose-Sport-Open-Earbuds-2-2-scaled.jpeg",
+      "category": "耳機",
+      "articleType": "其他"
+    },
+    {
+      "source": "SoundGuys",
+      "title": "Get party-ready for New Year's Eve with $100 off the JBL Xtreme 5",
+      "url": "https://www.soundguys.com/jbl-xtreme-5-deal-167808/",
+      "publishedAt": "2026-12-23T14:43:15.000Z",
+      "author": "Matt Horne",
+      "description": "The JBL Xtreme 5 drops to $299.95 on Amazon. It's our pick for the best portable JBL party speaker, with big bass and all-day battery.",
+      "image": "https://www.soundguys.com/wp-content/uploads/2026/04/JBL-Xtreme-5-4-scaled.jpeg",
+      "category": "喇叭",
+      "articleType": "其他"
+    },
+    {
+      "source": "SoundGuys",
+      "title": "Sennheiser's 56-hour Momentum 4 headphones are $122 off",
+      "url": "https://www.soundguys.com/sennheiser-momentum-4-amazon-deal-167807/",
+      "publishedAt": "2026-12-23T14:31:41.000Z",
+      "author": "Matt Horne",
+      "description": "Sennheiser's Momentum 4 Wireless are 41% off on Amazon. They ran for over 56 hours with noise canceling on in our standard battery test.",
+      "image": "https://www.soundguys.com/wp-content/uploads/2022/08/sennheiser-momentum-4-wireless-stand-1-e1661526609208.jpg",
+      "category": "耳機",
+      "articleType": "其他"
+    },
+    {
+      "source": "The Verge",
+      "title": "Meta is glasslighting me on smart glasses privacy",
+      "url": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
+      "publishedAt": "2026-12-23T12:30:00.000Z",
+      "author": "Victoria Song",
+      "description": "Did you know Meta redacts bystander facial and audio data? Me neither.",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/257980_Meta_Ray-Ban_Display_AKrales_0220.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "category": "DAC／擴大機",
+      "articleType": "其他"
+    },
+    {
+      "source": "TechRadar",
+      "title": "14 top tech deals in the Amazon Christmas sale — Kindles, headphones, Fitbit, appliances, smart home, tech, and more",
+      "url": "https://www.techradar.com/seasonal-sales/14-top-tech-deals-in-the-amazon-christmas-sale-kindles-headphones-fitbit-appliances-smart-home-tech-and-more",
+      "publishedAt": "2026-12-23T12:29:20.000Z",
+      "author": "James Pickard",
+      "description": "With next-day delivery available for Prime members",
+      "image": "https://cdn.mos.cms.futurecdn.net/wZNSj6XQpR36UXp2Rk2K6f-2560-80.jpg",
+      "category": "耳機",
+      "articleType": "其他"
+    },
+    {
+      "source": "TechRadar",
+      "title": "I use Spotify’s Daily Mix every day, but I think this new feature makes it redundant",
+      "url": "https://www.techradar.com/audio/spotify/spotifys-offering-you-yet-another-way-to-edit-your-playlists-and-this-one-could-make-daily-mix-redundant",
+      "publishedAt": "2026-12-23T12:11:28.000Z",
+      "author": "Tom Bedford",
+      "description": "Spotify is rolling out playlist Actions, which let you automate specific changes to your 'list, and could make Daily Mixes a thing of the past.",
+      "image": "https://cdn.mos.cms.futurecdn.net/Yun3kDt3wnpcQxHd4jNzb5-2560-80.jpg",
+      "category": "其他音訊",
+      "articleType": "其他"
+    },
+    {
+      "source": "What Hi-Fi?",
+      "title": "Samsung Display unveils its biggest and brightest QD-OLED panels yet – and they’re coming sooner than you might expect",
+      "url": "https://www.whathifi.com/tv-home-cinema/televisions/samsung-display-unveils-its-biggest-and-brightest-qd-oled-panels-yet-and-theyre-coming-sooner-than-you-might-expect",
+      "publishedAt": "2026-12-23T11:49:39.000Z",
+      "author": "Lewis Empson",
+      "description": "Zero Gap is the latest OLED innovation…",
+      "image": "https://cdn.mos.cms.futurecdn.net/hf7bEWp2thFRaGKGvY8eKE-2560-80.jpg",
+      "category": "其他音訊",
+      "articleType": "新聞"
+    },
+    {
+      "source": "TechRadar",
+      "title": "It's not too late! Order on Prime by end of today and their headphones or earbuds will arrive for Christmas — and some deals are lower than Black Friday!",
+      "url": "https://www.techradar.com/audio/wireless-headphones/last-minute-christmas-headphones-gifts",
+      "publishedAt": "2026-12-23T11:40:32.000Z",
+      "author": "Becky Scarrott",
+      "description": "Shhh. They never need to know…",
+      "image": "https://cdn.mos.cms.futurecdn.net/gBnX7eV9DmJqQnif4C7rDF-2560-80.jpg",
+      "category": "耳機",
+      "articleType": "其他"
+    },
+    {
+      "source": "What Hi-Fi?",
+      "title": "Sony’s revived Walkman headphones are more fashion statement than audio must-have, but I’m addicted to them",
+      "url": "https://www.whathifi.com/headphones/wired-headphones/sonys-revived-walkman-headphones-are-more-fashion-statement-than-audio-must-have-but-im-addicted-to-them",
+      "publishedAt": "2026-12-23T10:44:34.000Z",
+      "author": "Kashfia Kabir",
+      "description": "The MDR-3R’s lightweight, retro-chic design is hard to ignore",
+      "image": "https://cdn.mos.cms.futurecdn.net/gr5BEeWqgabjKqrTJt5apZ-2560-80.jpg",
+      "category": "耳機",
+      "articleType": "其他"
+    },
+    {
+      "source": "What Hi-Fi?",
+      "title": "It turns out that Sonos soundbars do have movie and music modes – it’s just that you can’t see them",
+      "url": "https://www.whathifi.com/tv-home-cinema/soundbars/it-turns-out-that-sonos-soundbars-do-have-movie-and-music-modes-its-just-that-you-cant-see-them",
+      "publishedAt": "2026-12-23T09:00:00.000Z",
+      "author": "Tom Parsons",
+      "description": "Two tunings, no presets",
+      "image": "https://cdn.mos.cms.futurecdn.net/HY5EMk3evmtVqVenDqCQdP-1352-80.jpg",
+      "category": "Soundbar",
+      "articleType": "其他"
+    },
+    {
+      "source": "What Hi-Fi?",
+      "title": "A huge change for hi-fi’s biggest show, fixing turntables, turning 50 and more – What Hi-Fi? reveals its 2026 highlights",
+      "url": "https://www.whathifi.com/av/a-huge-change-for-hi-fis-biggest-show-fixing-turntables-turning-50-and-more-what-hi-fi-reveals-its-2026-highlights",
+      "publishedAt": "2026-12-23T07:00:00.000Z",
+      "author": "Alastair Stevenson",
+      "description": "It’s been a rollercoaster ride for hi-fi and home cinema fans this year",
+      "image": "https://cdn.mos.cms.futurecdn.net/NHRvfF4qpDXgWWB4oKQxoa-2560-80.jpg",
+      "category": "黑膠／唱盤",
+      "articleType": "其他"
+    },
     {
       "source": "SoundGuys",
       "title": "Save 52% on Baseus BC2s clip-on earbuds with our exclusive code",
@@ -2479,15 +2710,15 @@
       "articleType": "其他"
     },
     {
-      "source": "TechRadar",
-      "title": "Nothing unveils the Nothing Ear (Note), AI audio hardware that’s all business",
-      "url": "https://www.techradar.com/ai-platforms-assistants/nothing-unveils-nothing-ear-note",
+      "source": "The Verge",
+      "title": "Nothing’s Ear Note is a meeting recorder in a nice pair of headphones",
+      "url": "https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones",
       "publishedAt": "2026-12-08T16:00:00.000Z",
-      "author": "Lance Ulanoff",
-      "description": "The Nothing Ear (Note) are high-powered Bluetooth earbuds that are also an AI audio-recording and transcription device, made for the prosumer business market.",
-      "image": "https://cdn.mos.cms.futurecdn.net/fUz3mWmqCDoThdhT3JFtii-1920-80.jpg",
+      "author": "David Pierce",
+      "description": "Recording and summarizing your meetings is a winning AI use case — and Nothing thinks it has a better way to pull it off.",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Ear-note_GROUP-RENDER_WHITE_A_V4_16X9.jpg?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
       "category": "耳機",
-      "articleType": "新聞"
+      "articleType": "其他"
     },
     {
       "source": "TechRadar",
@@ -2499,6 +2730,17 @@
       "image": "https://cdn.mos.cms.futurecdn.net/ucnuZyjYZAe2dDna4Msmqd-2560-80.jpg",
       "category": "喇叭",
       "articleType": "評測"
+    },
+    {
+      "source": "TechRadar",
+      "title": "Nothing unveils the Nothing Ear (Note), AI audio hardware that’s all business",
+      "url": "https://www.techradar.com/ai-platforms-assistants/nothing-unveils-nothing-ear-note",
+      "publishedAt": "2026-12-08T16:00:00.000Z",
+      "author": "Lance Ulanoff",
+      "description": "The Nothing Ear (Note) are high-powered Bluetooth earbuds that are also an AI audio-recording and transcription device, made for the prosumer business market.",
+      "image": "https://cdn.mos.cms.futurecdn.net/fUz3mWmqCDoThdhT3JFtii-1920-80.jpg",
+      "category": "耳機",
+      "articleType": "新聞"
     },
     {
       "source": "SoundGuys",
@@ -2788,17 +3030,6 @@
     },
     {
       "source": "TechRadar",
-      "title": "'A small price to pay for open-back perfection': HEDD's superb new HEDDphone DX master the lows and gain five sweet stars",
-      "url": "https://www.techradar.com/audio/headphones/hedd-heddphone-dx-review",
-      "publishedAt": "2026-12-07T16:00:00.000Z",
-      "author": "",
-      "description": "The HEDDphone D1 headphones are a stunning pair of mid-budget over-ears, with a proprietary driver design that kills audiophile-grade options three times the price",
-      "image": "https://cdn.mos.cms.futurecdn.net/BbpZZgEp72o6Qxtp4j8tJ6-2327-80.jpg",
-      "category": "耳機",
-      "articleType": "評測"
-    },
-    {
-      "source": "TechRadar",
       "title": "Want to get into vinyl? Win a Majority turntable-speaker combo",
       "url": "https://www.techradar.com/audio/looking-to-get-into-vinyl-heres-your-chance-to-win-a-ready-to-play-turntable-and-speaker-starter-kit-from-majority",
       "publishedAt": "2026-12-07T16:00:00.000Z",
@@ -2807,6 +3038,17 @@
       "image": "https://cdn.mos.cms.futurecdn.net/LEuCidYSyckxB5Ft7yB27a-1920-80.jpg",
       "category": "喇叭",
       "articleType": "其他"
+    },
+    {
+      "source": "TechRadar",
+      "title": "'A small price to pay for open-back perfection': HEDD's superb new HEDDphone DX master the lows and gain five sweet stars",
+      "url": "https://www.techradar.com/audio/headphones/hedd-heddphone-dx-review",
+      "publishedAt": "2026-12-07T16:00:00.000Z",
+      "author": "",
+      "description": "The HEDDphone D1 headphones are a stunning pair of mid-budget over-ears, with a proprietary driver design that kills audiophile-grade options three times the price",
+      "image": "https://cdn.mos.cms.futurecdn.net/BbpZZgEp72o6Qxtp4j8tJ6-2327-80.jpg",
+      "category": "耳機",
+      "articleType": "評測"
     },
     {
       "source": "SoundGuys",
@@ -3931,6 +4173,17 @@
       "articleType": "新聞"
     },
     {
+      "source": "BGR",
+      "title": "Do This If You Want Your Projector's Bluetooth Audio To Stop Lagging - BGR",
+      "url": "https://www.bgr.com/2326559/how-to-avoid-bluetooth-projector-audio-lag/",
+      "publishedAt": "2026-11-30T18:17:00.000Z",
+      "author": "Michael Bizzaco",
+      "description": "Bluetooth speakers upgrade your home projector sound quality, but they also introduce lag. You can often stop that problem in its tracks using re-syncing tools.",
+      "image": "https://www.bgr.com/img/gallery/do-this-if-you-want-your-projectors-bluetooth-audio-to-stop-lagging/l-intro-1795532560.jpg",
+      "category": "喇叭",
+      "articleType": "其他"
+    },
+    {
       "source": "TechRadar",
       "title": "These Sennheiser wired earbuds are the best cheap set I’ve ever tested, and now is your final chance to get them at a record-low price",
       "url": "https://www.techradar.com/audio/earbuds-airpods/last-chance-get-the-greatest-cheap-wired-earbuds-ive-ever-tested-at-a-record-low-price-before-cyber-monday-ends",
@@ -4118,6 +4371,17 @@
       "articleType": "其他"
     },
     {
+      "source": "BGR",
+      "title": "6 Cheap Skullcandy Audio Gadgets Actually Worth Buying - BGR",
+      "url": "https://www.bgr.com/2328906/best-cheap-skullcandy-audio-gadgets-worth-buying/",
+      "publishedAt": "2026-11-30T15:02:00.000Z",
+      "author": "Asad Khan",
+      "description": "Not all cheap Skullcandy audio gadgets are actually worth buying, but some definitely fit the bill if you're willing to compromise on some features, like ANC.",
+      "image": "https://www.bgr.com/img/gallery/6-cheap-skullcandy-audio-gadgets-actually-worth-buying/l-intro-1795646740.jpg",
+      "category": "其他音訊",
+      "articleType": "其他"
+    },
+    {
       "source": "What Hi-Fi?",
       "title": "The best Cyber Monday music streaming service deals",
       "url": "https://www.whathifi.com/streaming-entertainment/music-streaming/the-best-cyber-monday-music-streaming-service-deals",
@@ -4126,17 +4390,6 @@
       "description": "Deals on Spotify, Amazon Music, Qobuz and more",
       "image": "https://cdn.mos.cms.futurecdn.net/z8hEi4hBS7S6prVvpt5RvC-1920-80.jpg",
       "category": "串流播放器",
-      "articleType": "其他"
-    },
-    {
-      "source": "TechRadar",
-      "title": "Cyber Monday Bose deals: prices are crashing on QuietComfort headphones (quick!)",
-      "url": "https://www.techradar.com/seasonal-sales/bose-deals-cyber-monday-2026-nov-30",
-      "publishedAt": "2026-11-30T14:38:18.000Z",
-      "author": "Becky Scarrott",
-      "description": "Beautiful Bose bargains to brighten up your Cyber Monday — all picked by TechRadar's resident audio expert",
-      "image": "https://cdn.mos.cms.futurecdn.net/9RSA7d85FPr22kUVYaXMV5-1920-80.jpg",
-      "category": "耳機",
       "articleType": "其他"
     },
     {
@@ -4437,6 +4690,17 @@
       "articleType": "其他"
     },
     {
+      "source": "BGR",
+      "title": "Your Bose SoundLink Is An Extra Speaker Away From Stereo Sound - BGR",
+      "url": "https://www.bgr.com/2327861/how-bose-soundlink-extra-speaker-stereo-sound/",
+      "publishedAt": "2026-11-29T15:47:00.000Z",
+      "author": "Ethan Stinson",
+      "description": "If you've invested in one Bose SoundLink Max speaker, then you're already halfway to filling your home with your favorite music in stereo.",
+      "image": "https://www.bgr.com/img/gallery/your-bose-soundlink-is-an-extra-speaker-away-from-stereo-sound/l-intro-1795614419.jpg",
+      "category": "喇叭",
+      "articleType": "其他"
+    },
+    {
       "source": "SoundGuys",
       "title": "Shokz OpenRun Pro 2 Mini running headphones are $55 off",
       "url": "https://www.soundguys.com/shokz-openrun-pro-2-mini-deal-166975/",
@@ -4558,6 +4822,17 @@
       "articleType": "其他"
     },
     {
+      "source": "BGR",
+      "title": "5 Workout Headphones To Buy Instead Of AirPods - BGR",
+      "url": "https://www.bgr.com/2327137/workout-headphones-should-buy-instead-airpods/",
+      "publishedAt": "2026-11-28T21:17:00.000Z",
+      "author": "José Adorno",
+      "description": "AirPods are't for everyone. Good alternatives include audio headwear from Apple-owned Beats, as well as competitors Sony, and JLab.",
+      "image": "https://www.bgr.com/img/gallery/5-workout-headphones-to-buy-instead-of-airpods/l-intro-1795549945.jpg",
+      "category": "耳機",
+      "articleType": "其他"
+    },
+    {
       "source": "TechRadar",
       "title": "Walmart's Black Friday event ends tomorrow — see the 20 best last chance deals on TVs, appliances, laptops, headphones, ahead of Cyber Monday",
       "url": "https://www.techradar.com/seasonal-sales/walmarts-black-friday-event-ends-tomorrow-see-the-20-best-last-chance-deals-on-tvs-appliances-laptops-headphones-ahead-of-cyber-monday",
@@ -4588,6 +4863,17 @@
       "description": "Save $120 on Skullcandy Crusher ANC 2 noise canceling headphones on Amazon, within $5 of their lowest price, this Black Friday season.",
       "image": "https://www.soundguys.com/wp-content/uploads/2023/05/skullcandy-crusher-anc-2-with-phone-scaled.jpg",
       "category": "耳機",
+      "articleType": "其他"
+    },
+    {
+      "source": "BGR",
+      "title": "8 Essential Audio Upgrades That Actually Make Gaming Better - BGR",
+      "url": "https://www.bgr.com/2326604/audio-upgrades-essential-make-gaming-better/",
+      "publishedAt": "2026-11-28T15:02:00.000Z",
+      "author": "Joe Hindy",
+      "description": "Audio is an essential part of your gaming setup at the enthusiast level, but even some more basic purchases can vastly improve your experience in any game.",
+      "image": "https://www.bgr.com/img/gallery/8-essential-audio-upgrades-that-actually-make-gaming-better/l-intro-1795534409.jpg",
+      "category": "其他音訊",
       "articleType": "其他"
     },
     {
@@ -4677,6 +4963,17 @@
       "image": "https://cdn.mos.cms.futurecdn.net/UTHnxGKfJ9a3c4vv739nkk-2560-80.jpg",
       "category": "串流播放器",
       "articleType": "其他"
+    },
+    {
+      "source": "BGR",
+      "title": "Nothing's New Earbuds Aren't For Music - Here's What They Do Instead - BGR",
+      "url": "https://www.bgr.com/2329441/nothing-ear-note-earbuds-explained/",
+      "publishedAt": "2026-11-27T21:32:00.000Z",
+      "author": "Jonathan Sayers",
+      "description": "Nothing's new earbuds, the Ear (note) are designed with AI technology that will generate a transcription of your conversations as well as let you record.",
+      "image": "https://www.bgr.com/img/gallery/nothings-new-earbuds-arent-for-music-heres-what-they-do-instead/l-intro-1795789536.jpg",
+      "category": "耳機",
+      "articleType": "新聞"
     },
     {
       "source": "What Hi-Fi?",
@@ -4775,6 +5072,17 @@
       "description": "I seriously rate this streaming set-up",
       "image": "https://cdn.mos.cms.futurecdn.net/aAGzjQQm9X3mjMt5udPieS-2560-80.jpg",
       "category": "喇叭",
+      "articleType": "其他"
+    },
+    {
+      "source": "BGR",
+      "title": "6 Ways To Find New Songs With Apple Music - BGR",
+      "url": "https://www.bgr.com/2322510/ways-find-new-songs-apple-music/",
+      "publishedAt": "2026-11-27T17:17:00.000Z",
+      "author": "José Adorno",
+      "description": "Apple's music service has many corners designed to discover new sounds, including related artists, similar songs, and even Siri playlists.",
+      "image": "https://www.bgr.com/img/gallery/6-ways-to-find-new-songs-with-apple-music/l-intro-1795124490.jpg",
+      "category": "其他音訊",
       "articleType": "其他"
     },
     {
@@ -4932,6 +5240,17 @@
       "articleType": "其他"
     },
     {
+      "source": "BGR",
+      "title": "What To Do If Your Wireless Headphones Stop Holding A Charge - BGR",
+      "url": "https://www.bgr.com/2325578/what-to-do-wireless-headphones-stop-holding-charge/",
+      "publishedAt": "2026-11-27T13:47:00.000Z",
+      "author": "Suzanne Bonnett",
+      "description": "If your wireless headphones won't hold a charge anymore, check for problems with the hardware and software before replacing them.",
+      "image": "https://www.bgr.com/img/gallery/what-to-do-if-your-wireless-headphones-stop-holding-a-charge/l-intro-1795461076.jpg",
+      "category": "耳機",
+      "articleType": "其他"
+    },
+    {
       "source": "What Hi-Fi?",
       "title": "Over two-thirds of our readers want hi-fi separates Black Friday deals – these are the nine best I’ve spotted",
       "url": "https://www.whathifi.com/hi-fi/black-friday-hifi-separates-2026",
@@ -5051,6 +5370,17 @@
       "image": "https://cdn.mos.cms.futurecdn.net/AkWPJuZsiuAoJNTjio5nVL-1175-80.jpg",
       "category": "耳機",
       "articleType": "新聞"
+    },
+    {
+      "source": "BGR",
+      "title": "4 Earbuds With Helpful Sleep Features - BGR",
+      "url": "https://www.bgr.com/2318889/earbuds-helpful-sleeping-features/",
+      "publishedAt": "2026-11-27T10:17:00.000Z",
+      "author": "Suzanne Bonnett",
+      "description": "Getting a good night's sleep can be tough, but tech can make the difference. The best earbuds with helpful sleep features include models from Anker and Ozlo.",
+      "image": "https://www.bgr.com/img/gallery/4-earbuds-with-helpful-sleep-features/l-intro-1794917956.jpg",
+      "category": "耳機",
+      "articleType": "其他"
     },
     {
       "source": "What Hi-Fi?",
@@ -5592,6 +5922,17 @@
       "articleType": "評測"
     },
     {
+      "source": "BGR",
+      "title": "Tidal Just Went Further Than Spotify Ever Has On AI-Generated Music - BGR",
+      "url": "https://www.bgr.com/2328627/tidal-went-further-than-spotify-ai-generated-music/",
+      "publishedAt": "2026-11-25T20:47:00.000Z",
+      "author": "Joshua Hawkins",
+      "description": "Almost half the music submitted to Tidal over a three-month period was made entirely by AI. The company is now taking drastic action.",
+      "image": "https://www.bgr.com/img/gallery/tidal-just-went-further-than-spotify-ever-has-on-ai-generated-music/l-intro-1795636824.jpg",
+      "category": "其他音訊",
+      "articleType": "其他"
+    },
+    {
       "source": "SoundGuys",
       "title": "Apple AirPods Max 2 review: Whatever happened to thinking different?",
       "url": "https://www.soundguys.com/apple-airpods-max-2-review-155613/",
@@ -6065,6 +6406,17 @@
       "articleType": "其他"
     },
     {
+      "source": "BGR",
+      "title": "8 Of The Best Yamaha Home Audio Speakers - BGR",
+      "url": "https://www.bgr.com/2325390/best-yamaha-home-audio-speakers/",
+      "publishedAt": "2026-11-24T15:02:00.000Z",
+      "author": "Branden Lizardi",
+      "description": "Yamaha has built its reputation on incredible audio hardware, and while its not inexpensive, the premium you pay unlocks incredible sound quality.",
+      "image": "https://www.bgr.com/img/gallery/8-of-the-best-yamaha-home-audio-speakers/l-intro-1795455749.jpg",
+      "category": "喇叭",
+      "articleType": "其他"
+    },
+    {
       "source": "SoundGuys",
       "title": "This Black Friday, the JBL Tune 510BT drops to under $20",
       "url": "https://www.soundguys.com/jbl-tune-510bt-deal-166773/",
@@ -6359,281 +6711,6 @@
       "description": "Bose and Sonos make two of the best over-ear headphones under $400, and I wore both for months. These are worth your money.",
       "image": "https://www.soundguys.com/wp-content/uploads/2026/11/Sony-Bose-Comparison-1-scaled.jpg",
       "category": "耳機",
-      "articleType": "評測"
-    },
-    {
-      "source": "SoundGuys",
-      "title": "The best Bluetooth speakers in 2026: Which should you buy?",
-      "url": "https://www.soundguys.com/best-bluetooth-speakers-2488/",
-      "publishedAt": "2026-11-23T21:16:50.000Z",
-      "author": "Dave Carr",
-      "description": "Wireless speakers can fill a practical role in your day to day life, but it's hard to narrow down the best Bluetooth speakers. Let us help!",
-      "image": "https://www.soundguys.com/wp-content/uploads/2026/10/Best-Bluetooth-Speakers-2026-1-scaled.jpeg",
-      "category": "喇叭",
-      "articleType": "其他"
-    },
-    {
-      "source": "The Verge",
-      "title": "Nothing’s upcoming Ear Note is a pair of earbuds with AI transcription",
-      "url": "https://www.theverge.com/gadgets/1040357/nothing-ear-note-earbuds-ai-recording",
-      "publishedAt": "2026-11-23T19:04:52.000Z",
-      "author": "Stevie Bonifield",
-      "description": "Listen in.",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/nothing.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-      "category": "耳機",
-      "articleType": "其他"
-    },
-    {
-      "source": "SoundGuys",
-      "title": "Apple's AirPods Pro 3 hit a new low, saving you $100 on Amazon",
-      "url": "https://www.soundguys.com/airpods-pro-3-record-low-amazon-166680/",
-      "publishedAt": "2026-11-23T17:40:13.000Z",
-      "author": "Matt Horne",
-      "description": "The AirPods Pro 3 are 40% off on Amazon ahead of Black Friday, $20 below the previous record low for Apple's flagship earbuds.",
-      "image": "https://www.soundguys.com/wp-content/uploads/2025/09/airpods-pro-3-personalized-volume-ios-prompt-scaled-e1781044784888.jpg",
-      "category": "耳機",
-      "articleType": "其他"
-    },
-    {
-      "source": "TechRadar",
-      "title": "Forget Sonos, this stunning Dolby Atmos soundbar from a home theater newcomer is easily my favorite model I’ve tested — I'd even chose it over Bose, JBL, Sony, and more",
-      "url": "https://www.techradar.com/televisions/soundbars/marshalls-awesome-dolby-atmos-soundbar-is-the-stunning-centerpiece-of-my-living-room-and-easily-my-favorite-sonos-arc-ultra-alternative-heres-why-i-prefer-it-over-options-from-bose-jbl-and-sony",
-      "publishedAt": "2026-11-23T17:21:56.000Z",
-      "author": "Harry Padoan",
-      "description": "The Marshall Heston 120 is my favorite all-in-one soundbar I've ever tested, and it just hit a record-low price.",
-      "image": "https://cdn.mos.cms.futurecdn.net/Z2Ge4tFoMk6JCCnVfhWMbE-1920-80.jpg",
-      "category": "Soundbar",
-      "articleType": "評測"
-    },
-    {
-      "source": "TechRadar",
-      "title": "The best wireless speakers, all tested by our experts — from JBL, Sonos, Bose, and more",
-      "url": "https://www.techradar.com/audio/wireless-bluetooth-speakers/best-wireless-speakers",
-      "publishedAt": "2026-11-23T17:20:37.000Z",
-      "author": "Becky Scarrott",
-      "description": "The best wireless speakers you can buy for your home",
-      "image": "https://cdn.mos.cms.futurecdn.net/zuMNbk4eqaESDtWwfCDDX7-2560-80.jpg",
-      "category": "喇叭",
-      "articleType": "評測"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "\"Keep listening to radio, because it's not going anywhere\" – we speak to Roberts' CEO about analogue radio's enduring appeal",
-      "url": "https://www.whathifi.com/hi-fi/radio/keep-listening-to-radio-because-its-not-going-anywhere-we-speak-to-roberts-ceo-about-analogue-radios-enduring-appeal",
-      "publishedAt": "2026-11-23T17:08:51.000Z",
-      "author": "Kashfia Kabir",
-      "description": "Balancing heritage with modern customer demands, the challenges of integrating CD players, and why radio won't die any time soon",
-      "image": "https://cdn.mos.cms.futurecdn.net/hmoSKLv99xaG9Sc7AzKH9N-1920-80.jpg",
-      "category": "其他音訊",
-      "articleType": "其他"
-    },
-    {
-      "source": "SoundGuys",
-      "title": "We lab tested the world's most maintainable earbuds: Fairphone Fairbuds 2 review",
-      "url": "https://www.soundguys.com/we-lab-tested-the-worlds-most-maintainable-earbuds-fairphone-fairbuds-2-review-165283/",
-      "publishedAt": "2026-11-23T16:45:05.000Z",
-      "author": "Christian Thomas",
-      "description": "The original Fairbuds left a lot to be desired, but how does the sequel fare? Find out in our Fairphone Fairbuds 2 review.",
-      "image": "https://www.soundguys.com/wp-content/uploads/2026/10/fairphone-fairbuds-2-hero.jpg",
-      "category": "耳機",
-      "articleType": "評測"
-    },
-    {
-      "source": "SoundGuys",
-      "title": "I've tested nearly every JBL portable speaker, and these are the best in 2026",
-      "url": "https://www.soundguys.com/best-jbl-speaker-134186/",
-      "publishedAt": "2026-11-23T16:19:49.000Z",
-      "author": "Dave Carr",
-      "description": "I've tested nearly every JBL speaker. Here are the best JBL speakers in 2026, from compact Bluetooth speakers to powerful party speakers.",
-      "image": "https://www.soundguys.com/wp-content/uploads/2026/08/JBL-One-app-consolidation-1-1.jpeg",
-      "category": "喇叭",
-      "articleType": "評測"
-    },
-    {
-      "source": "SoundGuys",
-      "title": "JBL's Bar 500MK2 Dolby Atmos soundbar falls 42% for Black Friday",
-      "url": "https://www.soundguys.com/jbl-bar-500mk2-soundbar-deal-166654/",
-      "publishedAt": "2026-11-23T15:56:03.000Z",
-      "author": "Matt Horne",
-      "description": "The JBL Bar 500MK2 soundbar system is down to $379.95 on Amazon, matching its all-time low, with Dolby Atmos and a 10-inch sub.",
-      "image": "https://www.soundguys.com/wp-content/uploads/2026/11/JBL-Bar-500MK2-Featured.jpg",
-      "category": "Soundbar",
-      "articleType": "其他"
-    },
-    {
-      "source": "TechRadar",
-      "title": "‘These earbuds just continue to defy belief’: I tested Sennheiser’s super-popular cheap USB-C wired earbuds against three far pricier rivals and the results were astonishing",
-      "url": "https://www.techradar.com/audio/earbuds-airpods/wired-earbuds-showdown-2026",
-      "publishedAt": "2026-11-23T15:35:42.000Z",
-      "author": "Harry Padoan",
-      "description": "I pitted earbuds from Sennheiser, Activo, and Beyerdynamic against one another to find the ultimate pair, and I was shocked by some of the results.",
-      "image": "https://cdn.mos.cms.futurecdn.net/getoRrqhAiQ3bfei47z6AA-1920-80.jpg",
-      "category": "耳機",
-      "articleType": "評測"
-    },
-    {
-      "source": "SoundGuys",
-      "title": "CMF Buds 2 drop to $22.37, their lowest price ever on Amazon",
-      "url": "https://www.soundguys.com/cmf-buds-2-record-low-deal-166653/",
-      "publishedAt": "2026-11-23T15:25:21.000Z",
-      "author": "Matt Horne",
-      "description": "Save $27 on CMF Buds 2 earbuds on Amazon, a new record low for a pair we called one of the best budget earbuds available.",
-      "image": "https://www.soundguys.com/wp-content/uploads/2025/05/cmf-buds-2-orange-scaled.jpg",
-      "category": "耳機",
-      "articleType": "其他"
-    },
-    {
-      "source": "SoundGuys",
-      "title": "Long trips ahead? AirPods Max 2 are $130 off on Amazon",
-      "url": "https://www.soundguys.com/airpods-max-2-amazon-black-friday-166652/",
-      "publishedAt": "2026-11-23T15:05:12.000Z",
-      "author": "Matt Horne",
-      "description": "Apple's AirPods Max 2 are 24% off on Amazon, their lowest price in three months, with stronger noise canceling for holiday travel.",
-      "image": "https://www.soundguys.com/wp-content/uploads/2026/04/apple-airpods-max-2-top-down-back-ear-cups-scaled.jpg",
-      "category": "耳機",
-      "articleType": "其他"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "Want to add to your 4K collection? This early Black Friday bundle includes some cinematic treats",
-      "url": "https://www.whathifi.com/av/want-to-add-to-your-4k-collection-this-early-black-friday-bundle-includes-some-cinematic-treats",
-      "publishedAt": "2026-11-23T14:59:41.000Z",
-      "author": "Robyn Quick",
-      "description": "Two Steelbooks for £40? Yes, please",
-      "image": "https://cdn.mos.cms.futurecdn.net/gYpTnfDxQESiR8RN4xBgUE-1920-80.png",
-      "category": "其他音訊",
-      "articleType": "其他"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "Tired of rising streaming costs? These Black Friday CD deals could boost your physical media collection on a budget",
-      "url": "https://www.whathifi.com/hi-fi/cd-players/tired-of-rising-streaming-costs-these-black-friday-cd-deals-could-boost-your-physical-media-collection-on-a-budget",
-      "publishedAt": "2026-11-23T14:30:17.000Z",
-      "author": "Ioan Hazell",
-      "description": "No price-hike risks on these compact discs",
-      "image": "https://cdn.mos.cms.futurecdn.net/7fx4s9jVqtmrZfM9nqX9LT-2560-80.jpg",
-      "category": "串流播放器",
-      "articleType": "其他"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "Seeking a new turntable before Christmas? These are the 3 five-star decks we recommend this Black Friday",
-      "url": "https://www.whathifi.com/hi-fi/turntables/seeking-a-new-turntable-before-christmas-these-are-the-3-five-star-decks-we-recommend-this-black-friday",
-      "publishedAt": "2026-11-23T13:58:29.000Z",
-      "author": "Harry McKerrell",
-      "description": "Three different routes, three great turntables",
-      "image": "https://cdn.mos.cms.futurecdn.net/DaKPEyGBSo5njFacoVapeh-1920-80.jpg",
-      "category": "黑膠／唱盤",
-      "articleType": "其他"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "Our hi-fi and home cinema experts are hunting the best Black Friday deals - tell us what you want!",
-      "url": "https://www.whathifi.com/seasonal-sales/our-hi-fi-and-home-cinema-experts-are-hunting-the-best-black-friday-deals-tell-us-what-youre-shopping-for",
-      "publishedAt": "2026-11-23T13:48:56.000Z",
-      "author": "Andy Madden",
-      "description": "Help us to help you!",
-      "image": "https://cdn.mos.cms.futurecdn.net/WPMC2o6hyi6W7T5V29U5xP-1175-80.jpg",
-      "category": "其他音訊",
-      "articleType": "其他"
-    },
-    {
-      "source": "SoundGuys",
-      "title": "Soundcore Q20i noise canceling headphones drop under $38",
-      "url": "https://www.soundguys.com/soundcore-q20i-deal-166597/",
-      "publishedAt": "2026-11-23T12:55:54.000Z",
-      "author": "Matt Horne",
-      "description": "The Soundcore Q20i hybrid ANC headphones are 46% off on Amazon this Black Friday season, their lowest price, with 40 hours of ANC playback.",
-      "image": "https://www.soundguys.com/wp-content/uploads/2024/07/Anker-Soundcore-Q20i-Hybrid-Active-Noise-Cancelling-Headphones.jpg",
-      "category": "耳機",
-      "articleType": "其他"
-    },
-    {
-      "source": "TechRadar",
-      "title": "The dinky new Kodak SlideTag will show photos, QR codes, contact details, to do lists, and work as a Bluetooth tracker — and it fits on your keyring",
-      "url": "https://www.techradar.com/cameras/camera-accessories/this-new-retro-looking-kodak-keychain-is-a-mini-photo-frame-that-doubles-as-an-bluetooth-tracker",
-      "publishedAt": "2026-11-23T12:35:24.000Z",
-      "author": "David Nield",
-      "description": "If you're in the market for a photo-related gift for you or someone else, check out this tiny digital accessory.",
-      "image": "https://cdn.mos.cms.futurecdn.net/TqJu5B5AVfp22QBWSWsWUE-2000-80.jpg",
-      "category": "其他音訊",
-      "articleType": "其他"
-    },
-    {
-      "source": "SoundGuys",
-      "title": "Score 46% off the Sony WH-CH530, the on-ear pair we'd actually buy",
-      "url": "https://www.soundguys.com/sony-wh-ch530-headphones-deal-166582/",
-      "publishedAt": "2026-11-23T11:58:41.000Z",
-      "author": "Matt Horne",
-      "description": "The Sony WH-CH530 on-ear headphones drop to a record-low $38 on Amazon, with 55 hours of battery life, multipoint, and Fast Pair.",
-      "image": "https://www.soundguys.com/wp-content/uploads/2026/09/Sony-WH-CH530-2-scaled.jpg",
-      "category": "耳機",
-      "articleType": "其他"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "Want hi-fi sound without the fuss? This multi-talented KEF streaming system is the perfect place to start this Black Friday",
-      "url": "https://www.whathifi.com/hi-fi/stereo-systems/want-hi-fi-sound-without-the-fuss-this-multi-talented-kef-streaming-system-is-the-perfect-place-to-start",
-      "publishedAt": "2026-11-23T11:46:52.000Z",
-      "author": "Harry McKerrell",
-      "description": "£100 off the LSX II is a Black Friday treat",
-      "image": "https://cdn.mos.cms.futurecdn.net/BmC5UAMHrfaPyn6oUosBcd-1921-80.jpg",
-      "category": "串流播放器",
-      "articleType": "其他"
-    },
-    {
-      "source": "Tom's Guide",
-      "title": "Apple's AirPods Pro 3 just dropped to their lowest ever price for Black Friday — grab them while you can",
-      "url": "https://www.tomsguide.com/audio/airpods/apples-airpods-pro-3-just-dropped-to-their-lowest-ever-price-for-black-friday-grab-them-while-you-can",
-      "publishedAt": "2026-11-23T11:08:57.000Z",
-      "author": "Tom Pritchard",
-      "description": "Save $100 on Apple's best earbuds at Amazon",
-      "image": "https://cdn.mos.cms.futurecdn.net/LRTmvwwFPT5tvV22NSQisa-2560-80.jpg",
-      "category": "耳機",
-      "articleType": "其他"
-    },
-    {
-      "source": "TechRadar",
-      "title": "Someone needs to tell this CD player maker that it's not 1985 any more",
-      "url": "https://www.techradar.com/audio/portable-media-players/teenage-engineerings-new-cd-player-looks-like-a-prop-from-back-to-the-future-but-with-loads-of-modern-extras",
-      "publishedAt": "2026-11-23T11:06:14.000Z",
-      "author": "Tom Bedford",
-      "description": "The Teenage Engineering EP/BC-1 looks like something out of Back To The Future.",
-      "image": "https://cdn.mos.cms.futurecdn.net/UksW2hGcVyMtBQeGaBktM8-2560-80.jpg",
-      "category": "其他音訊",
-      "articleType": "其他"
-    },
-    {
-      "source": "SoundGuys",
-      "title": "JBL Authentics 300 smart speaker is half off for Black Friday",
-      "url": "https://www.soundguys.com/jbl-authentics-300-deal-166598/",
-      "publishedAt": "2026-11-23T10:48:28.000Z",
-      "author": "Matt Horne",
-      "description": "The JBL Authentics 300 smart speaker drops to $249.95 on Amazon, 50% off, with AirPlay, Chromecast, an 8-hour battery, and self-tuning.",
-      "image": "https://www.soundguys.com/wp-content/uploads/2023/08/497044-JBL-Authentics-300_Lifestyle-e5304c-original-1692268828-1.jpg",
-      "category": "喇叭",
-      "articleType": "其他"
-    },
-    {
-      "source": "SoundGuys",
-      "title": "Sony's beach-ready ULT Field 1 speaker is half price on Amazon",
-      "url": "https://www.soundguys.com/sony-ult-field-1-speaker-deal-166580/",
-      "publishedAt": "2026-11-23T10:16:17.000Z",
-      "author": "Matt Horne",
-      "description": "The Sony ULT Field 1 Bluetooth speaker drops to $68 on Amazon, its lowest price this year, with IP67 protection and 12 hours of playback.",
-      "image": "https://www.soundguys.com/wp-content/uploads/2026/09/sony-ult-field-1-smoke-blue-color-hero-image.jpg",
-      "category": "喇叭",
-      "articleType": "其他"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "Rega’s budget turntable tested, Sky’s big OS upgrade, Audiolab's new budget hi-fi unveiled and more",
-      "url": "https://www.whathifi.com/av/regas-brilliant-budget-turntable-tested-skys-big-os-upgrade-audiolabs-new-budget-hi-fi-unveiled-and-more",
-      "publishedAt": "2026-11-23T07:00:00.000Z",
-      "author": "Andy Madden",
-      "description": "A busy, exciting week in the world of AV",
-      "image": "https://cdn.mos.cms.futurecdn.net/U3FD6SVKJVuqxoUmx4Nyx-1920-80.jpg",
-      "category": "黑膠／唱盤",
       "articleType": "評測"
     }
   ]
