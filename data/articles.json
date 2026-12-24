@@ -1,8 +1,19 @@
 {
-  "generatedAt": "2026-12-24T02:21:33.961Z",
+  "generatedAt": "2026-12-24T03:05:27.842Z",
   "days": 30,
-  "count": 611,
+  "count": 612,
   "articles": [
+    {
+      "source": "What Hi-Fi?",
+      "title": "Amazon's Boxing Day sale is live in Australia — shop my favourite AV deals before the year is out",
+      "url": "https://www.whathifi.com/seasonal-sales/amazon-au-boxing-day-sale-2026",
+      "publishedAt": "2026-12-24T02:32:00.000Z",
+      "author": "Max Langridge",
+      "description": "Save heaps on headphones, earbuds, speakers and many more",
+      "image": "https://cdn.mos.cms.futurecdn.net/oqEMVq6xQReC2bT82KHpXk-1175-80.jpg",
+      "category": "耳機",
+      "articleType": "其他"
+    },
     {
       "source": "Tom's Guide",
       "title": "Forget the all-glass iPhone 20 Pro: AirPods with cameras could be Apple's 'flagship AI device' in 2027",
@@ -3789,17 +3800,6 @@
     },
     {
       "source": "TechRadar",
-      "title": "My 5 favorite Spotify Wrapped 2026 features in this year's recap — from Time Machine to Sound Status",
-      "url": "https://www.techradar.com/audio/spotify/spotify-wrapped-2026-is-live-heres-how-to-find-it-and-my-5-favorite-new-features",
-      "publishedAt": "2026-12-02T13:00:00.000Z",
-      "author": "David Nield",
-      "description": "Spotify users, you now have the opportunity to look back on the year that was, and remember what you listened to.",
-      "image": "https://cdn.mos.cms.futurecdn.net/TdCLwWkepvudMpMuAnF8Jj-2560-80.jpg",
-      "category": "其他音訊",
-      "articleType": "其他"
-    },
-    {
-      "source": "TechRadar",
       "title": "Can't find your Spotify Wrapped 2026? These tried-and-tested fixes to help it to show up",
       "url": "https://www.techradar.com/audio/spotify/spotify-wrapped-2026-not-working-try-these-3-fixes-to-help-it-show-up",
       "publishedAt": "2026-12-02T13:00:00.000Z",
@@ -3808,6 +3808,17 @@
       "image": "https://cdn.mos.cms.futurecdn.net/z8roqBoyBfedvkhv4ZryzT-2000-80.jpg",
       "category": "其他音訊",
       "articleType": "評測"
+    },
+    {
+      "source": "TechRadar",
+      "title": "My 5 favorite Spotify Wrapped 2026 features in this year's recap — from Time Machine to Sound Status",
+      "url": "https://www.techradar.com/audio/spotify/spotify-wrapped-2026-is-live-heres-how-to-find-it-and-my-5-favorite-new-features",
+      "publishedAt": "2026-12-02T13:00:00.000Z",
+      "author": "David Nield",
+      "description": "Spotify users, you now have the opportunity to look back on the year that was, and remember what you listened to.",
+      "image": "https://cdn.mos.cms.futurecdn.net/TdCLwWkepvudMpMuAnF8Jj-2560-80.jpg",
+      "category": "其他音訊",
+      "articleType": "其他"
     },
     {
       "source": "Tom's Guide",
