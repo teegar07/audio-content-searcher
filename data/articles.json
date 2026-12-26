@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-25T23:39:58.185Z",
+  "generatedAt": "2026-12-26T01:01:38.381Z",
   "days": 30,
-  "count": 551,
+  "count": 550,
   "articles": [
     {
       "source": "What Hi-Fi?",
@@ -6052,17 +6052,6 @@
       "image": "https://cdn.mos.cms.futurecdn.net/aqaESYfkLLAPJqLTPqGBbZ-1920-80.jpg",
       "category": "耳機",
       "articleType": "評測"
-    },
-    {
-      "source": "SoundGuys",
-      "title": "CMF Speaker S drops to $39 for Black Friday, so you might as well buy two",
-      "url": "https://www.soundguys.com/cmf-speaker-s-black-friday-deal-166899/",
-      "publishedAt": "2026-11-25T23:38:50.000Z",
-      "author": "Dave Carr",
-      "description": "The CMF Speaker S Black Friday deal drops the price to just $39. Grab a stereo pair for $78, less than the price of a single Speaker M.",
-      "image": "https://www.soundguys.com/wp-content/uploads/2026/10/CMF-Speaker-S-and-M-Edits-6-scaled.jpeg",
-      "category": "喇叭",
-      "articleType": "其他"
     }
   ]
 }
