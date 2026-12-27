@@ -1,8 +1,107 @@
 {
-  "generatedAt": "2026-12-27T02:23:34.356Z",
+  "generatedAt": "2026-12-27T21:54:18.589Z",
   "days": 30,
-  "count": 518,
+  "count": 481,
   "articles": [
+    {
+      "source": "Engadget",
+      "title": "What is an equalizer and how is it different from an amplifier for your audio settings? - Engadget",
+      "url": "https://www.engadget.com/2354117/equalizer-vs-amplifier-for-audio-settings/",
+      "publishedAt": "2026-12-27T21:00:00.000Z",
+      "author": "Robin Bea",
+      "description": "While an amplifier is great for cranking up the volume, an equalizer is a very different animal, giving you much more granular control over your audio.",
+      "image": "https://www.engadget.com/img/gallery/what-is-an-equalizer-and-how-is-it-different-from-an-amplifier-for-your-audio-settings/l-intro-1797008402.jpg",
+      "category": "DAC／擴大機",
+      "articleType": "其他"
+    },
+    {
+      "source": "TechRadar",
+      "title": "Grell Audio OAE2 review: these open-back headphones are near-perfect in their execution of stereo width, dynamics and detail",
+      "url": "https://www.techradar.com/audio/headphones/grell-audio-oae2-review",
+      "publishedAt": "2026-12-27T15:00:00.000Z",
+      "author": "",
+      "description": "Grell's cans can",
+      "image": "https://cdn.mos.cms.futurecdn.net/ei9rjncG8tRffu4ueeHnC9-2560-80.jpg",
+      "category": "耳機",
+      "articleType": "評測"
+    },
+    {
+      "source": "The Verge",
+      "title": "The latest Yoto Mini is my kid’s favorite (and only) gadget",
+      "url": "https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on",
+      "publishedAt": "2026-12-27T14:00:00.000Z",
+      "author": "Cameron Faulkner",
+      "description": "And it’s a great bargaining chip for parents.",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/yoto1.jpg?quality=90&strip=all&crop=13.6%2C23.344192225089%2C68.799993896484%2C54.03161795955&w=1200",
+      "category": "其他音訊",
+      "articleType": "評測"
+    },
+    {
+      "source": "TechRadar",
+      "title": "So you got a new turntable for Christmas? Now keep your LPs and spinner up to snuff with this Pro-Ject mini record cleaner",
+      "url": "https://www.techradar.com/audio/turntables/i-set-pro-jects-new-vc-e-mini-record-vacuum-cleaner-on-my-dusty-second-hand-records-and-i-loved-what-i-saw-almost-as-much-as-my-cat-did",
+      "publishedAt": "2026-12-27T14:00:00.000Z",
+      "author": "James Grimshaw",
+      "description": "The VC-E Mini is a pint-sized vacuum cleaner for dirty vinyl, and it’s kryptonite for finger-smudges",
+      "image": "https://cdn.mos.cms.futurecdn.net/KfJdYHtq6jQLBBnam8CkMn-1653-80.jpg",
+      "category": "黑膠／唱盤",
+      "articleType": "其他"
+    },
+    {
+      "source": "TechRadar",
+      "title": "Some of the best headphones I've ever heard are enjoying a rare discount in the Boxing Day sales",
+      "url": "https://www.techradar.com/audio/wireless-headphones/some-of-the-best-headphones-ive-ever-heard-are-enjoying-a-rare-discount-in-the-boxing-day-sales",
+      "publishedAt": "2026-12-27T13:29:58.000Z",
+      "author": "Tom Bedford",
+      "description": "The HDBs are reduced!",
+      "image": "https://cdn.mos.cms.futurecdn.net/WYgEhtYNYZjdEvBMnRPWYa-2048-80.jpg",
+      "category": "耳機",
+      "articleType": "其他"
+    },
+    {
+      "source": "Tom's Guide",
+      "title": "I tested the OXS Thunder Duo X and this speaker combo added surround sound to my gaming chair — and fixed my biggest Xbox Series X gripe",
+      "url": "https://www.tomsguide.com/gaming/gaming-peripherals/i-strapped-surround-sound-speakers-to-my-gaming-chair-and-they-finally-fixed-my-biggest-xbox-series-x-gripe",
+      "publishedAt": "2026-12-27T11:00:00.000Z",
+      "author": "Anthony Spadafora",
+      "description": "The OXS Thunder Duo X speakers add personal surround sound to any gaming chair, and they're the first computer speakers I've seen with HDMI eARC.",
+      "image": "https://cdn.mos.cms.futurecdn.net/y9JjCzkTQwnnyL7NFxhWok-2560-80.jpg",
+      "category": "喇叭",
+      "articleType": "評測"
+    },
+    {
+      "source": "What Hi-Fi?",
+      "title": "I watched 86 films this year – these are my best (and worst) movies of 2026",
+      "url": "https://www.whathifi.com/streaming-entertainment/i-watched-86-films-this-year-these-are-my-best-and-worst-movies-of-2026",
+      "publishedAt": "2026-12-27T09:00:00.000Z",
+      "author": "Robyn Quick",
+      "description": "What a great year for cinema",
+      "image": "https://cdn.mos.cms.futurecdn.net/yf8uv48UGw2WzbizZYZYxZ-1920-80.png",
+      "category": "串流播放器",
+      "articleType": "其他"
+    },
+    {
+      "source": "Tom's Guide",
+      "title": "I ditched my Apple AirPods for Bose's $99 USB-C Noise Cancelling Wired Earbuds — after 2 weeks, the wire drove me nuts (but I'm still not returning them)",
+      "url": "https://www.tomsguide.com/audio/earbuds/i-ditched-my-airpods-for-2-weeks-for-the-bose-noise-cancelling-wired-earbuds-would-i-make-the-switch-permanently",
+      "publishedAt": "2026-12-27T06:00:00.000Z",
+      "author": "Erin Bashford",
+      "description": "I swapped my AirPods Pro 2 for the sold-out Bose Noise Cancelling Wired Earbuds to answer the question: Am I ready to give up wireless?",
+      "image": "https://cdn.mos.cms.futurecdn.net/uY4yySHAWuoJnvW5HR72D9-2560-80.jpg",
+      "category": "耳機",
+      "articleType": "其他"
+    },
+    {
+      "source": "BGR",
+      "title": "How To Get The Best Sound Out Of Your Alexa Tablet - BGR",
+      "url": "https://www.bgr.com/2355279/how-get-best-audio-alexa-tablet/",
+      "publishedAt": "2026-12-27T02:47:00.000Z",
+      "author": "Shahmeer Shahzad",
+      "description": "Whether you're looking to watch movies, blast music, or enjoy an audiobook, there are some easy methods to get the best audio quality from your Alexa tablet.",
+      "image": "https://www.bgr.com/img/gallery/how-to-get-the-best-sound-out-of-your-alexa-tablet/l-intro-1798039654.jpg",
+      "category": "其他音訊",
+      "articleType": "其他"
+    },
     {
       "source": "BGR",
       "title": "The 5 Best Places To Buy Music Instead Of Getting An Annual Streaming Subscription - BGR",
@@ -152,8 +251,8 @@
       "url": "https://www.whathifi.com/streaming-entertainment/how-to-watch/south-africa-vs-england-2nd-test-2026-free",
       "publishedAt": "2026-12-25T22:00:00.000Z",
       "author": "Krishi Chowdhary",
-      "description": "The Proteas face a must-win Boxing Day Test after a disappointing defeat in Johannesburg",
-      "image": "https://cdn.mos.cms.futurecdn.net/cCPayuC7fftjzvjKJrtsyc-2560-80.jpg",
+      "description": "England take control at Centurion after bowling South Africa out for 247 on Day 1",
+      "image": "https://cdn.mos.cms.futurecdn.net/mFJ6ScnwUNHg5QVZv6Au8b-2560-80.jpg",
       "category": "串流播放器",
       "articleType": "其他"
     },
@@ -185,8 +284,8 @@
       "url": "https://www.whathifi.com/streaming-entertainment/how-to-watch/australia-vs-new-zealand-3rd-test-cricket-free",
       "publishedAt": "2026-12-25T14:00:00.000Z",
       "author": "Krishi Chowdhary",
-      "description": "Rain washes out much of the opening day as Australia finish at 81/3",
-      "image": "https://cdn.mos.cms.futurecdn.net/d36j7hMcnGtt53Q4D7w6PY-2560-80.jpg",
+      "description": "New Zealand take the advantage at the MCG after bowling Australia out for 228",
+      "image": "https://cdn.mos.cms.futurecdn.net/ZdyRiPEZpunuUMirkbHyBh-2560-80.jpg",
       "category": "串流播放器",
       "articleType": "其他"
     },
@@ -441,17 +540,6 @@
       "description": "Sennheiser's Momentum 4 Wireless are 41% off on Amazon. They ran for over 56 hours with noise canceling on in our standard battery test.",
       "image": "https://www.soundguys.com/wp-content/uploads/2022/08/sennheiser-momentum-4-wireless-stand-1-e1661526609208.jpg",
       "category": "耳機",
-      "articleType": "其他"
-    },
-    {
-      "source": "The Verge",
-      "title": "Meta is glasslighting me on smart glasses privacy",
-      "url": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
-      "publishedAt": "2026-12-23T12:30:00.000Z",
-      "author": "Victoria Song",
-      "description": "Did you know Meta redacts bystander facial and audio data? Me neither.",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/257980_Meta_Ray-Ban_Display_AKrales_0220.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-      "category": "DAC／擴大機",
       "articleType": "其他"
     },
     {
@@ -991,17 +1079,6 @@
       "description": "Bose QuietComfort Headphones and Apple's Airpods Pro are both great options for enjoying high quality audio on the go, but which should you buy?",
       "image": "https://www.bgr.com/img/gallery/bose-quietcomfort-headphones-vs-airpods-pro-which-one-should-you-buy/l-intro-1797109590.jpg",
       "category": "耳機",
-      "articleType": "其他"
-    },
-    {
-      "source": "Engadget",
-      "title": "Why new electric toothbrushes now include Bluetooth - Engadget",
-      "url": "https://www.engadget.com/2345221/why-new-electric-toothbrush-include-bluetooth/",
-      "publishedAt": "2026-12-19T15:30:00.000Z",
-      "author": "Christine Persaud",
-      "description": "Your next electric toothbrush may want to connect to your phone. Here's what Bluetooth adds to your daily routine and whether you really need it.",
-      "image": "https://www.engadget.com/img/gallery/why-new-electric-toothbrushes-now-include-bluetooth/l-intro-1797013456.jpg",
-      "category": "其他音訊",
       "articleType": "其他"
     },
     {
@@ -2986,17 +3063,6 @@
     },
     {
       "source": "TechRadar",
-      "title": "Nothing unveils the Nothing Ear (Note), AI audio hardware that’s all business",
-      "url": "https://www.techradar.com/ai-platforms-assistants/nothing-unveils-nothing-ear-note",
-      "publishedAt": "2026-12-08T16:00:00.000Z",
-      "author": "Lance Ulanoff",
-      "description": "The Nothing Ear (Note) are high-powered Bluetooth earbuds that are also an AI audio-recording and transcription device, made for the prosumer business market.",
-      "image": "https://cdn.mos.cms.futurecdn.net/fUz3mWmqCDoThdhT3JFtii-1920-80.jpg",
-      "category": "耳機",
-      "articleType": "新聞"
-    },
-    {
-      "source": "TechRadar",
       "title": "Linn 343 Exakt Integrated active speaker system review: stunningly complete and convincing floorstanders",
       "url": "https://www.techradar.com/audio/speakers/linn-exact-integrated-active-speaker-review",
       "publishedAt": "2026-12-08T16:00:00.000Z",
@@ -3005,6 +3071,17 @@
       "image": "https://cdn.mos.cms.futurecdn.net/ucnuZyjYZAe2dDna4Msmqd-2560-80.jpg",
       "category": "喇叭",
       "articleType": "評測"
+    },
+    {
+      "source": "TechRadar",
+      "title": "Nothing unveils the Nothing Ear (Note), AI audio hardware that’s all business",
+      "url": "https://www.techradar.com/ai-platforms-assistants/nothing-unveils-nothing-ear-note",
+      "publishedAt": "2026-12-08T16:00:00.000Z",
+      "author": "Lance Ulanoff",
+      "description": "The Nothing Ear (Note) are high-powered Bluetooth earbuds that are also an AI audio-recording and transcription device, made for the prosumer business market.",
+      "image": "https://cdn.mos.cms.futurecdn.net/fUz3mWmqCDoThdhT3JFtii-1920-80.jpg",
+      "category": "耳機",
+      "articleType": "新聞"
     },
     {
       "source": "SoundGuys",
@@ -3294,17 +3371,6 @@
     },
     {
       "source": "TechRadar",
-      "title": "'A small price to pay for open-back perfection': HEDD's superb new HEDDphone DX master the lows and gain five sweet stars",
-      "url": "https://www.techradar.com/audio/headphones/hedd-heddphone-dx-review",
-      "publishedAt": "2026-12-07T16:00:00.000Z",
-      "author": "",
-      "description": "The HEDDphone D1 headphones are a stunning pair of mid-budget over-ears, with a proprietary driver design that kills audiophile-grade options three times the price",
-      "image": "https://cdn.mos.cms.futurecdn.net/BbpZZgEp72o6Qxtp4j8tJ6-2327-80.jpg",
-      "category": "耳機",
-      "articleType": "評測"
-    },
-    {
-      "source": "TechRadar",
       "title": "Want to get into vinyl? Win a Majority turntable-speaker combo",
       "url": "https://www.techradar.com/audio/looking-to-get-into-vinyl-heres-your-chance-to-win-a-ready-to-play-turntable-and-speaker-starter-kit-from-majority",
       "publishedAt": "2026-12-07T16:00:00.000Z",
@@ -3313,6 +3379,17 @@
       "image": "https://cdn.mos.cms.futurecdn.net/LEuCidYSyckxB5Ft7yB27a-1920-80.jpg",
       "category": "喇叭",
       "articleType": "其他"
+    },
+    {
+      "source": "TechRadar",
+      "title": "'A small price to pay for open-back perfection': HEDD's superb new HEDDphone DX master the lows and gain five sweet stars",
+      "url": "https://www.techradar.com/audio/headphones/hedd-heddphone-dx-review",
+      "publishedAt": "2026-12-07T16:00:00.000Z",
+      "author": "",
+      "description": "The HEDDphone D1 headphones are a stunning pair of mid-budget over-ears, with a proprietary driver design that kills audiophile-grade options three times the price",
+      "image": "https://cdn.mos.cms.futurecdn.net/BbpZZgEp72o6Qxtp4j8tJ6-2327-80.jpg",
+      "category": "耳機",
+      "articleType": "評測"
     },
     {
       "source": "SoundGuys",
@@ -3887,17 +3964,6 @@
       "articleType": "其他"
     },
     {
-      "source": "TechRadar",
-      "title": "Sony refreshed my favourite over-ear headphones for travel, the WH-1000XM4 — and you can grab one for 35% off",
-      "url": "https://www.techradar.com/audio/wireless-headphones/sony-refreshed-my-favourite-over-ear-headphones-for-travel-the-wh-1000xm4-and-you-can-grab-one-for-35-percent-off",
-      "publishedAt": "2026-12-03T06:06:14.000Z",
-      "author": "Nico Arboleda",
-      "description": "The new WH-1000XM4C is even cheaper than its Black Friday price",
-      "image": "https://cdn.mos.cms.futurecdn.net/GrD2wAM7bydZULQAs9YgCZ-2000-80.jpg",
-      "category": "耳機",
-      "articleType": "其他"
-    },
-    {
       "source": "BGR",
       "title": "Do This If You Think Your Earbuds Are Getting A Little Too Old - BGR",
       "url": "https://www.bgr.com/2331649/dont-buy-new-earbuds-replace-ear-tips-instead/",
@@ -4042,17 +4108,6 @@
     },
     {
       "source": "TechRadar",
-      "title": "My 5 favorite Spotify Wrapped 2026 features in this year's recap — from Time Machine to Sound Status",
-      "url": "https://www.techradar.com/audio/spotify/spotify-wrapped-2026-is-live-heres-how-to-find-it-and-my-5-favorite-new-features",
-      "publishedAt": "2026-12-02T13:00:00.000Z",
-      "author": "David Nield",
-      "description": "Spotify users, you now have the opportunity to look back on the year that was, and remember what you listened to.",
-      "image": "https://cdn.mos.cms.futurecdn.net/TdCLwWkepvudMpMuAnF8Jj-2560-80.jpg",
-      "category": "其他音訊",
-      "articleType": "其他"
-    },
-    {
-      "source": "TechRadar",
       "title": "Can't find your Spotify Wrapped 2026? These tried-and-tested fixes to help it to show up",
       "url": "https://www.techradar.com/audio/spotify/spotify-wrapped-2026-not-working-try-these-3-fixes-to-help-it-show-up",
       "publishedAt": "2026-12-02T13:00:00.000Z",
@@ -4061,6 +4116,17 @@
       "image": "https://cdn.mos.cms.futurecdn.net/z8roqBoyBfedvkhv4ZryzT-2000-80.jpg",
       "category": "其他音訊",
       "articleType": "評測"
+    },
+    {
+      "source": "TechRadar",
+      "title": "My 5 favorite Spotify Wrapped 2026 features in this year's recap — from Time Machine to Sound Status",
+      "url": "https://www.techradar.com/audio/spotify/spotify-wrapped-2026-is-live-heres-how-to-find-it-and-my-5-favorite-new-features",
+      "publishedAt": "2026-12-02T13:00:00.000Z",
+      "author": "David Nield",
+      "description": "Spotify users, you now have the opportunity to look back on the year that was, and remember what you listened to.",
+      "image": "https://cdn.mos.cms.futurecdn.net/TdCLwWkepvudMpMuAnF8Jj-2560-80.jpg",
+      "category": "其他音訊",
+      "articleType": "其他"
     },
     {
       "source": "Tom's Guide",
@@ -5226,479 +5292,6 @@
       "description": "How you can watch New Zealand vs England for free from anywhere in the world with TV channels, live streams for the Nations Championship third-place playoff.",
       "image": "https://cdn.mos.cms.futurecdn.net/UTHnxGKfJ9a3c4vv739nkk-2560-80.jpg",
       "category": "串流播放器",
-      "articleType": "其他"
-    },
-    {
-      "source": "BGR",
-      "title": "Nothing's New Earbuds Aren't For Music - Here's What They Do Instead - BGR",
-      "url": "https://www.bgr.com/2329441/nothing-ear-note-earbuds-explained/",
-      "publishedAt": "2026-11-27T21:32:00.000Z",
-      "author": "Jonathan Sayers",
-      "description": "Nothing's new earbuds, the Ear (note) are designed with AI technology that will generate a transcription of your conversations as well as let you record.",
-      "image": "https://www.bgr.com/img/gallery/nothings-new-earbuds-arent-for-music-heres-what-they-do-instead/l-intro-1795789536.jpg",
-      "category": "耳機",
-      "articleType": "新聞"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "I'm flying the flag for wired headphones this Black Friday with nine awesome offers",
-      "url": "https://www.whathifi.com/headphones/wired-headphones/wired-headphones-are-back-in-fashion-and-ive-found-9-brilliant-discounts-for-black-friday",
-      "publishedAt": "2026-11-27T20:50:36.000Z",
-      "author": "Andy Madden",
-      "description": "Looking for a physical connection?",
-      "image": "https://cdn.mos.cms.futurecdn.net/p3L8NpNkQR9VJWxF2mpEx3-2560-80.jpg",
-      "category": "耳機",
-      "articleType": "其他"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "I review hi-fi for a living and this Naim music streamer I use every day has its price slashed by £550",
-      "url": "https://www.whathifi.com/hi-fi/music-streamers/hi-fi-deal-alert-this-five-star-naim-streamer-i-use-every-day-has-its-price-slashed-by-gbp550",
-      "publishedAt": "2026-11-27T20:49:02.000Z",
-      "author": "Kashfia Kabir",
-      "description": "The Uniti Atom Headphone Amplifier is yours for £1949 in this Black Friday hi-fi deal",
-      "image": "https://cdn.mos.cms.futurecdn.net/KKRqkkWtAcFMm4aJxRhUeK-2560-80.jpg",
-      "category": "耳機",
-      "articleType": "評測"
-    },
-    {
-      "source": "TechRadar",
-      "title": "If you’re a runner or cyclist, it’s time to ditch the AirPods and fall in love with the Shokz OpenRun Pro 2 — and as luck would have it, they’re cheaper than ever for Black Friday",
-      "url": "https://www.techradar.com/health-fitness/fitness-headphones/im-a-fitness-tech-reviewer-if-runners-and-cyclists-buy-one-thing-on-black-friday-it-should-be-the-shokz-openrun-pro-2-at-a-lowest-ever-price",
-      "publishedAt": "2026-11-27T20:46:11.000Z",
-      "author": "Matt Evans",
-      "description": "Yes, that really is my head wearing the Shokz OpenRun Pro 2 — but at a lowest-ever price, it could be yours very soon.",
-      "image": "https://cdn.mos.cms.futurecdn.net/RxhpDV9sCYn2Vt8hwYGbVK-922-80.jpg",
-      "category": "耳機",
-      "articleType": "其他"
-    },
-    {
-      "source": "Tom's Guide",
-      "title": "My favorite headphones aren’t from Sony, Bose or JBL, and they’re currently down to their lowest ever price for Black Friday",
-      "url": "https://www.tomsguide.com/audio/over-ear-headphones/black-friday-marshall-monitor-iii-lowest-price-november-2026",
-      "publishedAt": "2026-11-27T19:55:26.000Z",
-      "author": "Nikita Achanta",
-      "description": "Rock 'n' roll looks and sound",
-      "image": "https://cdn.mos.cms.futurecdn.net/qzJRt3SGxYzgPPhzfWKXj-2560-80.jpg",
-      "category": "耳機",
-      "articleType": "其他"
-    },
-    {
-      "source": "SoundGuys",
-      "title": "Sony WH-CH730N drop to a record-low $98 for Black Friday",
-      "url": "https://www.soundguys.com/sony-wh-ch730n-black-friday-deal-166973/",
-      "publishedAt": "2026-11-27T17:54:28.000Z",
-      "author": "Matt Horne",
-      "description": "Save $82 on the Sony WH-CH730N noise canceling headphones on Amazon, a new low with a foldable design and multipoint connectivity.",
-      "image": "https://www.soundguys.com/wp-content/uploads/2026/09/sony-wh-ch730N-hero.jpg",
-      "category": "耳機",
-      "articleType": "其他"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "The Black Friday deals of the week – top discounts on five-star headphones, Award-winning OLED TVs and more, hand-picked by our experts",
-      "url": "https://www.whathifi.com/av/the-black-friday-deals-of-the-week-top-discounts-on-five-star-headphones-award-winning-oled-tvs-and-more-hand-picked-by-our-experts",
-      "publishedAt": "2026-11-27T17:54:10.000Z",
-      "author": "Daniel Furn",
-      "description": "A very special deals of the week roundup",
-      "image": "https://cdn.mos.cms.futurecdn.net/AGSA8mGkZHdGbKAoJEaFwm-1920-80.jpg",
-      "category": "耳機",
-      "articleType": "其他"
-    },
-    {
-      "source": "SoundGuys",
-      "title": "The best portable Bluetooth speaker for bass is over $100 off right now",
-      "url": "https://www.soundguys.com/brane-x-black-friday-deal-167028/",
-      "publishedAt": "2026-11-27T17:52:43.000Z",
-      "author": "Dave Carr",
-      "description": "The Brane X, our top Bluetooth speaker for bass, is $115 off for Black Friday. Get serious bass, Wi-Fi, and Apple AirPlay for just $434.",
-      "image": "https://www.soundguys.com/wp-content/uploads/2024/11/Brane-X_10-scaled.jpeg",
-      "category": "喇叭",
-      "articleType": "其他"
-    },
-    {
-      "source": "TechRadar",
-      "title": "Fancy a spin? These are the 9 best Black Friday CD player deals I've found — all savings live now",
-      "url": "https://www.techradar.com/audio/portable-media-players/black-friday-cd-player-on-your-mind-im-an-audio-editor-and-these-are-the-9-best-discounted-disc-spinners-ive-spotted-so-far",
-      "publishedAt": "2026-11-27T17:24:27.000Z",
-      "author": "Becky Scarrott",
-      "description": "They'll spin you right round baby, right round…",
-      "image": "https://cdn.mos.cms.futurecdn.net/MEqgdDkVkiQprY2ctBxND-2560-80.jpg",
-      "category": "其他音訊",
-      "articleType": "其他"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "I’ve struck audiophile gold on Black Friday with this stunning premium hi-fi bundle deal",
-      "url": "https://www.whathifi.com/hi-fi/this-stunning-hi-fi-system-deal-combines-five-star-kef-speakers-with-an-awesome-arcam-streaming-amp-and-ticks-all-the-black-friday-boxes",
-      "publishedAt": "2026-11-27T17:23:04.000Z",
-      "author": "Andy Madden",
-      "description": "I seriously rate this streaming set-up",
-      "image": "https://cdn.mos.cms.futurecdn.net/aAGzjQQm9X3mjMt5udPieS-2560-80.jpg",
-      "category": "喇叭",
-      "articleType": "其他"
-    },
-    {
-      "source": "BGR",
-      "title": "6 Ways To Find New Songs With Apple Music - BGR",
-      "url": "https://www.bgr.com/2322510/ways-find-new-songs-apple-music/",
-      "publishedAt": "2026-11-27T17:17:00.000Z",
-      "author": "José Adorno",
-      "description": "Apple's music service has many corners designed to discover new sounds, including related artists, similar songs, and even Siri playlists.",
-      "image": "https://www.bgr.com/img/gallery/6-ways-to-find-new-songs-with-apple-music/l-intro-1795124490.jpg",
-      "category": "其他音訊",
-      "articleType": "其他"
-    },
-    {
-      "source": "SoundGuys",
-      "title": "JBL Vibe Beam 2 noise canceling earbuds are under $40",
-      "url": "https://www.soundguys.com/jbl-vibe-beam-2-deal-166935/",
-      "publishedAt": "2026-11-27T16:52:02.000Z",
-      "author": "Matt Horne",
-      "description": "The JBL Vibe Beam 2 are 38% off on Amazon this Black Friday season, a budget way to get noise canceling, JBL Pure Bass, and IP54 protection.",
-      "image": "https://www.soundguys.com/wp-content/uploads/2025/01/jbl-vibe-beam-hero.jpg",
-      "category": "耳機",
-      "articleType": "其他"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "Black Friday be damned – this is the premium KEF soundbar I am recommending for music and movie lovers",
-      "url": "https://www.whathifi.com/tv-home-cinema/soundbars/black-friday-be-damned-this-is-the-premium-kef-soundbar-i-am-recommending-for-music-and-movie-lovers",
-      "publishedAt": "2026-11-27T16:44:57.000Z",
-      "author": "Robyn Quick",
-      "description": "The XIO really is the cream of the crop",
-      "image": "https://cdn.mos.cms.futurecdn.net/Cs9UrHpQowMigQZFPA9NCL-1920-80.jpg",
-      "category": "Soundbar",
-      "articleType": "其他"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "This rare Rega deal on a terrific plug-and-play turntable system is the perfect hi-fi vinyl starter pack",
-      "url": "https://www.whathifi.com/hi-fi/turntables/this-rare-rega-deal-on-a-terrific-plug-and-play-turntable-system-is-the-perfect-hi-fi-vinyl-starter-pack",
-      "publishedAt": "2026-11-27T16:15:29.000Z",
-      "author": "Kashfia Kabir",
-      "description": "Save £200 on the superb, five-star Rega System One package",
-      "image": "https://cdn.mos.cms.futurecdn.net/voBiSXyyRExdmZiGexUeyB-1067-80.jpg",
-      "category": "黑膠／唱盤",
-      "articleType": "其他"
-    },
-    {
-      "source": "TechRadar",
-      "title": "I asked TechRadar's experts for their top Black Friday picks — they chose these laptops, headphones, TVs, gaming upgrades and more",
-      "url": "https://www.techradar.com/seasonal-sales/i-asked-techradars-experts-for-their-top-black-friday-picks-dont-miss-discounts-on-these-hand-picked-laptops-headphones-tvs-gaming-upgrades-and-more",
-      "publishedAt": "2026-11-27T16:06:11.000Z",
-      "author": "Josephine Watson",
-      "description": "Looking for the best Christmas gifts for tech lovers in your life? These are some of the best gadgets we've tested at excellent prices for Black Friday",
-      "image": "https://cdn.mos.cms.futurecdn.net/Nz6MPGGQdP8QvAbhQvQXx9-1920-80.jpg",
-      "category": "耳機",
-      "articleType": "評測"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "These are the 6 pairs of budget stereo speakers I'm recommending this Black Friday – and they're all five-star performers",
-      "url": "https://www.whathifi.com/speakers/hi-fi-speakers/these-are-the-6-pairs-of-budget-stereo-speakers-im-recommending-this-black-friday-and-theyre-all-five-star-performers",
-      "publishedAt": "2026-11-27T16:01:17.000Z",
-      "author": "Harry McKerrell",
-      "description": "Performance? High. Prices? Low.",
-      "image": "https://cdn.mos.cms.futurecdn.net/q8yJ48UjJnAR7o6HFEDA3P-2560-80.jpg",
-      "category": "喇叭",
-      "articleType": "其他"
-    },
-    {
-      "source": "SoundGuys",
-      "title": "Black Friday deal takes 40% off Sony's WF-C510 earbuds",
-      "url": "https://www.soundguys.com/sony-wf-c510-black-friday-deal-167019/",
-      "publishedAt": "2026-11-27T14:55:54.000Z",
-      "author": "Matt Horne",
-      "description": "Save $28 on the Sony WF-C510 true wireless earbuds on Amazon this Black Friday, with 22 hours of battery life and Ambient Sound Mode.",
-      "image": "https://www.soundguys.com/wp-content/uploads/2024/09/sony-wf-c510-buds.jpg",
-      "category": "耳機",
-      "articleType": "其他"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "I've lived with these five-star Bose wireless earbuds for a year – believe me, £110 off is a sensational Black Friday deal",
-      "url": "https://www.whathifi.com/headphones/wireless-earbuds/ive-lived-with-these-five-star-bose-wireless-earbuds-for-a-year-believe-me-gbp110-off-is-a-sensational-black-friday-deal",
-      "publishedAt": "2026-11-27T14:50:53.000Z",
-      "author": "Harry McKerrell",
-      "description": "A monster saving with a personal What Hi-Fi? endorsement",
-      "image": "https://cdn.mos.cms.futurecdn.net/qqbrc4UL72E4s8seKTSvA5-2560-80.jpg",
-      "category": "耳機",
-      "articleType": "其他"
-    },
-    {
-      "source": "Tom's Guide",
-      "title": "Should you buy AirPods or Beats this Black Friday? I've found the best deals from $89",
-      "url": "https://www.tomsguide.com/wellness/fitness/airpods-black-friday-november-27-26",
-      "publishedAt": "2026-11-27T14:50:04.000Z",
-      "author": "Jane McGuire",
-      "description": "Trust me, I review headphones for a living",
-      "image": "https://cdn.mos.cms.futurecdn.net/E5ypv92Mkhq6sXuvkfBRLm-2000-80.jpg",
-      "category": "耳機",
-      "articleType": "評測"
-    },
-    {
-      "source": "Tom's Guide",
-      "title": "My favorite sleep headphones from Ozlo are on sale this Black Friday, along with 2 other noise-blocking deals I’d actually buy",
-      "url": "https://www.tomsguide.com/wellness/sleep-tech/ozlos-sleep-headphones-are-the-best-ive-tested-and-theyre-on-sale-this-black-friday-along-with-two-other-deals-id-snap-up-to-block-out-noisy-neighbours-and-snorers",
-      "publishedAt": "2026-11-27T14:45:00.000Z",
-      "author": "Eve Davies",
-      "description": "Even my partner's walrus-like snoring stands no chance against these sleep headphones — and they're up to $64 in Black Friday sales",
-      "image": "https://cdn.mos.cms.futurecdn.net/evhduDQHYH4uEQAHhg3skj-1600-80.jpg",
-      "category": "耳機",
-      "articleType": "評測"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "Score big with these Black Friday vinyl record deals on movie soundtracks",
-      "url": "https://www.whathifi.com/hi-fi/vinyl/score-big-with-these-black-friday-vinyl-record-deals-on-movie-soundtracks",
-      "publishedAt": "2026-11-27T14:39:54.000Z",
-      "author": "Ioan Hazell",
-      "description": "These grooves were made for film scores",
-      "image": "https://cdn.mos.cms.futurecdn.net/ePx2j2TrXdHByDxuoPRrKW-1500-80.jpg",
-      "category": "黑膠／唱盤",
-      "articleType": "其他"
-    },
-    {
-      "source": "TechRadar",
-      "title": "The best Black Friday Bluetooth speaker deals: huge discounts on JBL, Bose, Sonos and more, all selected by our audio experts",
-      "url": "https://www.techradar.com/seasonal-sales/the-best-black-friday-bluetooth-speaker-deals-huge-discounts-on-jbl-bose-sonos-and-more-all-selected-by-our-audio-experts-nov-27",
-      "publishedAt": "2026-11-27T14:28:52.000Z",
-      "author": "Harry Padoan",
-      "description": "I've found the most unmissable Bluetooth speaker deals around",
-      "image": "https://cdn.mos.cms.futurecdn.net/Uy6a6YH2b6VSLWPSLQSbXT-1920-80.jpg",
-      "category": "喇叭",
-      "articleType": "其他"
-    },
-    {
-      "source": "SoundGuys",
-      "title": "Save $100 on the Shokz OpenFit 2 Plus with Dolby Audio",
-      "url": "https://www.soundguys.com/shokz-openfit-2-plus-amazon-deal-167018/",
-      "publishedAt": "2026-11-27T14:26:32.000Z",
-      "author": "Matt Horne",
-      "description": "The Shokz OpenFit 2 Plus open-ear earbuds are half off on Amazon, adding Dolby Audio and Qi wireless charging to the OpenFit 2 design.",
-      "image": "https://www.soundguys.com/wp-content/uploads/2026/11/Shokz-OpenFit-2-Plus-Featured.jpg",
-      "category": "耳機",
-      "articleType": "其他"
-    },
-    {
-      "source": "Tom's Guide",
-      "title": "I tested the Neurable One brain-scanning headphones to fix my focus, and you can get yours for $50 off in huge Black Friday deal",
-      "url": "https://www.tomsguide.com/audio/over-ear-headphones/neurable-one-brain-scanning-headphones-black-friday-deal-50-dollars-off",
-      "publishedAt": "2026-11-27T14:24:13.000Z",
-      "author": "Jason England",
-      "description": "A gym workout for focus.",
-      "image": "https://cdn.mos.cms.futurecdn.net/i4fFafp9yYi65XAQqCXPNk-2560-80.png",
-      "category": "耳機",
-      "articleType": "評測"
-    },
-    {
-      "source": "TechRadar",
-      "title": "The best noise cancelling headphones for all budgets, based on our extensive testing",
-      "url": "https://www.techradar.com/audio/headphones/the-best-noise-cancelling-headphones",
-      "publishedAt": "2026-11-27T14:04:19.000Z",
-      "author": "Matt Bolton",
-      "description": "Go radio silent with the best noise cancelling headphones",
-      "image": "https://cdn.mos.cms.futurecdn.net/7ZJKS3SrqycqQkwwxFhQb3-1920-80.jpg",
-      "category": "耳機",
-      "articleType": "其他"
-    },
-    {
-      "source": "BGR",
-      "title": "What To Do If Your Wireless Headphones Stop Holding A Charge - BGR",
-      "url": "https://www.bgr.com/2325578/what-to-do-wireless-headphones-stop-holding-charge/",
-      "publishedAt": "2026-11-27T13:47:00.000Z",
-      "author": "Suzanne Bonnett",
-      "description": "If your wireless headphones won't hold a charge anymore, check for problems with the hardware and software before replacing them.",
-      "image": "https://www.bgr.com/img/gallery/what-to-do-if-your-wireless-headphones-stop-holding-a-charge/l-intro-1795461076.jpg",
-      "category": "耳機",
-      "articleType": "其他"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "Over two-thirds of our readers want hi-fi separates Black Friday deals – these are the nine best I’ve spotted",
-      "url": "https://www.whathifi.com/hi-fi/black-friday-hifi-separates-2026",
-      "publishedAt": "2026-11-27T13:38:01.000Z",
-      "author": "Daniel Furn",
-      "description": "I searched the sales and found nine stunning separates",
-      "image": "https://cdn.mos.cms.futurecdn.net/QW6PuCrFLu4cbfr4kYXMZ3-2560-80.jpg",
-      "category": "其他音訊",
-      "articleType": "其他"
-    },
-    {
-      "source": "SoundGuys",
-      "title": "Grab Sony's WI-C100 neckband earbuds for just over $20",
-      "url": "https://www.soundguys.com/sony-wi-c100-deal-166944/",
-      "publishedAt": "2026-11-27T13:28:07.000Z",
-      "author": "Matt Horne",
-      "description": "The Sony WI-C100 wireless earbuds are 42% off on Amazon, a budget pick with up to 25 hours of battery, IPX4 protection, and a built-in mic.",
-      "image": "https://www.soundguys.com/wp-content/uploads/2023/05/sony-wi-c100-product-image.jpg",
-      "category": "耳機",
-      "articleType": "其他"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "How to watch Ireland vs Australia: live stream Nations Championship for FREE",
-      "url": "https://www.whathifi.com/streaming-entertainment/how-to-watch/ireland-vs-australia-nations-championship-2026-fifth-place-playoff-free",
-      "publishedAt": "2026-11-27T13:00:00.000Z",
-      "author": "Aatif Sulleyman",
-      "description": "How you can watch Ireland vs Australia for free from anywhere in the world with TV channels, live streams for the Nations Championship fifth-place playoff.",
-      "image": "https://cdn.mos.cms.futurecdn.net/fma33B84dkEWq7NrFA52J7-1920-80.jpg",
-      "category": "串流播放器",
-      "articleType": "其他"
-    },
-    {
-      "source": "TechRadar",
-      "title": "The Innioasis Y2 music player is the second-gen version of the iPod Classic throwback — and it can be yours for $66",
-      "url": "https://www.techradar.com/audio/portable-media-players/cheap-ipod-classic-tribute-returns-with-usd66-sequel-innioasis-y2-has-microsd-storage-bluetooth-5-3-and-the-iconic-clickwheel",
-      "publishedAt": "2026-11-27T12:57:18.000Z",
-      "author": "David Nield",
-      "description": "Innioasis has released a follow-up to its original iPod Classic clone, and there are some useful upgrades.",
-      "image": "https://cdn.mos.cms.futurecdn.net/KZxY4t7bLpsvhiKwKVbZf8-1600-80.jpg",
-      "category": "其他音訊",
-      "articleType": "新聞"
-    },
-    {
-      "source": "SoundGuys",
-      "title": "JLab JBuds Lux ANC headphones drop below $45 for Black Friday",
-      "url": "https://www.soundguys.com/jlab-jbuds-lux-anc-deal-black-friday-166977/",
-      "publishedAt": "2026-11-27T12:38:56.000Z",
-      "author": "Matt Horne",
-      "description": "The JLab JBuds Lux ANC noise canceling headphones fall to a record-low $44.99 on Amazon, with multipoint, spatial audio, and USB-C audio.",
-      "image": "https://www.soundguys.com/wp-content/uploads/2024/04/JLab-JBuds-Lux-ANC-wear.jpg",
-      "category": "耳機",
-      "articleType": "其他"
-    },
-    {
-      "source": "SoundGuys",
-      "title": "Soundcore Life Q30 noise canceling headphones drop to $53.19",
-      "url": "https://www.soundguys.com/soundcore-life-q30-deal-166937/",
-      "publishedAt": "2026-11-27T11:49:04.000Z",
-      "author": "Matt Horne",
-      "description": "Save 34% on Soundcore Life Q30 headphones on Amazon, their lowest price in six months, with hybrid ANC, custom EQ, and multipoint support.",
-      "image": "https://www.soundguys.com/wp-content/uploads/2024/02/Soundcore-Life-Q30-on-table.jpg",
-      "category": "耳機",
-      "articleType": "其他"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "Looking to boost your headphones’ performance? This Black Friday discount on an Award-winning DAC could be just what you need",
-      "url": "https://www.whathifi.com/hi-fi/dacs/looking-to-boost-your-headphones-performance-this-black-friday-discount-on-an-award-winning-dac-could-be-just-what-you-need",
-      "publishedAt": "2026-11-27T11:45:27.000Z",
-      "author": "Ioan Hazell",
-      "description": "The pocket-sized iFi Go Link 2 won our Readers’ Award 2026",
-      "image": "https://cdn.mos.cms.futurecdn.net/FYWnbRJdVsgckyeSZFUnua-1920-80.jpg",
-      "category": "耳機",
-      "articleType": "其他"
-    },
-    {
-      "source": "SoundGuys",
-      "title": "Shokz OpenDots 2 clip-on earbuds hit a record low of $139.95",
-      "url": "https://www.soundguys.com/shokz-opendots-2-deal-black-friday-166976/",
-      "publishedAt": "2026-11-27T11:37:07.000Z",
-      "author": "Matt Horne",
-      "description": "Save $60 on Shokz OpenDots 2 clip-on earbuds on Amazon this Black Friday season, a new low, with wireless charging and an IP57 rating.",
-      "image": "https://www.soundguys.com/wp-content/uploads/2026/06/wearing-shokz-opendots-2-scaled-e1780530831648.jpg",
-      "category": "耳機",
-      "articleType": "其他"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "How to watch Nations Championship finals weekend: live stream for FREE",
-      "url": "https://www.whathifi.com/streaming-entertainment/how-to-watch/nations-championship-finals-weekend-2026",
-      "publishedAt": "2026-11-27T11:25:00.000Z",
-      "author": "Aatif Sulleyman",
-      "description": "How to watch Nations Championship finals weekend 2026 live streams around the world. Free coverage, fixtures, schedule and preview from Twickenham.",
-      "image": "https://cdn.mos.cms.futurecdn.net/JatwmERcfbbWY45NZx8LDS-1920-80.jpg",
-      "category": "串流播放器",
-      "articleType": "其他"
-    },
-    {
-      "source": "TechRadar",
-      "title": "These new HEDD open-back headphones are designed for one thing: BASS",
-      "url": "https://www.techradar.com/audio/headphones/we-gave-these-headphones-a-glowing-5-star-review-and-their-pricier-successors-are-designed-to-be-the-best-bass-cans-youve-ever-heard-of",
-      "publishedAt": "2026-11-27T10:30:40.000Z",
-      "author": "Tom Bedford",
-      "description": "The HEDD Heddphone DX follows on from the 5-star D1, designed to allow lower bass than rival cans.",
-      "image": "https://cdn.mos.cms.futurecdn.net/VQkPzqpKyYuE35WiYjnL8U-1776-80.jpg",
-      "category": "耳機",
-      "articleType": "評測"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "LIVE Black Friday headphones deals: our experts track down bargains on wireless and wired earbuds",
-      "url": "https://www.whathifi.com/live/news/best-black-friday-headphones-deals-27-11-2026",
-      "publishedAt": "2026-11-27T10:22:22.000Z",
-      "author": "Harry McKerrell",
-      "description": "Follow our live updates for the best deals on headphones and earbuds",
-      "image": "https://cdn.mos.cms.futurecdn.net/AkWPJuZsiuAoJNTjio5nVL-1175-80.jpg",
-      "category": "耳機",
-      "articleType": "新聞"
-    },
-    {
-      "source": "BGR",
-      "title": "4 Earbuds With Helpful Sleep Features - BGR",
-      "url": "https://www.bgr.com/2318889/earbuds-helpful-sleeping-features/",
-      "publishedAt": "2026-11-27T10:17:00.000Z",
-      "author": "Suzanne Bonnett",
-      "description": "Getting a good night's sleep can be tough, but tech can make the difference. The best earbuds with helpful sleep features include models from Anker and Ozlo.",
-      "image": "https://www.bgr.com/img/gallery/4-earbuds-with-helpful-sleep-features/l-intro-1794917956.jpg",
-      "category": "耳機",
-      "articleType": "其他"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "These comfortable open-back Sennheisers are at their lowest-ever price this Black Friday",
-      "url": "https://www.whathifi.com/headphones/these-comfortable-open-back-sennheisers-are-at-their-lowest-ever-price-this-black-friday",
-      "publishedAt": "2026-11-27T09:56:55.000Z",
-      "author": "Ioan Hazell",
-      "description": "Get yourself some smooth, lightweight cans at a £104 discount",
-      "image": "https://cdn.mos.cms.futurecdn.net/yzcpSC83UXqPWncqA4KyCH-1920-80.jpg",
-      "category": "耳機",
-      "articleType": "其他"
-    },
-    {
-      "source": "Tom's Guide",
-      "title": "The ultimate gym headphones are $100 off for Black Friday — the Beats 360 are waterproof, sweatproof, modular and sound great",
-      "url": "https://www.tomsguide.com/audio/over-ear-headphones/the-ultimate-gym-headphones-are-usd100-off-for-black-friday-the-beats-360-are-waterproof-sweatproof-modular-and-sound-great",
-      "publishedAt": "2026-11-27T09:50:53.000Z",
-      "author": "Peter Wolinski",
-      "description": "A lot of versatility for the money",
-      "image": "https://cdn.mos.cms.futurecdn.net/wED4FJGRezbRRUimsvKe74-1523-80.jpg",
-      "category": "耳機",
-      "articleType": "其他"
-    },
-    {
-      "source": "Tom's Guide",
-      "title": "Physical media is cool again and these are the turntable, cassette player, CD and vinyl deals you need to make the most of this Black Friday",
-      "url": "https://www.tomsguide.com/audio/turntable-cassette-player-cd-and-vinyl-deals-black-friday-27-november-2026",
-      "publishedAt": "2026-11-27T09:12:09.000Z",
-      "author": "Ashley Thieme",
-      "description": "A musical marvel",
-      "image": "https://cdn.mos.cms.futurecdn.net/AAxw9nZdFymUdUKSL5J5CU-2560-80.png",
-      "category": "黑膠／唱盤",
-      "articleType": "其他"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "Looking for a simple retro-styled hi-fi system? This Black Friday bundle might be the deal for you!",
-      "url": "https://www.whathifi.com/hi-fi/looking-for-a-simple-retro-styled-hi-fi-system-this-black-friday-bundle-might-be-the-deal-for-you",
-      "publishedAt": "2026-11-27T09:02:29.000Z",
-      "author": "Ioan Hazell",
-      "description": "This Ruark Audio R610 & Sabre-R combo keeps your streaming simple",
-      "image": "https://cdn.mos.cms.futurecdn.net/p4ZsMrQ2kkbp3cviQksZ9b-2074-80.jpg",
-      "category": "串流播放器",
-      "articleType": "其他"
-    },
-    {
-      "source": "SoundGuys",
-      "title": "I test headphones for a living: 7 Black Friday deals I'd buy and 3 I'd skip",
-      "url": "https://www.soundguys.com/black-friday-headphone-deals-166809/",
-      "publishedAt": "2026-11-27T09:00:19.000Z",
-      "author": "Christian Thomas",
-      "description": "If you're hoping to score a deal this Black Friday, why not listen to our lab tester's opinion on what's worth your time — and what isn't?",
-      "image": "https://www.soundguys.com/wp-content/uploads/2025/06/nothing-headphone-1-lifestyle-wearing_4.jpg",
-      "category": "耳機",
       "articleType": "其他"
     }
   ]
