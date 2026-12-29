@@ -1,8 +1,107 @@
 {
-  "generatedAt": "2026-12-29T04:37:52.655Z",
+  "generatedAt": "2026-12-29T23:04:36.988Z",
   "days": 30,
-  "count": 475,
+  "count": 471,
   "articles": [
+    {
+      "source": "TechRadar",
+      "title": "2026 was the year wired earbuds came back in a big way, and I predict 2027 will see more IEMs gain ANC and other typically Bluetooth features — here’s why",
+      "url": "https://www.techradar.com/audio/earbuds-airpods/prediction-after-the-resounding-success-of-boses-anc-equipped-wired-earbuds-im-expecting-even-more-wired-models-to-feature-noise-cancelling-capabilities-in-2027-heres-why",
+      "publishedAt": "2026-12-29T17:00:00.000Z",
+      "author": "Harry Padoan",
+      "description": "The Bose Noise Cancelling Wired Earbuds blew me away with their impressive ANC and stellar sound, and I’m expecting more brands to replicate the model’s success in 2027.",
+      "image": "https://cdn.mos.cms.futurecdn.net/bwRN6HCWdX3Bv9eBfQwnLc-1920-80.jpg",
+      "category": "耳機",
+      "articleType": "其他"
+    },
+    {
+      "source": "Tom's Guide",
+      "title": "Apple fans can still score big savings before the new year with these 17 deals",
+      "url": "https://www.tomsguide.com/sales-events/17-best-apple-deals-to-shop-before-the-new-year-macbooks-airpods-ipads-and-accessories-from-usd15",
+      "publishedAt": "2026-12-29T14:31:06.000Z",
+      "author": "Olivia Halevy",
+      "description": "Hoping to upgrade your devices for the new year? Check out these Apple deals on Amazon.",
+      "image": "https://cdn.mos.cms.futurecdn.net/aBT2sqWXySPRFxXXgPLtTS-2000-80.jpg",
+      "category": "耳機",
+      "articleType": "其他"
+    },
+    {
+      "source": "TechRadar",
+      "title": "Samsung's upcoming headphones have leaked, but if you want new earbuds, this Galaxy 4 Pro discount is more important",
+      "url": "https://www.techradar.com/audio/earbuds-airpods/samsungs-upcoming-headphones-could-distract-you-from-the-buds-4-pros-big-discount-but-id-just-pick-up-the-older-pairs-while-theyre-cheap",
+      "publishedAt": "2026-12-29T12:16:53.000Z",
+      "author": "Tom Bedford",
+      "description": "Renders have leaked out about Samsung's upcoming over-ear and exercise headphones, but if you want standard earbuds, focus on the discount they're currently enjoying.",
+      "image": "https://cdn.mos.cms.futurecdn.net/YJRemv82hWbo8gbEpDqGmJ-2000-80.jpg",
+      "category": "耳機",
+      "articleType": "新聞"
+    },
+    {
+      "source": "TechRadar",
+      "title": "Want your headphones to sound magical? This new website lets you find the perfect EQ tuning for your ears",
+      "url": "https://www.techradar.com/audio/a-redditor-created-a-tool-to-make-your-headphones-and-earbuds-sound-magical-and-ive-already-used-it-to-tune-half-the-earbuds-i-have",
+      "publishedAt": "2026-12-29T11:18:38.000Z",
+      "author": "Tom Bedford",
+      "description": "This tool, created by a Redditor, helps you find your preferred headphone or earbud equalization. It's a little complex, but the pay-off is worth it.",
+      "image": "https://cdn.mos.cms.futurecdn.net/DYLvQa9JR9i3bjpN79HmjL-2479-80.jpg",
+      "category": "耳機",
+      "articleType": "其他"
+    },
+    {
+      "source": "TechRadar",
+      "title": "Check that this AirPods Pro 3 bug isn't using up all of your storage",
+      "url": "https://www.techradar.com/audio/earbuds-airpods/airpods-pro-3-using-up-loads-of-your-phone-storage-youre-not-alone-users-are-reporting-a-nasty-update-bug",
+      "publishedAt": "2026-12-29T11:00:12.000Z",
+      "author": "Tom Bedford",
+      "description": "An AirPods Pro 3 bug causes the earbuds to repeatedly download the same firmware, and users are losing massive amounts of space.",
+      "image": "https://cdn.mos.cms.futurecdn.net/jjwpZomkJnjAtPgdYR2TMh-2560-80.jpg",
+      "category": "耳機",
+      "articleType": "其他"
+    },
+    {
+      "source": "What Hi-Fi?",
+      "title": "2027 should be the year I finally get what I’ve always wanted with OLED TVs",
+      "url": "https://www.whathifi.com/tv-home-cinema/televisions/2027-should-be-the-year-i-finally-get-what-ive-always-wanted-with-oled-tvs",
+      "publishedAt": "2026-12-29T09:00:00.000Z",
+      "author": "Alastair Stevenson",
+      "description": "But it may be a case of “be careful what you wish for”",
+      "image": "https://cdn.mos.cms.futurecdn.net/bKA8PCQDhSNnBJVmw6hALf-1920-80.jpg",
+      "category": "其他音訊",
+      "articleType": "其他"
+    },
+    {
+      "source": "Tom's Guide",
+      "title": "I tested 25 of the biggest headphones and earbuds releases in 2026 — and these made the top 5",
+      "url": "https://www.tomsguide.com/audio/headphones/i-tested-25-of-the-biggest-headphones-and-earbuds-releases-in-2026-and-these-made-the-top-5",
+      "publishedAt": "2026-12-29T08:30:00.000Z",
+      "author": "Erin Bashford",
+      "description": "2026 has been a fantastic year for audio tech, so I'm rounding up my top 5 new releases in Bluetooth headphones and earbuds.",
+      "image": "https://cdn.mos.cms.futurecdn.net/9SKHYWBPpE7XG53eBEBxRh-2560-80.jpg",
+      "category": "耳機",
+      "articleType": "評測"
+    },
+    {
+      "source": "What Hi-Fi?",
+      "title": "After four years at What Hi-Fi? I’ve finally learned a key truth about good audio",
+      "url": "https://www.whathifi.com/hi-fi/after-four-years-at-what-hi-fi-ive-finally-learned-a-key-truth-about-good-audio",
+      "publishedAt": "2026-12-29T08:00:00.000Z",
+      "author": "Alastair Stevenson",
+      "description": "Was John Stuart Mill right about hi-fi too?",
+      "image": "https://cdn.mos.cms.futurecdn.net/FVob8VsptDzYCUHXAZQa9A-2560-80.jpg",
+      "category": "其他音訊",
+      "articleType": "其他"
+    },
+    {
+      "source": "Tom's Guide",
+      "title": "I tested 14 sets of running headphones in 2026 — these are the 2 I'd actually buy",
+      "url": "https://www.tomsguide.com/audio/headphones/i-tested-14-sets-of-running-headphones-in-2026-these-are-the-two-i-still-use-myself",
+      "publishedAt": "2026-12-29T05:15:00.000Z",
+      "author": "Nick Harris-Fry",
+      "description": "I’ve tried out a lot of great headphones in 2026, but there are two sets that have remained my go-to options for my runs long after I finished reviewing them.",
+      "image": "https://cdn.mos.cms.futurecdn.net/bgUSHkrryqzTa34JymJoWX-2000-80.jpg",
+      "category": "耳機",
+      "articleType": "評測"
+    },
     {
       "source": "BGR",
       "title": "5 Headphones Every Traveler Should Consider - BGR",
@@ -339,8 +438,8 @@
       "url": "https://www.whathifi.com/streaming-entertainment/how-to-watch/south-africa-vs-england-2nd-test-2026-free",
       "publishedAt": "2026-12-25T22:00:00.000Z",
       "author": "Krishi Chowdhary",
-      "description": "Atkinson's brilliant 75 gives England a 20-run first-innings lead, but South Africa fight back",
-      "image": "https://cdn.mos.cms.futurecdn.net/mnXbcynWsVu6vxFhr43Ptg-2560-80.jpg",
+      "description": "Bedingham's magnificent 182 puts South Africa on the brink of levelling the series",
+      "image": "https://cdn.mos.cms.futurecdn.net/VtJMUtjsdkhmvg9uGrHzpL-2167-80.jpg",
       "category": "串流播放器",
       "articleType": "其他"
     },
@@ -372,8 +471,8 @@
       "url": "https://www.whathifi.com/streaming-entertainment/how-to-watch/australia-vs-new-zealand-3rd-test-cricket-free",
       "publishedAt": "2026-12-25T14:00:00.000Z",
       "author": "Krishi Chowdhary",
-      "description": "Blundell leads New Zealand to a commanding 118-run lead heading into Day 4",
-      "image": "https://cdn.mos.cms.futurecdn.net/68HKEjF9jFgfD2HWZGPagL-2560-80.jpg",
+      "description": "Smith and Inglis keep Australia alive as the Boxing Day Test heads into a thrilling final day",
+      "image": "https://cdn.mos.cms.futurecdn.net/YopzGYSUGUzKQCyTNcJzyQ-2347-80.jpg",
       "category": "串流播放器",
       "articleType": "其他"
     },
@@ -420,17 +519,6 @@
       "image": "https://cdn.mos.cms.futurecdn.net/e9XjyToapRiUBPUS772bdJ-1920-80.jpg",
       "category": "喇叭",
       "articleType": "評測"
-    },
-    {
-      "source": "The Verge",
-      "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
-      "publishedAt": "2026-12-24T13:08:03.000Z",
-      "author": "Dominic Preston",
-      "description": "An unredacted filing from Entrepreneur magazine’s lawsuit reveals Meta knew the risk it posed to websites.",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/STK043_VRG_Illo_N_Barclay_4_Meta.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-      "category": "DAC／擴大機",
-      "articleType": "其他"
     },
     {
       "source": "TechRadar",
@@ -3140,17 +3228,6 @@
     },
     {
       "source": "TechRadar",
-      "title": "Nothing unveils the Nothing Ear (Note), AI audio hardware that’s all business",
-      "url": "https://www.techradar.com/ai-platforms-assistants/nothing-unveils-nothing-ear-note",
-      "publishedAt": "2026-12-08T16:00:00.000Z",
-      "author": "Lance Ulanoff",
-      "description": "The Nothing Ear (Note) are high-powered Bluetooth earbuds that are also an AI audio-recording and transcription device, made for the prosumer business market.",
-      "image": "https://cdn.mos.cms.futurecdn.net/fUz3mWmqCDoThdhT3JFtii-1920-80.jpg",
-      "category": "耳機",
-      "articleType": "新聞"
-    },
-    {
-      "source": "TechRadar",
       "title": "Linn 343 Exakt Integrated active speaker system review: stunningly complete and convincing floorstanders",
       "url": "https://www.techradar.com/audio/speakers/linn-exact-integrated-active-speaker-review",
       "publishedAt": "2026-12-08T16:00:00.000Z",
@@ -3159,6 +3236,17 @@
       "image": "https://cdn.mos.cms.futurecdn.net/ucnuZyjYZAe2dDna4Msmqd-2560-80.jpg",
       "category": "喇叭",
       "articleType": "評測"
+    },
+    {
+      "source": "TechRadar",
+      "title": "Nothing unveils the Nothing Ear (Note), AI audio hardware that’s all business",
+      "url": "https://www.techradar.com/ai-platforms-assistants/nothing-unveils-nothing-ear-note",
+      "publishedAt": "2026-12-08T16:00:00.000Z",
+      "author": "Lance Ulanoff",
+      "description": "The Nothing Ear (Note) are high-powered Bluetooth earbuds that are also an AI audio-recording and transcription device, made for the prosumer business market.",
+      "image": "https://cdn.mos.cms.futurecdn.net/fUz3mWmqCDoThdhT3JFtii-1920-80.jpg",
+      "category": "耳機",
+      "articleType": "新聞"
     },
     {
       "source": "SoundGuys",
@@ -3448,17 +3536,6 @@
     },
     {
       "source": "TechRadar",
-      "title": "'A small price to pay for open-back perfection': HEDD's superb new HEDDphone DX master the lows and gain five sweet stars",
-      "url": "https://www.techradar.com/audio/headphones/hedd-heddphone-dx-review",
-      "publishedAt": "2026-12-07T16:00:00.000Z",
-      "author": "",
-      "description": "The HEDDphone D1 headphones are a stunning pair of mid-budget over-ears, with a proprietary driver design that kills audiophile-grade options three times the price",
-      "image": "https://cdn.mos.cms.futurecdn.net/BbpZZgEp72o6Qxtp4j8tJ6-2327-80.jpg",
-      "category": "耳機",
-      "articleType": "評測"
-    },
-    {
-      "source": "TechRadar",
       "title": "Want to get into vinyl? Win a Majority turntable-speaker combo",
       "url": "https://www.techradar.com/audio/looking-to-get-into-vinyl-heres-your-chance-to-win-a-ready-to-play-turntable-and-speaker-starter-kit-from-majority",
       "publishedAt": "2026-12-07T16:00:00.000Z",
@@ -3467,6 +3544,17 @@
       "image": "https://cdn.mos.cms.futurecdn.net/LEuCidYSyckxB5Ft7yB27a-1920-80.jpg",
       "category": "喇叭",
       "articleType": "其他"
+    },
+    {
+      "source": "TechRadar",
+      "title": "'A small price to pay for open-back perfection': HEDD's superb new HEDDphone DX master the lows and gain five sweet stars",
+      "url": "https://www.techradar.com/audio/headphones/hedd-heddphone-dx-review",
+      "publishedAt": "2026-12-07T16:00:00.000Z",
+      "author": "",
+      "description": "The HEDDphone D1 headphones are a stunning pair of mid-budget over-ears, with a proprietary driver design that kills audiophile-grade options three times the price",
+      "image": "https://cdn.mos.cms.futurecdn.net/BbpZZgEp72o6Qxtp4j8tJ6-2327-80.jpg",
+      "category": "耳機",
+      "articleType": "評測"
     },
     {
       "source": "SoundGuys",
@@ -5094,138 +5182,6 @@
       "description": "The best cheap headphones just got even cheaper",
       "image": "https://cdn.mos.cms.futurecdn.net/fiyEHAjbPzPDi5d3GxmUSf-2560-80.png",
       "category": "耳機",
-      "articleType": "其他"
-    },
-    {
-      "source": "BGR",
-      "title": "Your Bose SoundLink Is An Extra Speaker Away From Stereo Sound - BGR",
-      "url": "https://www.bgr.com/2327861/how-bose-soundlink-extra-speaker-stereo-sound/",
-      "publishedAt": "2026-11-29T15:47:00.000Z",
-      "author": "Ethan Stinson",
-      "description": "If you've invested in one Bose SoundLink Max speaker, then you're already halfway to filling your home with your favorite music in stereo.",
-      "image": "https://www.bgr.com/img/gallery/your-bose-soundlink-is-an-extra-speaker-away-from-stereo-sound/l-intro-1795614419.jpg",
-      "category": "喇叭",
-      "articleType": "其他"
-    },
-    {
-      "source": "SoundGuys",
-      "title": "Shokz OpenRun Pro 2 Mini running headphones are $55 off",
-      "url": "https://www.soundguys.com/shokz-openrun-pro-2-mini-deal-166975/",
-      "publishedAt": "2026-11-29T14:41:32.000Z",
-      "author": "Matt Horne",
-      "description": "Shokz OpenRun Pro 2 Mini open-ear headphones are 31% off on Amazon ahead of Black Friday, with DualPitch sound and IP55 sweat resistance.",
-      "image": "https://www.soundguys.com/wp-content/uploads/2026/11/SHOKZ-OpenRun-Pro-2-Mini-Featured.jpg",
-      "category": "耳機",
-      "articleType": "其他"
-    },
-    {
-      "source": "SoundGuys",
-      "title": "Save $160 on Bose QuietComfort Headphones (2nd Gen) this Black Friday",
-      "url": "https://www.soundguys.com/bose-quietcomfort-headphones-2nd-gen-black-friday-deal-166972/",
-      "publishedAt": "2026-11-29T13:06:56.000Z",
-      "author": "Matt Horne",
-      "description": "The Bose QuietComfort Headphones (2nd Gen) are 45% off on Amazon in select colors, with adaptive noise canceling and lossless USB-C audio.",
-      "image": "https://www.soundguys.com/wp-content/uploads/2026/08/Bose-QC-Headphones-2nd-Gen-12-scaled.jpeg",
-      "category": "耳機",
-      "articleType": "其他"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "Starting your first CD hi-fi setup? I recommend this Cyber Monday bundle deal for under £900",
-      "url": "https://www.whathifi.com/hi-fi/starting-your-first-cd-hi-fi-setup-i-recommend-this-black-friday-bundle-deal",
-      "publishedAt": "2026-11-29T13:06:04.000Z",
-      "author": "Ioan Hazell",
-      "description": "This affordable system of separates from Cambridge Audio and Dali could get your CDs spinning",
-      "image": "https://cdn.mos.cms.futurecdn.net/wccArQ957YJkgF5RVvhkuQ-2560-80.jpg",
-      "category": "其他音訊",
-      "articleType": "其他"
-    },
-    {
-      "source": "Tom's Guide",
-      "title": "I use AirPods every day, and I'm grabbing this AirPods Pro 3 Cyber Monday deal for just $149",
-      "url": "https://www.tomsguide.com/sales-events/airpods-pro-3-black-friday-nov-28",
-      "publishedAt": "2026-11-29T13:04:27.000Z",
-      "author": "Mark Spoonauer",
-      "description": "These upgrades are worth it",
-      "image": "https://cdn.mos.cms.futurecdn.net/mTtyZh3anSn7Dmmyv8Vj3K-2560-80.jpg",
-      "category": "耳機",
-      "articleType": "其他"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "Hurry! Monitor Audio's five-star standmounts have plummeted to their lowest-ever price this Black Friday",
-      "url": "https://www.whathifi.com/speakers/hi-fi-speakers/hurry-monitor-audios-five-star-standmounts-have-plummeted-to-their-lowest-ever-price-this-black-friday",
-      "publishedAt": "2026-11-29T12:56:20.000Z",
-      "author": "Harry McKerrell",
-      "description": "Will the brilliant Bronze 50 7G still be discounted on Cyber Monday?",
-      "image": "https://cdn.mos.cms.futurecdn.net/YCLg6DqqYZRvDkdaXSKMbB-1920-80.jpg",
-      "category": "喇叭",
-      "articleType": "其他"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "Is this the best home cinema deal of Black Friday 2026? Samsung's Award-winning Dolby Atmos soundbar system is half price",
-      "url": "https://www.whathifi.com/tv-home-cinema/soundbars/is-this-the-best-home-cinema-deal-of-black-friday-2026-samsungs-award-winning-dolby-atmos-soundbar-system-is-half-price",
-      "publishedAt": "2026-11-29T12:55:39.000Z",
-      "author": "Lewis Empson",
-      "description": "A truly bonkers Black Friday saving...",
-      "image": "https://cdn.mos.cms.futurecdn.net/xnqHWRBNzhN6y8f4Qibajh-1920-80.jpg",
-      "category": "Soundbar",
-      "articleType": "其他"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "Physical media fans, listen up – here's why Black Friday is a good time to buy a 4K Blu-ray player, even if the savings don't look all that special",
-      "url": "https://www.whathifi.com/tv-home-cinema/blu-ray-players/physical-media-fans-listen-up-heres-why-black-friday-is-a-great-time-to-buy-a-4k-blu-ray-player-even-if-the-savings-dont-look-all-that-special",
-      "publishedAt": "2026-11-29T11:59:22.000Z",
-      "author": "Lewis Empson",
-      "description": "Forget launch prices and save where you can...",
-      "image": "https://cdn.mos.cms.futurecdn.net/kfUga9YFNwxUy4u2yULYfi-2560-80.jpg",
-      "category": "其他音訊",
-      "articleType": "新聞"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "Looking for a turntable that won't break the bank? This Award-winning model has crashed in price for Black Friday!",
-      "url": "https://www.whathifi.com/hi-fi/turntables/looking-for-a-turntable-that-wont-break-the-bank-this-award-winning-model-just-crashed-in-price",
-      "publishedAt": "2026-11-29T11:03:35.000Z",
-      "author": "Ioan Hazell",
-      "description": "The Pro-Ject Debut Evo 2 is now £70 off",
-      "image": "https://cdn.mos.cms.futurecdn.net/xzhjCcVjeM2i26ataa3bXj-1920-80.jpg",
-      "category": "黑膠／唱盤",
-      "articleType": "新聞"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "Both of Arcam's Award-winning stereo amplifiers are discounted ahead of Cyber Monday – but which should you pick?",
-      "url": "https://www.whathifi.com/hi-fi/stereo-amplifiers/both-of-arcams-award-winning-stereo-amplifiers-are-discounted-ahead-of-cyber-monday-but-which-should-you-pick",
-      "publishedAt": "2026-11-29T10:58:12.000Z",
-      "author": "Harry McKerrell",
-      "description": "A double deal on a deadly duo",
-      "image": "https://cdn.mos.cms.futurecdn.net/d3CaEWeH7LMEqp5akHWtTT-1920-80.jpg",
-      "category": "DAC／擴大機",
-      "articleType": "其他"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "How to watch South Africa vs France: live stream Nations Championship Final for FREE",
-      "url": "https://www.whathifi.com/streaming-entertainment/how-to-watch/south-africa-vs-france-nations-championship-2026-final-free",
-      "publishedAt": "2026-11-29T09:40:00.000Z",
-      "author": "Aatif Sulleyman",
-      "description": "How you can watch South Africa vs France for free from anywhere in the world with TV channels, live streams for the Nations Championship final.",
-      "image": "https://cdn.mos.cms.futurecdn.net/kWJdUQCopCxrK6WHaGShwM-1920-80.jpg",
-      "category": "串流播放器",
-      "articleType": "其他"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "How to watch Everton vs Liverpool: Live stream Merseyside Derby for FREE",
-      "url": "https://www.whathifi.com/streaming-entertainment/watch-everton-vs-liverpool-merseyside-derby-free",
-      "publishedAt": "2026-11-29T06:00:00.000Z",
-      "author": "Krishi Chowdhary",
-      "description": "All the ways to watch Everton vs Liverpool live streams from anywhere as the two Merseyside rivals meet for the first time this season at Hill Dickinson Stadium.",
-      "image": "https://cdn.mos.cms.futurecdn.net/oG4NRyHuF4Hn8GvzRGdGL7-2560-80.jpg",
-      "category": "串流播放器",
       "articleType": "其他"
     }
   ]
