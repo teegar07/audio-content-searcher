@@ -1,8 +1,19 @@
 {
-  "generatedAt": "2026-12-29T23:04:36.988Z",
+  "generatedAt": "2026-12-30T00:02:05.477Z",
   "days": 30,
-  "count": 471,
+  "count": 470,
   "articles": [
+    {
+      "source": "SoundGuys",
+      "title": "I've tested sleep earbuds for years, and these are the best headphones for sleeping in 2026",
+      "url": "https://www.soundguys.com/best-headphones-for-sleeping-2-164435/",
+      "publishedAt": "2026-12-29T21:44:31.000Z",
+      "author": "Adam Birney",
+      "description": "The best earbuds and headphones for sleeping in 2026, from noise canceling sleep buds to soft headbands, picked for comfort and quiet.",
+      "image": "https://www.soundguys.com/wp-content/uploads/2026/01/anker-soundcore-sleep-a30-special-two-pairs-in-hand-scaled-e1767768228527.jpg",
+      "category": "耳機",
+      "articleType": "評測"
+    },
     {
       "source": "TechRadar",
       "title": "2026 was the year wired earbuds came back in a big way, and I predict 2027 will see more IEMs gain ANC and other typically Bluetooth features — here’s why",
@@ -276,17 +287,6 @@
       "description": "I swapped my AirPods Pro 2 for the sold-out Bose Noise Cancelling Wired Earbuds to answer the question: Am I ready to give up wireless?",
       "image": "https://cdn.mos.cms.futurecdn.net/uY4yySHAWuoJnvW5HR72D9-2560-80.jpg",
       "category": "耳機",
-      "articleType": "其他"
-    },
-    {
-      "source": "BGR",
-      "title": "How To Get The Best Sound Out Of Your Alexa Tablet - BGR",
-      "url": "https://www.bgr.com/2355279/how-get-best-audio-alexa-tablet/",
-      "publishedAt": "2026-12-27T02:47:00.000Z",
-      "author": "Shahmeer Shahzad",
-      "description": "Whether you're looking to watch movies, blast music, or enjoy an audiobook, there are some easy methods to get the best audio quality from your Alexa tablet.",
-      "image": "https://www.bgr.com/img/gallery/how-to-get-the-best-sound-out-of-your-alexa-tablet/l-intro-1798039654.jpg",
-      "category": "其他音訊",
       "articleType": "其他"
     },
     {
@@ -1124,17 +1124,6 @@
       "image": "https://cdn.mos.cms.futurecdn.net/3np7HDRDzZop9pr7UE6F9h-2560-80.jpg",
       "category": "耳機",
       "articleType": "評測"
-    },
-    {
-      "source": "BGR",
-      "title": "Lost Your Bose Earbuds? Your Tracking Options Are Shockingly Sparse - BGR",
-      "url": "https://www.bgr.com/2349164/bose-earbuds-tracking-methods-explained/",
-      "publishedAt": "2026-12-21T03:47:00.000Z",
-      "author": "Michael Bizzaco",
-      "description": "If you happen to misplace your wearable Bose tech, you can really only use Find My Buds, but it's only available on the Bose SoundSport Free.",
-      "image": "https://www.bgr.com/img/gallery/lost-your-bose-earbuds-your-tracking-options-are-shockingly-sparse/l-intro-1797519350.jpg",
-      "category": "耳機",
-      "articleType": "其他"
     },
     {
       "source": "BGR",
