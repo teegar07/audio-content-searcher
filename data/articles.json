@@ -1,8 +1,118 @@
 {
-  "generatedAt": "2026-12-30T03:20:49.329Z",
+  "generatedAt": "2026-12-30T23:17:10.219Z",
   "days": 30,
-  "count": 470,
+  "count": 426,
   "articles": [
+    {
+      "source": "SoundGuys",
+      "title": "The best soundbars I'd recommend buying in 2027",
+      "url": "https://www.soundguys.com/best-soundbars-6617/",
+      "publishedAt": "2026-12-30T20:32:44.000Z",
+      "author": "Dave Carr",
+      "description": "Looking for the best soundbar? Here are our top soundbar picks in 2026 for Dolby Atmos, deep bass, compact spaces, and more.",
+      "image": "https://www.soundguys.com/wp-content/uploads/2026/09/Sonos-Beam-Ultra-1-scaled.jpeg",
+      "category": "Soundbar",
+      "articleType": "其他"
+    },
+    {
+      "source": "SoundGuys",
+      "title": "The best USB-C to 3.5mm adapters in 2026: Top picks for iPhone and Android",
+      "url": "https://www.soundguys.com/best-usb-c-headphone-adapter-101302/",
+      "publishedAt": "2026-12-30T17:24:14.000Z",
+      "author": "Adam Birney",
+      "description": "The best USB-C to 3.5mm adapters for iPhone and Android, with picks for charging, hi-res audio, and tight budgets.",
+      "image": "https://www.soundguys.com/wp-content/uploads/2025/04/Meze-Alba-IEMs-with-dongle-and-case-SG-Wordpress.jpg",
+      "category": "耳機",
+      "articleType": "其他"
+    },
+    {
+      "source": "TechRadar",
+      "title": "Bose Noise Cancelling Wired Earbuds vs Sennheiser CX 80U: I put the top 2 cheap wired earbuds of 2026 head-to-head — and yes, I found a clear winner",
+      "url": "https://www.techradar.com/audio/earbuds-airpods/bose-noise-cancelling-wired-earbuds-vs-sennheiser-cx-80u",
+      "publishedAt": "2026-12-30T15:00:00.000Z",
+      "author": "Harry Padoan",
+      "description": "I compared Bose's new noise-cancelling-equipped wired buds and Sennheiser's impossibly cheap USB-C model — here's which set of in-ears I'd buy today.",
+      "image": "https://cdn.mos.cms.futurecdn.net/ZVbzTNj6rPq7Y3jhyZP3QY-1920-80.jpg",
+      "category": "耳機",
+      "articleType": "其他"
+    },
+    {
+      "source": "TechRadar",
+      "title": "Pure Elan Sleep DAB radio review: no fanciness or frivolity, but the screen and buttons are big and it's more than capable as a bedside-table radio",
+      "url": "https://www.techradar.com/audio/dab-radios/pure-elan-sleep-dab-radio-review",
+      "publishedAt": "2026-12-30T14:00:00.000Z",
+      "author": "",
+      "description": "If you need audiophile-grade sound, you'll be disappointed — but also, if you expect superb sonic chops for little money (and from tiny speakers), I think we need to have a chat about managing expectations…",
+      "image": "https://cdn.mos.cms.futurecdn.net/b8YGxkfDUreTC9RfcAH6XZ-2560-80.jpg",
+      "category": "喇叭",
+      "articleType": "評測"
+    },
+    {
+      "source": "BGR",
+      "title": "5 Clip-On Earbuds That Are Great For Running - BGR",
+      "url": "https://www.bgr.com/2357413/clip-on-earbuds-for-running/",
+      "publishedAt": "2026-12-30T13:17:00.000Z",
+      "author": "Michael Bizzaco",
+      "description": "Clip-on earbuds have become a popular replacement for in-ears or traditional headphones, and these five are among the best for runners.",
+      "image": "https://www.bgr.com/img/gallery/5-clip-on-earbuds-that-are-great-for-running/l-intro-1798468421.jpg",
+      "category": "耳機",
+      "articleType": "其他"
+    },
+    {
+      "source": "TechRadar",
+      "title": "AI artists on Spotify are reportedly seeing a big drop in listener numbers — as the debate over the merits of AI songs continues",
+      "url": "https://www.techradar.com/audio/spotify/like-nails-on-a-chalkboard-the-biggest-ai-artists-on-spotify-have-lost-two-thirds-of-their-listeners-in-the-last-6-months",
+      "publishedAt": "2026-12-30T12:30:00.000Z",
+      "author": "David Nield",
+      "description": "Are listeners losing their love for AI music? The top artists are still pulling in an audience, but the figures are dropping.",
+      "image": "https://cdn.mos.cms.futurecdn.net/SwQLk248nY9b9kPU8QKei8-2000-80.jpg",
+      "category": "其他音訊",
+      "articleType": "其他"
+    },
+    {
+      "source": "Tom's Guide",
+      "title": "After testing (almost) every pair of Sony headphones in 2026, from the new WH-1000XM6 to the budget WH-CH730N, here are my tips for buying your next pair of cans",
+      "url": "https://www.tomsguide.com/audio/ive-tested-every-single-sony-audio-release-this-year-from-budget-picks-to-flagship-cans-this-is-what-to-look-for-when-buying-your-new-headphones-and-earbuds",
+      "publishedAt": "2026-12-30T10:00:00.000Z",
+      "author": "Ashley Thieme",
+      "description": "I’ve tested every audio release from Sony this year and these are the ones that I’m still thinking about.",
+      "image": "https://cdn.mos.cms.futurecdn.net/RcXDjFQ7fZt6eqfhEwYDpE-2000-80.png",
+      "category": "耳機",
+      "articleType": "評測"
+    },
+    {
+      "source": "Tom's Guide",
+      "title": "I tested the $169 Shure MV6 Gen 2, and its USB-C plug-and-play design with onboard denoiser makes XLR audio interfaces obsolete for new streamers",
+      "url": "https://www.tomsguide.com/audio/shure-mv6-gen-2-review",
+      "publishedAt": "2026-12-30T08:00:00.000Z",
+      "author": "",
+      "description": "The Shure MV6 Gen 2 is the ideal beginner microphone thanks to its plug-and-play design and near-professional recording quality.",
+      "image": "https://cdn.mos.cms.futurecdn.net/9EbqLwv6sgjMYJ7CmSuBPb-1920-80.jpg",
+      "category": "串流播放器",
+      "articleType": "評測"
+    },
+    {
+      "source": "What Hi-Fi?",
+      "title": "Cheaper OLED TVs, a key upgrade for wireless headphones, next-generation hi-fi fans and more – What Hi-Fi? reveals its 2027 predictions",
+      "url": "https://www.whathifi.com/av/cheaper-oled-tvs-a-key-upgrade-for-wireless-headphones-next-generation-hi-fi-fans-and-more-what-hi-fi-reveals-its-2027-predictions",
+      "publishedAt": "2026-12-30T07:00:00.000Z",
+      "author": "Alastair Stevenson",
+      "description": "Our hi-fi and home cinema experts expect big things from 2027",
+      "image": "https://cdn.mos.cms.futurecdn.net/ufVeZZTsPBoixJk8gkCNRD-2560-80.jpg",
+      "category": "耳機",
+      "articleType": "其他"
+    },
+    {
+      "source": "What Hi-Fi?",
+      "title": "From PlayStation 3 to Sky+ – six memorable hi-fi and home cinema products that made their mark during my two decades of reviewing",
+      "url": "https://www.whathifi.com/av/from-playstation-3-to-sky-six-unforgettable-products-that-hooked-me-on-hi-fi-and-home-cinema",
+      "publishedAt": "2026-12-30T07:00:00.000Z",
+      "author": "Andy Madden",
+      "description": "A quick walk back down my memory lane",
+      "image": "https://cdn.mos.cms.futurecdn.net/vogpTJum2rFQv8UkNmKsoX-2560-80.jpg",
+      "category": "其他音訊",
+      "articleType": "其他"
+    },
     {
       "source": "SoundGuys",
       "title": "I've tested sleep earbuds for years, and these are the best headphones for sleeping in 2026",
@@ -120,7 +230,7 @@
       "publishedAt": "2026-12-29T00:47:00.000Z",
       "author": "Andrew Morrisey",
       "description": "Looking for something more comfortable than in-ear buds to travel? These five headphones are highly rated for travelers who still need music.",
-      "image": "https://www.bgr.com/img/gallery/5-headphones-every-traveler-should-consider/l-intro-1797894548.jpg",
+      "image": "https://www.bgr.com/img/gallery/5-headphones-every-traveler-should-consider/l-intro-1798668031.jpg",
       "category": "耳機",
       "articleType": "其他"
     },
@@ -221,17 +331,6 @@
       "description": "Grell's cans can",
       "image": "https://cdn.mos.cms.futurecdn.net/ei9rjncG8tRffu4ueeHnC9-2560-80.jpg",
       "category": "耳機",
-      "articleType": "評測"
-    },
-    {
-      "source": "The Verge",
-      "title": "The latest Yoto Mini is my kid’s favorite (and only) gadget",
-      "url": "https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on",
-      "publishedAt": "2026-12-27T14:00:00.000Z",
-      "author": "Cameron Faulkner",
-      "description": "And it’s a great bargaining chip for parents.",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/yoto1.jpg?quality=90&strip=all&crop=13.6%2C23.344192225089%2C68.799993896484%2C54.03161795955&w=1200",
-      "category": "其他音訊",
       "articleType": "評測"
     },
     {
@@ -1135,6 +1234,17 @@
       "image": "https://cdn.mos.cms.futurecdn.net/3np7HDRDzZop9pr7UE6F9h-2560-80.jpg",
       "category": "耳機",
       "articleType": "評測"
+    },
+    {
+      "source": "BGR",
+      "title": "Lost Your Bose Earbuds? Your Tracking Options Are Shockingly Sparse - BGR",
+      "url": "https://www.bgr.com/2349164/bose-earbuds-tracking-methods-explained/",
+      "publishedAt": "2026-12-21T03:47:00.000Z",
+      "author": "Michael Bizzaco",
+      "description": "If you happen to misplace your wearable Bose tech, you can really only use Find My Buds, but it's only available on the Bose SoundSport Free.",
+      "image": "https://www.bgr.com/img/gallery/lost-your-bose-earbuds-your-tracking-options-are-shockingly-sparse/l-intro-1797519350.jpg",
+      "category": "耳機",
+      "articleType": "其他"
     },
     {
       "source": "BGR",
@@ -3228,17 +3338,6 @@
     },
     {
       "source": "TechRadar",
-      "title": "Nothing unveils the Nothing Ear (Note), AI audio hardware that’s all business",
-      "url": "https://www.techradar.com/ai-platforms-assistants/nothing-unveils-nothing-ear-note",
-      "publishedAt": "2026-12-08T16:00:00.000Z",
-      "author": "Lance Ulanoff",
-      "description": "The Nothing Ear (Note) are high-powered Bluetooth earbuds that are also an AI audio-recording and transcription device, made for the prosumer business market.",
-      "image": "https://cdn.mos.cms.futurecdn.net/fUz3mWmqCDoThdhT3JFtii-1920-80.jpg",
-      "category": "耳機",
-      "articleType": "新聞"
-    },
-    {
-      "source": "TechRadar",
       "title": "Linn 343 Exakt Integrated active speaker system review: stunningly complete and convincing floorstanders",
       "url": "https://www.techradar.com/audio/speakers/linn-exact-integrated-active-speaker-review",
       "publishedAt": "2026-12-08T16:00:00.000Z",
@@ -3247,6 +3346,17 @@
       "image": "https://cdn.mos.cms.futurecdn.net/ucnuZyjYZAe2dDna4Msmqd-2560-80.jpg",
       "category": "喇叭",
       "articleType": "評測"
+    },
+    {
+      "source": "TechRadar",
+      "title": "Nothing unveils the Nothing Ear (Note), AI audio hardware that’s all business",
+      "url": "https://www.techradar.com/ai-platforms-assistants/nothing-unveils-nothing-ear-note",
+      "publishedAt": "2026-12-08T16:00:00.000Z",
+      "author": "Lance Ulanoff",
+      "description": "The Nothing Ear (Note) are high-powered Bluetooth earbuds that are also an AI audio-recording and transcription device, made for the prosumer business market.",
+      "image": "https://cdn.mos.cms.futurecdn.net/fUz3mWmqCDoThdhT3JFtii-1920-80.jpg",
+      "category": "耳機",
+      "articleType": "新聞"
     },
     {
       "source": "SoundGuys",
@@ -3525,17 +3635,6 @@
     },
     {
       "source": "TechRadar",
-      "title": "Ready to upgrade your vinyl setup? Enter our Victrola turntable-speaker giveaway",
-      "url": "https://www.techradar.com/audio/want-to-upgrade-your-vinyl-setup-dont-let-this-victrola-turntable-speaker-giveaway-spin-past-you",
-      "publishedAt": "2026-12-07T16:00:00.000Z",
-      "author": "Amelia Schwanke",
-      "description": "Take your shot at winning a Victrola Wave turntable and Tempo Bluetooth Bookshelf speakers.",
-      "image": "https://cdn.mos.cms.futurecdn.net/EmceL7wGGA2buy4aBwQCPf-1920-80.jpg",
-      "category": "喇叭",
-      "articleType": "其他"
-    },
-    {
-      "source": "TechRadar",
       "title": "'A small price to pay for open-back perfection': HEDD's superb new HEDDphone DX master the lows and gain five sweet stars",
       "url": "https://www.techradar.com/audio/headphones/hedd-heddphone-dx-review",
       "publishedAt": "2026-12-07T16:00:00.000Z",
@@ -3544,6 +3643,17 @@
       "image": "https://cdn.mos.cms.futurecdn.net/BbpZZgEp72o6Qxtp4j8tJ6-2327-80.jpg",
       "category": "耳機",
       "articleType": "評測"
+    },
+    {
+      "source": "TechRadar",
+      "title": "Ready to upgrade your vinyl setup? Enter our Victrola turntable-speaker giveaway",
+      "url": "https://www.techradar.com/audio/want-to-upgrade-your-vinyl-setup-dont-let-this-victrola-turntable-speaker-giveaway-spin-past-you",
+      "publishedAt": "2026-12-07T16:00:00.000Z",
+      "author": "Amelia Schwanke",
+      "description": "Take your shot at winning a Victrola Wave turntable and Tempo Bluetooth Bookshelf speakers.",
+      "image": "https://cdn.mos.cms.futurecdn.net/EmceL7wGGA2buy4aBwQCPf-1920-80.jpg",
+      "category": "喇叭",
+      "articleType": "其他"
     },
     {
       "source": "SoundGuys",
@@ -4578,600 +4688,6 @@
       "image": "https://cdn.mos.cms.futurecdn.net/DZx5zZbUjMh9iqUwVbGSpd-1920-80.jpg",
       "category": "耳機",
       "articleType": "評測"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "How to watch Heal – Watch the Kate Middleton documentary from anywhere",
-      "url": "https://www.whathifi.com/streaming-entertainment/how-to-watch/how-to-watch-heal-watch-the-kate-middleton-documentary-from-anywhere",
-      "publishedAt": "2026-11-30T23:00:00.000Z",
-      "author": "Tom Bailey",
-      "description": "Watch the Princess of Wales on an emotional journey as she undergoes the three peaks challenge while opening up about her cancer diagnosis",
-      "image": "https://cdn.mos.cms.futurecdn.net/piwWPDGNP9UL2K8rGwfm5B-1496-80.png",
-      "category": "串流播放器",
-      "articleType": "其他"
-    },
-    {
-      "source": "SoundGuys",
-      "title": "Save $150 on the Status Pro X earbuds this Cyber Monday",
-      "url": "https://www.soundguys.com/status-pro-x-deal-167120/",
-      "publishedAt": "2026-11-30T20:59:17.000Z",
-      "author": "Matt Horne",
-      "description": "The Status Pro X earbuds drop to $149 on Amazon, a record low. Get a 12mm driver plus dual Knowles armatures and LDAC support.",
-      "image": "https://www.soundguys.com/wp-content/uploads/2025/11/Status-Pro-X-Worn-outside.jpg",
-      "category": "耳機",
-      "articleType": "其他"
-    },
-    {
-      "source": "The Verge",
-      "title": "Get into vinyl for less with these Cyber Monday deals",
-      "url": "https://www.theverge.com/gadgets/1046035/best-record-player-turntable-deals-cyber-monday-2026",
-      "publishedAt": "2026-11-30T20:30:00.000Z",
-      "author": "John Higgins",
-      "description": "A properly installed turntable can let you appreciate music in a more active, involved way.",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/audio-technica-lp120xusb-lifestyle.jpg?quality=90&strip=all&crop=0%2C12.012691788623%2C100%2C78.534031413613&w=1200",
-      "category": "黑膠／唱盤",
-      "articleType": "其他"
-    },
-    {
-      "source": "SoundGuys",
-      "title": "Grab Soundcore's Space A40 ANC earbuds for under $52",
-      "url": "https://www.soundguys.com/soundcore-space-a40-deal-167121/",
-      "publishedAt": "2026-11-30T20:21:06.000Z",
-      "author": "Matt Horne",
-      "description": "The Soundcore Space A40 earbuds drop to $51.99 on Amazon, 35% off. Get adaptive ANC, LDAC hi-res audio, and up to 50 hours with the case.",
-      "image": "https://www.soundguys.com/wp-content/uploads/2022/10/space-a40-one-earbud-scaled.jpg",
-      "category": "耳機",
-      "articleType": "其他"
-    },
-    {
-      "source": "TechRadar",
-      "title": "Need a new gym bag, and stuff to fill it? Get sub-$50 Cyber Monday fitness deals, picked by a fitness editor",
-      "url": "https://www.techradar.com/tech/cyber-monday-fitness-deals-want-to-fill-your-gym-bag-with-goodies-under-usd50-ive-found-the-perfect-deals-on-shoes-headphones-and-other-essentials",
-      "publishedAt": "2026-11-30T20:05:58.000Z",
-      "author": "Matt Evans",
-      "description": "Headphones, water bottles, massage guns, workout shoes and everything you need to hit your 2027 goals.",
-      "image": "https://cdn.mos.cms.futurecdn.net/KBEtVzax2w8PmGQo4CaMiT-2560-80.jpg",
-      "category": "耳機",
-      "articleType": "其他"
-    },
-    {
-      "source": "SoundGuys",
-      "title": "Apple's AirPods Max 2 drop to $399 for Cyber Monday",
-      "url": "https://www.soundguys.com/airpods-max-2-cyber-monday-deal-167119/",
-      "publishedAt": "2026-11-30T19:40:26.000Z",
-      "author": "Matt Horne",
-      "description": "The Apple AirPods Max 2 fall to $399 on Amazon, a record low. Get H2-powered ANC, lossless USB-C audio, and Spatial Audio for less.",
-      "image": "https://www.soundguys.com/wp-content/uploads/2026/04/apple-airpods-max-2-close-up-man-weawring-in-front-of-tree-scaled.jpg",
-      "category": "耳機",
-      "articleType": "其他"
-    },
-    {
-      "source": "Tom's Guide",
-      "title": "My favorite headphones have industry-leading ANC — and the AirPods Max 2 just crashed to their lowest-ever price",
-      "url": "https://www.tomsguide.com/audio/airpods/my-favorite-headphones-have-industry-leading-anc-and-the-airpods-max-2-just-crashed-to-their-lowest-ever-price",
-      "publishedAt": "2026-11-30T19:14:38.000Z",
-      "author": "Erin Bashford",
-      "description": "I've reviewed all the newest headphone releases in 2026, and the Apple AirPods Max 2 are my favorites of the year.",
-      "image": "https://cdn.mos.cms.futurecdn.net/avXTdnUCekhDw2wiTLezpU-2560-80.jpg",
-      "category": "耳機",
-      "articleType": "新聞"
-    },
-    {
-      "source": "BGR",
-      "title": "Do This If You Want Your Projector's Bluetooth Audio To Stop Lagging - BGR",
-      "url": "https://www.bgr.com/2326559/how-to-avoid-bluetooth-projector-audio-lag/",
-      "publishedAt": "2026-11-30T18:17:00.000Z",
-      "author": "Michael Bizzaco",
-      "description": "Bluetooth speakers upgrade your home projector sound quality, but they also introduce lag. You can often stop that problem in its tracks using re-syncing tools.",
-      "image": "https://www.bgr.com/img/gallery/do-this-if-you-want-your-projectors-bluetooth-audio-to-stop-lagging/l-intro-1795532560.jpg",
-      "category": "喇叭",
-      "articleType": "其他"
-    },
-    {
-      "source": "TechRadar",
-      "title": "These Sennheiser wired earbuds are the best cheap set I’ve ever tested, and now is your final chance to get them at a record-low price",
-      "url": "https://www.techradar.com/audio/earbuds-airpods/last-chance-get-the-greatest-cheap-wired-earbuds-ive-ever-tested-at-a-record-low-price-before-cyber-monday-ends",
-      "publishedAt": "2026-11-30T17:47:04.000Z",
-      "author": "Harry Padoan",
-      "description": "I love the Sennheiser CX 80U, and at this record-low price they're a Cyber Monday must-buy.",
-      "image": "https://cdn.mos.cms.futurecdn.net/EE6hrMSHzpnbD5YZttXp65-1920-80.jpg",
-      "category": "耳機",
-      "articleType": "評測"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "I'm a home cinema reviewer, and there are still 3 great Dolby Atmos AV receiver deals available this Cyber Monday",
-      "url": "https://www.whathifi.com/tv-home-cinema/av-receivers/im-a-home-cinema-reviewer-and-there-are-still-3-great-dolby-atmos-av-receiver-deals-available-this-cyber-monday",
-      "publishedAt": "2026-11-30T17:14:38.000Z",
-      "author": "Tom Parsons",
-      "description": "You can get a much better AV amplifier than you might expect with these huge discounts",
-      "image": "https://cdn.mos.cms.futurecdn.net/DP7DdJXCvetpPLeZ3zhJ2k-2560-80.jpg",
-      "category": "DAC／擴大機",
-      "articleType": "其他"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "Why a four-star surround system is my top pick for Cyber Monday",
-      "url": "https://www.whathifi.com/tv-home-cinema/surround-sound-systems/controversial-opinion-the-cyber-monday-deal-tempting-me-most-is-on-a-four-star-wireless-dolby-atmos-system",
-      "publishedAt": "2026-11-30T17:09:49.000Z",
-      "author": "Alastair Stevenson",
-      "description": "But there’s a catch",
-      "image": "https://cdn.mos.cms.futurecdn.net/H9UsLhfXHHw2JYVgdq3gpS-1920-80.jpg",
-      "category": "其他音訊",
-      "articleType": "其他"
-    },
-    {
-      "source": "SoundGuys",
-      "title": "Score $150 off Sennheiser's Momentum 4 Wireless this Cyber Monday",
-      "url": "https://www.soundguys.com/sennheiser-momentum-4-cyber-monday-deal-167103/",
-      "publishedAt": "2026-11-30T16:57:10.000Z",
-      "author": "Matt Horne",
-      "description": "The Sennheiser Momentum 4 Wireless headphones drop to $149.95 on Amazon, a record low, with 60-hour battery, adaptive ANC, and multipoint.",
-      "image": "https://www.soundguys.com/wp-content/uploads/2022/08/sennheiser-momentum-4-wireless-neck-e1662143782930.jpg",
-      "category": "耳機",
-      "articleType": "其他"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "I'm a deals writer – these are the best Cyber Monday wireless headphone deals you should check out before the sales end at midnight",
-      "url": "https://www.whathifi.com/headphones/cyber-monday-2026-headphone-deals",
-      "publishedAt": "2026-11-30T16:55:37.000Z",
-      "author": "Daniel Furn",
-      "description": "All the best discounts still live, as recommended by our audio experts",
-      "image": "https://cdn.mos.cms.futurecdn.net/opAE3wnN7ufp2VgSxAbS75-2560-80.jpg",
-      "category": "耳機",
-      "articleType": "其他"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "Forget a Dolby Atmos soundbar – these two awesome all-in-one systems are my alternative picks this Cyber Monday",
-      "url": "https://www.whathifi.com/hi-fi/stereo-systems/forget-a-dolby-atmos-soundbar-this-pair-of-awesome-all-in-one-systems-are-my-alternative-picks-this-cyber-monday",
-      "publishedAt": "2026-11-30T16:49:58.000Z",
-      "author": "Andy Madden",
-      "description": "Give your TV's audio a serious boost without a bar",
-      "image": "https://cdn.mos.cms.futurecdn.net/kMT9AkohqdVb32DYxLXup-2560-80.jpg",
-      "category": "Soundbar",
-      "articleType": "其他"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "Not started Christmas shopping yet? I've found 12 excellent audio and hi-fi gifts in the Cyber Monday sales",
-      "url": "https://www.whathifi.com/hi-fi/audio-gift-guide-cyber-monday-2026",
-      "publishedAt": "2026-11-30T16:35:57.000Z",
-      "author": "Daniel Furn",
-      "description": "Treats for the music fan in your life, as chosen by our experts",
-      "image": "https://cdn.mos.cms.futurecdn.net/CCMf9ZZ7QzWsz8iVbWxGAj-1175-80.jpg",
-      "category": "其他音訊",
-      "articleType": "其他"
-    },
-    {
-      "source": "SoundGuys",
-      "title": "Marshall Emberton III hits a record low at 50% off",
-      "url": "https://www.soundguys.com/marshall-emberton-iii-deal-167104/",
-      "publishedAt": "2026-11-30T16:28:33.000Z",
-      "author": "Matt Horne",
-      "description": "The Marshall Emberton III speaker drops to $89.99 on Amazon in Black/Silver, its lowest price ever, with a waterproof build and Auracast.",
-      "image": "https://www.soundguys.com/wp-content/uploads/2024/08/marshall_emberton-III_01.jpg",
-      "category": "喇叭",
-      "articleType": "其他"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "I've picked 16 of the best hi-fi and home cinema deals under £100 for Cyber Monday",
-      "url": "https://www.whathifi.com/seasonal-sales/the-16-best-cyber-monday-deals-under-gbp100",
-      "publishedAt": "2026-11-30T16:25:34.000Z",
-      "author": "Joe Svetlik",
-      "description": "You don't have to spend big to bag a bargain",
-      "image": "https://cdn.mos.cms.futurecdn.net/bxgGJxwUXd5U7p4WRbBoQC-2560-80.jpg",
-      "category": "其他音訊",
-      "articleType": "其他"
-    },
-    {
-      "source": "TechRadar",
-      "title": "The best Cyber Monday Sennheiser deals: new low prices on buds, cans 'bars and more",
-      "url": "https://www.techradar.com/audio/earbuds-airpods/cyber-monday-sennheiser-deals-2026-november-30",
-      "publishedAt": "2026-11-30T16:13:55.000Z",
-      "author": "Becky Scarrott",
-      "description": "Sennheiser's excellent CX 80U wired buds wow us, even when pitted against pricier competition — and now, they're top of our Cyber Monday list!",
-      "image": "https://cdn.mos.cms.futurecdn.net/L2yHS3DGLD6CRacDS9UTCZ-1920-80.jpg",
-      "category": "耳機",
-      "articleType": "其他"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "15 essential vinyl albums every music fan should have in their record collection",
-      "url": "https://www.whathifi.com/hi-fi/vinyl/15-essential-vinyl-albums-every-music-fan-should-have-in-their-record-collection",
-      "publishedAt": "2026-11-30T16:11:13.000Z",
-      "author": "Kashfia Kabir",
-      "description": "Don't miss these bonus Cyber Monday discounts",
-      "image": "https://cdn.mos.cms.futurecdn.net/yk9zPUi6fcBCef3MPzH62h-2560-80.jpg",
-      "category": "黑膠／唱盤",
-      "articleType": "其他"
-    },
-    {
-      "source": "SoundGuys",
-      "title": "Bass fans can save 43% on the Skullcandy Crusher 720",
-      "url": "https://www.soundguys.com/skullcandy-crusher-720-cyber-monday-deal-167102/",
-      "publishedAt": "2026-11-30T16:04:22.000Z",
-      "author": "Matt Horne",
-      "description": "Save $90 on the Skullcandy Crusher 720 headphones on Amazon. Get sensory bass, THX Spatial Audio, and 65-hour battery at a new low.",
-      "image": "https://www.soundguys.com/wp-content/uploads/2026/11/Skullcandy-Crusher-720-Featured-2.jpg",
-      "category": "耳機",
-      "articleType": "其他"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "Last-minute gift shopping for music lovers? Here are the best Cyber Monday CD deals",
-      "url": "https://www.whathifi.com/hi-fi/cd-players/looking-for-last-minute-gifts-for-the-music-lover-in-your-life-weve-rounded-up-the-best-cyber-monday-cd-deals",
-      "publishedAt": "2026-11-30T15:47:32.000Z",
-      "author": "Ioan Hazell",
-      "description": "Act fast, only a few hours of bargains remain!",
-      "image": "https://cdn.mos.cms.futurecdn.net/2t7ZsnSrX6Z3FeSGYKzeKB-2560-80.jpg",
-      "category": "其他音訊",
-      "articleType": "其他"
-    },
-    {
-      "source": "SoundGuys",
-      "title": "Cyber Monday knocks 20% off the Sennheiser Momentum True Wireless 5",
-      "url": "https://www.soundguys.com/sennheiser-momentum-true-wireless-5-deal-167101/",
-      "publishedAt": "2026-11-30T15:23:35.000Z",
-      "author": "Matt Horne",
-      "description": "Save $60 on the Sennheiser Momentum True Wireless 5 earbuds on Amazon. Get user-replaceable batteries, ANC, and aptX Lossless at a new low.",
-      "image": "https://www.soundguys.com/wp-content/uploads/2026/09/sennheiser-momentum-true-wireless-5-hero.jpg",
-      "category": "耳機",
-      "articleType": "其他"
-    },
-    {
-      "source": "Tom's Guide",
-      "title": "The Soundcore AeroClips are my favorite open-ear earbuds for the gym, and they’re nearly 50% off for Cyber Monday",
-      "url": "https://www.tomsguide.com/audio/headphones/the-soundcore-aeroclips-are-my-favorite-open-ear-earbuds-for-the-gym-and-theyre-nearly-50-percent-off-for-cyber-monday",
-      "publishedAt": "2026-11-30T15:22:04.000Z",
-      "author": "Sam Hopes",
-      "description": "Save on the AeroClips and newer AeroClips 2 this Cyber Monday",
-      "image": "https://cdn.mos.cms.futurecdn.net/wdVzvRDtRJ5MG5noZmGrN3-2560-80.jpg",
-      "category": "耳機",
-      "articleType": "其他"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "Sennheiser's Product of the Year-winning wireless headphones are discounted this Cyber Monday – but for how long?",
-      "url": "https://www.whathifi.com/headphones/wireless-headphones/at-last-sennheisers-product-of-the-year-winning-wireless-headphones-are-discounted-this-cyber-monday-but-for-how-long",
-      "publishedAt": "2026-11-30T15:19:00.000Z",
-      "author": "Harry McKerrell",
-      "description": "The clock is ticking on the Award-winning HDB 630",
-      "image": "https://cdn.mos.cms.futurecdn.net/4AJeMAPRvCJgucYkPVoFQW-1920-80.jpg",
-      "category": "耳機",
-      "articleType": "其他"
-    },
-    {
-      "source": "TechRadar",
-      "title": "Bose won our blindfolded Bluetooth speaker showdown against the likes of JBL and Ultimate Ears, but its model's price was a problem for me — though with today’s discount, I’d buy it myself",
-      "url": "https://www.techradar.com/audio/wireless-bluetooth-speakers/bose-won-our-blindfolded-bluetooth-speaker-showdown-against-the-likes-of-jbl-and-ultimate-ears-but-its-models-price-was-a-problem-for-me-though-with-todays-discount-id-buy-it-myself",
-      "publishedAt": "2026-11-30T15:11:41.000Z",
-      "author": "Harry Padoan",
-      "description": "A banger of a Bose bargain",
-      "image": "https://cdn.mos.cms.futurecdn.net/jVvuTAu5oGUj476yZZM9wi-1920-80.jpg",
-      "category": "喇叭",
-      "articleType": "其他"
-    },
-    {
-      "source": "BGR",
-      "title": "6 Cheap Skullcandy Audio Gadgets Actually Worth Buying - BGR",
-      "url": "https://www.bgr.com/2328906/best-cheap-skullcandy-audio-gadgets-worth-buying/",
-      "publishedAt": "2026-11-30T15:02:00.000Z",
-      "author": "Asad Khan",
-      "description": "Not all cheap Skullcandy audio gadgets are actually worth buying, but some definitely fit the bill if you're willing to compromise on some features, like ANC.",
-      "image": "https://www.bgr.com/img/gallery/6-cheap-skullcandy-audio-gadgets-actually-worth-buying/l-intro-1795646740.jpg",
-      "category": "其他音訊",
-      "articleType": "其他"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "The best Cyber Monday music streaming service deals",
-      "url": "https://www.whathifi.com/streaming-entertainment/music-streaming/the-best-cyber-monday-music-streaming-service-deals",
-      "publishedAt": "2026-11-30T14:42:01.000Z",
-      "author": "Joe Svetlik",
-      "description": "Deals on Spotify, Amazon Music, Qobuz and more",
-      "image": "https://cdn.mos.cms.futurecdn.net/z8hEi4hBS7S6prVvpt5RvC-1920-80.jpg",
-      "category": "串流播放器",
-      "articleType": "其他"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "I test stereo speakers for a living, and there are still great deals to be had on five- and four-star pairs this Cyber Monday",
-      "url": "https://www.whathifi.com/hi-fi/i-test-stereo-speakers-for-a-living-and-there-are-still-great-deals-on-bookshelf-and-floorstanding-pairs-this-cyber-monday",
-      "publishedAt": "2026-11-30T14:18:12.000Z",
-      "author": "Andy Madden",
-      "description": "Impressive performers with significant money off",
-      "image": "https://cdn.mos.cms.futurecdn.net/62ue7dfq7k5VrqzcNKcgQR-2560-80.jpg",
-      "category": "喇叭",
-      "articleType": "其他"
-    },
-    {
-      "source": "SoundGuys",
-      "title": "The best Cyber Monday audio deals of 2026",
-      "url": "https://www.soundguys.com/best-black-friday-audio-deals-of-2026-166200/",
-      "publishedAt": "2026-11-30T14:18:11.000Z",
-      "author": "Adam Birney",
-      "description": "Our picks for the Cyber Monday headphone, earbud, and speaker deals worth buying, from Beats, Bose, Samsung, Sonos, and more.",
-      "image": "https://www.soundguys.com/wp-content/uploads/2026/11/SGCM2027-scaled.jpeg",
-      "category": "耳機",
-      "articleType": "其他"
-    },
-    {
-      "source": "SoundGuys",
-      "title": "Soundcore's 80W Boom 2 speaker is 35% off on Amazon",
-      "url": "https://www.soundguys.com/soundcore-boom-2-speaker-deal-167033/",
-      "publishedAt": "2026-11-30T14:13:57.000Z",
-      "author": "Matt Horne",
-      "description": "The Soundcore Boom 2 outdoor speaker drops to $84.99 on Amazon, its lowest price yet, with 80W output, IPX7 waterproofing, and RGB lights.",
-      "image": "https://www.soundguys.com/wp-content/uploads/2024/02/Anker-Soundcore-Boom-2-7-scaled-e1708984483384.jpeg",
-      "category": "喇叭",
-      "articleType": "其他"
-    },
-    {
-      "source": "Tom's Guide",
-      "title": "Cyber Monday Edifier speaker deals from $149.99 as the Amazon promotion ends today",
-      "url": "https://www.tomsguide.com/sales-events/cyber-monday-edifier-speaker-deals-from-usd149-99-as-the-amazon-promotion-ends-today",
-      "publishedAt": "2026-11-30T14:00:00.000Z",
-      "author": "Paul Hatton",
-      "description": "Make the upgrade with these last-minute discounts",
-      "image": "https://cdn.mos.cms.futurecdn.net/687jKWx5MXkwgmi5dDctxT-1999-80.png",
-      "category": "喇叭",
-      "articleType": "其他"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "Your discs deserve better than your Xbox or PS5 – here are three 4K Blu-ray players I'm recommending to physical media fans this Cyber Monday",
-      "url": "https://www.whathifi.com/tv-home-cinema/blu-ray-players/your-discs-deserve-better-than-your-xbox-or-ps5-here-are-three-4k-blu-ray-players-im-recommending-to-physical-media-fans-this-cyber-monday",
-      "publishedAt": "2026-11-30T13:58:00.000Z",
-      "author": "Lewis Empson",
-      "description": "They do something your console can't...",
-      "image": "https://cdn.mos.cms.futurecdn.net/HKbH24dwbeGEFySHyiN6NV-2560-80.jpg",
-      "category": "其他音訊",
-      "articleType": "其他"
-    },
-    {
-      "source": "TechRadar",
-      "title": "Sony's best affordable headphones are super-cheap this Cyber Monday, but you've only got a few hours to get 'em (and you should, because they're aces)",
-      "url": "https://www.techradar.com/seasonal-sales/sonys-best-affordable-headphones-are-super-cheap-this-cyber-monday-but-youve-only-got-a-few-hours-to-get-em-and-you-should-because-theyre-aces",
-      "publishedAt": "2026-11-30T13:57:48.000Z",
-      "author": "Carrie Marshall",
-      "description": "Sony WH-1000XM4C only launched a few months ago but we're seeing some deep discounts — and we're not complaining",
-      "image": "https://cdn.mos.cms.futurecdn.net/bTKvP53S5Fw3DZhdCnXpjF-1200-80.png",
-      "category": "耳機",
-      "articleType": "新聞"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "This next-gen upgrade of my personal hi-fi system is perfect for vinyl and CD fans",
-      "url": "https://www.whathifi.com/hi-fi/this-next-gen-upgrade-of-my-personal-hi-fi-system-is-perfect-for-vinyl-and-cd-fans",
-      "publishedAt": "2026-11-30T13:56:14.000Z",
-      "author": "Alastair Stevenson",
-      "description": "And two parts are discounted for Cyber Monday",
-      "image": "https://cdn.mos.cms.futurecdn.net/FcgCXb7625CzqukHWFwEU8-2560-80.jpg",
-      "category": "黑膠／唱盤",
-      "articleType": "其他"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "12 must-have 4K Blu-ray discs every cinephile should have in their collection",
-      "url": "https://www.whathifi.com/tv-home-cinema/12-must-have-4k-blu-ray-discs-every-cinephile-should-have-in-their-collection",
-      "publishedAt": "2026-11-30T13:32:06.000Z",
-      "author": "Robyn Quick",
-      "description": "From The Godfather to Avatar",
-      "image": "https://cdn.mos.cms.futurecdn.net/SosV7bN7zJXujZzs5vwfZX-2560-80.jpg",
-      "category": "其他音訊",
-      "articleType": "其他"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "Get your vinyl spinning with £200 off Technics' muscular-sounding, simple-to-use turntable this Cyber Monday",
-      "url": "https://www.whathifi.com/hi-fi/turntables/get-your-vinyl-spinning-with-gbp200-off-technics-muscular-sounding-simple-to-use-turntable-this-cyber-monday",
-      "publishedAt": "2026-11-30T12:59:51.000Z",
-      "author": "Harry McKerrell",
-      "description": "An iconic price for an iconic deck",
-      "image": "https://cdn.mos.cms.futurecdn.net/Jeoo9UEdoufJzaCB62haAa-2560-80.jpg",
-      "category": "黑膠／唱盤",
-      "articleType": "其他"
-    },
-    {
-      "source": "TechRadar",
-      "title": "Walmart's Cyber Monday event is live — I've found the 20+ best deals on TVs, laptops, Apple products, headphones, appliances, and much more",
-      "url": "https://www.techradar.com/seasonal-sales/walmarts-cyber-monday-event-is-live-ive-found-the-20-best-deals-on-tvs-laptops-apple-products-headphones-appliances-and-much-more",
-      "publishedAt": "2026-11-30T12:51:48.000Z",
-      "author": "Alex Whitelock",
-      "description": "The biggest discounts on well-reviewed models here at TechRadar",
-      "image": "https://cdn.mos.cms.futurecdn.net/9UBEsp2qvspqxqjgmGrD27-1920-80.jpg",
-      "category": "耳機",
-      "articleType": "其他"
-    },
-    {
-      "source": "TechRadar",
-      "title": "Spotify Wrapped 2026 'drops soon', according to the streaming giant — here's how to get ready for your music lowdown",
-      "url": "https://www.techradar.com/audio/spotify/is-spotify-wrapped-2026-almost-here-the-last-5-years-points-to-a-rollout-this-week-heres-how-to-get-ready",
-      "publishedAt": "2026-11-30T12:45:53.000Z",
-      "author": "James Rogerson",
-      "description": "We have a good idea of when Spotify Wrapped 2026 will be — here's our prediction, along with other information on the yearly roundup.",
-      "image": "https://cdn.mos.cms.futurecdn.net/8UWAirhdyjvH3pepS3FsYD-2000-80.jpg",
-      "category": "串流播放器",
-      "articleType": "其他"
-    },
-    {
-      "source": "TechRadar",
-      "title": "Cyber Monday soundbar deals: offers on Sonos, Sony, Samsung and more, from budget all-in-one bars to full Dolby Atmos surround systems",
-      "url": "https://www.techradar.com/televisions/soundbars/cyber-monday-soundbar-deals-2026-nov-30",
-      "publishedAt": "2026-11-30T12:30:40.000Z",
-      "author": "Matt Bolton",
-      "description": "Cyber Monday soundbar deals have landed, and we've put together a list of our favorite offers on the best bars around.",
-      "image": "https://cdn.mos.cms.futurecdn.net/KCswy5hxhEmj9qJBFsn8rH-1920-80.jpg",
-      "category": "Soundbar",
-      "articleType": "其他"
-    },
-    {
-      "source": "TechRadar",
-      "title": "Apple AirPods Max 2 are back down to their lowest-ever price in this Cyber Monday deal, which only has a few hours left on the clock",
-      "url": "https://www.techradar.com/seasonal-sales/apple-airpods-max-2-are-back-down-to-their-lowest-ever-price-in-this-cyber-monday-deal-which-only-has-a-few-hours-left-on-the-clock",
-      "publishedAt": "2026-11-30T12:30:00.000Z",
-      "author": "Tom Bedford",
-      "description": "Yes, in all the color options",
-      "image": "https://cdn.mos.cms.futurecdn.net/zdZtR7yPwTHSF2Q5Kh7bMZ-922-80.jpg",
-      "category": "耳機",
-      "articleType": "其他"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "We've handpicked six of the best Cyber Monday hi-fi deals from specialist retailers",
-      "url": "https://www.whathifi.com/hi-fi/weve-handpicked-six-of-the-best-cyber-monday-hi-fi-deals-from-specialist-retailers",
-      "publishedAt": "2026-11-30T12:24:36.000Z",
-      "author": "Ioan Hazell",
-      "description": "Brighten the start of your week with these fantastic savings",
-      "image": "https://cdn.mos.cms.futurecdn.net/s4KYupPGiz9fw7VM3rto2J-2560-80.jpg",
-      "category": "其他音訊",
-      "articleType": "其他"
-    },
-    {
-      "source": "SoundGuys",
-      "title": "JBL Endurance Zone open-ear sport earbuds are 44% off on Amazon",
-      "url": "https://www.soundguys.com/jbl-endurance-zone-deal-167060/",
-      "publishedAt": "2026-11-30T12:24:21.000Z",
-      "author": "Matt Horne",
-      "description": "The JBL Endurance Zone open-ear sport earbuds drop to $99.95 on Amazon, with IP68 dust and water resistance and 32 hours of battery.",
-      "image": "https://www.soundguys.com/wp-content/uploads/2025/12/Endurance_white.jpeg",
-      "category": "耳機",
-      "articleType": "其他"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "I test TVs for a living, and these are the five 65-inch models I'd buy this Cyber Monday",
-      "url": "https://www.whathifi.com/tv-home-cinema/televisions/ive-tested-tvs-for-20-years-these-five-65-inch-models-are-my-top-cyber-monday-picks-with-prices-from-just-gbp699",
-      "publishedAt": "2026-11-30T11:53:49.000Z",
-      "author": "Tom Parsons",
-      "description": "From an affordable Mini LED set to a flagship QD-OLED, there’s an option for every need and budget",
-      "image": "https://cdn.mos.cms.futurecdn.net/yUj7uofWQXQp8oZkhKsuiZ-2560-80.jpg",
-      "category": "其他音訊",
-      "articleType": "評測"
-    },
-    {
-      "source": "SoundGuys",
-      "title": "Save $20 on the Soundcore Liberty Buds 2 for Cyber Monday",
-      "url": "https://www.soundguys.com/soundcore-liberty-buds-2-cyber-monday-deal-167032/",
-      "publishedAt": "2026-11-30T11:22:07.000Z",
-      "author": "Matt Horne",
-      "description": "Soundcore Liberty Buds 2 are 15% off on Amazon for Cyber Monday, their first discount, with adaptive ANC, LDAC, and Bluetooth 6.1.",
-      "image": "https://www.soundguys.com/wp-content/uploads/2026/09/Anker-Liberty-Buds-2.jpg",
-      "category": "DAC／擴大機",
-      "articleType": "其他"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "I've built a stunning premium hi-fi system using Cyrus' Award-winning range of separates this Cyber Monday – save over £1400!",
-      "url": "https://www.whathifi.com/hi-fi/ive-built-a-stunning-premium-hi-fi-system-using-cyrus-award-winning-range-of-separates-this-cyber-monday-save-over-gbp1400",
-      "publishedAt": "2026-11-30T11:21:26.000Z",
-      "author": "Harry McKerrell",
-      "description": "Cyrus's 40 Series combines with Fyne Audio's Award-winning floorstanders",
-      "image": "https://cdn.mos.cms.futurecdn.net/Ngkwz34cFj8TPbGsyeLn2B-2560-80.jpg",
-      "category": "其他音訊",
-      "articleType": "其他"
-    },
-    {
-      "source": "TechRadar",
-      "title": "The best Cyber Monday Sonos deals: top savings still live now on wireless speakers, soundbars and more",
-      "url": "https://www.techradar.com/audio/multi-room/sonos-cyber-monday-deals-2026-nov-30",
-      "publishedAt": "2026-11-30T11:07:46.000Z",
-      "author": "Becky Scarrott",
-      "description": "Searching for your first Sonos, or adding more Sonos speakers to your setup? There's no better time of year to look for the best deals.",
-      "image": "https://cdn.mos.cms.futurecdn.net/QnK7uiGYsDqhpgzkUjmpL6-1920-80.jpg",
-      "category": "Soundbar",
-      "articleType": "其他"
-    },
-    {
-      "source": "Tom's Guide",
-      "title": "I've been a Sonos user for 15+ years and these are the Cyber Monday Sonos deals you don't want to miss, including Sonos Move 2 for $399",
-      "url": "https://www.tomsguide.com/audio/speakers/sonos-cyber-monday-deals-november-30-2026",
-      "publishedAt": "2026-11-30T10:59:38.000Z",
-      "author": "Jeff Parsons",
-      "description": "Sonos is on sale for Cyber Monday",
-      "image": "https://cdn.mos.cms.futurecdn.net/RekYWQ2ogysF7THhWYEiDh-2560-80.jpg",
-      "category": "喇叭",
-      "articleType": "其他"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "Cyber Monday hi-fi deals LIVE: we're hunting down the best savings on speakers, turntables, CD players, headphones and more",
-      "url": "https://www.whathifi.com/live/news/cyber-monday-hi-fi-deals-30-11-2026",
-      "publishedAt": "2026-11-30T10:53:39.000Z",
-      "author": "Kashfia Kabir",
-      "description": "Your last day to bag a bargain",
-      "image": "https://cdn.mos.cms.futurecdn.net/45VrxsszBa74kkivviPArj-1175-80.jpg",
-      "category": "耳機",
-      "articleType": "新聞"
-    },
-    {
-      "source": "SoundGuys",
-      "title": "Sennheiser CX 80U wired earbuds hit a record low under $20",
-      "url": "https://www.soundguys.com/sennheiser-cx-80u-earbuds-deal-167031/",
-      "publishedAt": "2026-11-30T10:34:25.000Z",
-      "author": "Matt Horne",
-      "description": "The Sennheiser CX 80U wired USB-C earbuds are 50% off on Amazon, a record low, with an inline remote, mic, and no charging needed.",
-      "image": "https://www.soundguys.com/wp-content/uploads/2026/01/Sennheiser-CX-80U-earbuds.jpg",
-      "category": "耳機",
-      "articleType": "其他"
-    },
-    {
-      "source": "Tom's Guide",
-      "title": "I found the Cyber Monday Bluetooth speaker deals that are actually worth your money — Bose, Marshall, Sonos and more",
-      "url": "https://www.tomsguide.com/audio/bluetooth-speakers/cyber-monday-bluetooth-speaker-deals-november-30-2026",
-      "publishedAt": "2026-11-30T09:41:11.000Z",
-      "author": "Ashley Thieme",
-      "description": "These are the loudest deals around",
-      "image": "https://cdn.mos.cms.futurecdn.net/p3oFVDq6xateT2qbNsknce-2560-80.png",
-      "category": "喇叭",
-      "articleType": "其他"
-    },
-    {
-      "source": "Tom's Guide",
-      "title": "Cyber Monday headphones deals with $150 off AirPods Max 2 plus huge discounts on Sony, Bose, Beats and more",
-      "url": "https://www.tomsguide.com/audio/headphones/cyber-monday-headphone-deals-november-30-2026",
-      "publishedAt": "2026-11-30T09:32:07.000Z",
-      "author": "Peter Wolinski",
-      "description": "Huge deals on headphones this Cyber Monday",
-      "image": "https://cdn.mos.cms.futurecdn.net/krZBVbGRYF49FDv9QtRkUb-2560-80.jpg",
-      "category": "耳機",
-      "articleType": "其他"
-    },
-    {
-      "source": "TechRadar",
-      "title": "AirPods Pro 3 are still in the Cyber Monday sales! All the top last-minute earbuds deals, including Bose earbuds, Sony ANC buds and more",
-      "url": "https://www.techradar.com/audio/wireless-headphones/cyber-monday-earbuds-deal-nov-30",
-      "publishedAt": "2026-11-30T09:23:53.000Z",
-      "author": "Becky Scarrott",
-      "description": "TechRadar's guide to all of the best earbuds in this short but sweet sale!",
-      "image": "https://cdn.mos.cms.futurecdn.net/HsTP5mb5r482sykB3rWAz5-1920-80.jpg",
-      "category": "耳機",
-      "articleType": "其他"
-    },
-    {
-      "source": "TechRadar",
-      "title": "The best Cyber Monday headphone deals: prices slashed on Sony WH-1000MX6, AirPods Max 2, Bose cans and more",
-      "url": "https://www.techradar.com/audio/wireless-headphones/cyber-monday-headphones-2026-nov-30",
-      "publishedAt": "2026-11-30T08:49:19.000Z",
-      "author": "Becky Scarrott",
-      "description": "TechRadar's just-updated guide to all of the Cyber Monday headphones deals around — some new low prices!",
-      "image": "https://cdn.mos.cms.futurecdn.net/aQ2ukbWvpDNXsQHTSY22BT-1920-80.jpg",
-      "category": "耳機",
-      "articleType": "其他"
-    },
-    {
-      "source": "Tom's Guide",
-      "title": "My favorite budget headphones just got even cheaper for Cyber Monday — up to $150 off Sony, Beats, Nothing and more",
-      "url": "https://www.tomsguide.com/audio/headphones/my-favorite-budget-headphones-just-got-even-cheaper-for-cyber-monday-up-to-usd150-off-sony-beats-nothing-and-more",
-      "publishedAt": "2026-11-30T08:15:45.000Z",
-      "author": "Ashley Thieme",
-      "description": "The best cheap headphones just got even cheaper",
-      "image": "https://cdn.mos.cms.futurecdn.net/fiyEHAjbPzPDi5d3GxmUSf-2560-80.png",
-      "category": "耳機",
-      "articleType": "其他"
     }
   ]
 }
