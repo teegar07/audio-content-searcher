@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-30T01:02:32.816Z",
+  "generatedAt": "2026-12-30T01:51:10.019Z",
   "days": 30,
-  "count": 469,
+  "count": 471,
   "articles": [
     {
       "source": "SoundGuys",
@@ -287,6 +287,17 @@
       "description": "I swapped my AirPods Pro 2 for the sold-out Bose Noise Cancelling Wired Earbuds to answer the question: Am I ready to give up wireless?",
       "image": "https://cdn.mos.cms.futurecdn.net/uY4yySHAWuoJnvW5HR72D9-2560-80.jpg",
       "category": "耳機",
+      "articleType": "其他"
+    },
+    {
+      "source": "BGR",
+      "title": "How To Get The Best Sound Out Of Your Alexa Tablet - BGR",
+      "url": "https://www.bgr.com/2355279/how-get-best-audio-alexa-tablet/",
+      "publishedAt": "2026-12-27T02:47:00.000Z",
+      "author": "Shahmeer Shahzad",
+      "description": "Whether you're looking to watch movies, blast music, or enjoy an audiobook, there are some easy methods to get the best audio quality from your Alexa tablet.",
+      "image": "https://www.bgr.com/img/gallery/how-to-get-the-best-sound-out-of-your-alexa-tablet/l-intro-1798039654.jpg",
+      "category": "其他音訊",
       "articleType": "其他"
     },
     {
@@ -3217,17 +3228,6 @@
     },
     {
       "source": "TechRadar",
-      "title": "Nothing unveils the Nothing Ear (Note), AI audio hardware that’s all business",
-      "url": "https://www.techradar.com/ai-platforms-assistants/nothing-unveils-nothing-ear-note",
-      "publishedAt": "2026-12-08T16:00:00.000Z",
-      "author": "Lance Ulanoff",
-      "description": "The Nothing Ear (Note) are high-powered Bluetooth earbuds that are also an AI audio-recording and transcription device, made for the prosumer business market.",
-      "image": "https://cdn.mos.cms.futurecdn.net/fUz3mWmqCDoThdhT3JFtii-1920-80.jpg",
-      "category": "耳機",
-      "articleType": "新聞"
-    },
-    {
-      "source": "TechRadar",
       "title": "Linn 343 Exakt Integrated active speaker system review: stunningly complete and convincing floorstanders",
       "url": "https://www.techradar.com/audio/speakers/linn-exact-integrated-active-speaker-review",
       "publishedAt": "2026-12-08T16:00:00.000Z",
@@ -3236,6 +3236,17 @@
       "image": "https://cdn.mos.cms.futurecdn.net/ucnuZyjYZAe2dDna4Msmqd-2560-80.jpg",
       "category": "喇叭",
       "articleType": "評測"
+    },
+    {
+      "source": "TechRadar",
+      "title": "Nothing unveils the Nothing Ear (Note), AI audio hardware that’s all business",
+      "url": "https://www.techradar.com/ai-platforms-assistants/nothing-unveils-nothing-ear-note",
+      "publishedAt": "2026-12-08T16:00:00.000Z",
+      "author": "Lance Ulanoff",
+      "description": "The Nothing Ear (Note) are high-powered Bluetooth earbuds that are also an AI audio-recording and transcription device, made for the prosumer business market.",
+      "image": "https://cdn.mos.cms.futurecdn.net/fUz3mWmqCDoThdhT3JFtii-1920-80.jpg",
+      "category": "耳機",
+      "articleType": "新聞"
     },
     {
       "source": "SoundGuys",
@@ -3520,6 +3531,17 @@
       "author": "Amelia Schwanke",
       "description": "Take your shot at winning a Victrola Wave turntable and Tempo Bluetooth Bookshelf speakers.",
       "image": "https://cdn.mos.cms.futurecdn.net/EmceL7wGGA2buy4aBwQCPf-1920-80.jpg",
+      "category": "喇叭",
+      "articleType": "其他"
+    },
+    {
+      "source": "TechRadar",
+      "title": "Want to get into vinyl? Win a Majority turntable-speaker combo",
+      "url": "https://www.techradar.com/audio/looking-to-get-into-vinyl-heres-your-chance-to-win-a-ready-to-play-turntable-and-speaker-starter-kit-from-majority",
+      "publishedAt": "2026-12-07T16:00:00.000Z",
+      "author": "Amelia Schwanke",
+      "description": "Be in with a chance of winning a Majority Auto Bluetooth turntable and D50X speakers.",
+      "image": "https://cdn.mos.cms.futurecdn.net/LEuCidYSyckxB5Ft7yB27a-1920-80.jpg",
       "category": "喇叭",
       "articleType": "其他"
     },
