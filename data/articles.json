@@ -1,8 +1,118 @@
 {
-  "generatedAt": "2026-12-31T03:33:13.180Z",
+  "generatedAt": "2026-12-31T23:08:30.586Z",
   "days": 30,
-  "count": 425,
+  "count": 417,
   "articles": [
+    {
+      "source": "TechRadar",
+      "title": "How to add music, voiceover and sound effects to one video in under 10 minutes with Adobe Firefly",
+      "url": "https://www.techradar.com/pro/software-services/how-to-add-music-voiceover-and-sound-effects-to-one-video-in-under-10-minutes-with-adobe-firefly",
+      "publishedAt": "2026-12-31T22:45:00.000Z",
+      "author": "Cleo Clark",
+      "description": "Score a video in 10 minutes",
+      "image": "https://cdn.mos.cms.futurecdn.net/ChV2J63if5zCWDFtgMxe2n-1912-80.png",
+      "category": "其他音訊",
+      "articleType": "其他"
+    },
+    {
+      "source": "BGR",
+      "title": "What Makes The Sony WH-XM6 Headphones So Popular With Frequent Flyers? - BGR",
+      "url": "https://www.bgr.com/2358645/what-makes-sony-xm6-headphones-popular-frequent-flyers/",
+      "publishedAt": "2026-12-31T22:17:00.000Z",
+      "author": "Michael Bizzaco",
+      "description": "The Sony WH-1000XM6 headphones are a popular choice for frequent flyers because of top-notch Active Noise Cancellation, long battery life, and good comfort.",
+      "image": "https://www.bgr.com/img/gallery/what-makes-the-sony-wh-xm6-headphones-so-popular-with-frequent-flyers/l-intro-1798548461.jpg",
+      "category": "耳機",
+      "articleType": "其他"
+    },
+    {
+      "source": "TechRadar",
+      "title": "A malicious webpage can now tell which YouTube video you're watching",
+      "url": "https://www.techradar.com/pro/a-malicious-web-page-can-spy-on-your-gpu-to-see-what-youtube-music-video-your-browser-is-playing-and-what-other-websites-youre-visiting-too",
+      "publishedAt": "2026-12-31T21:05:00.000Z",
+      "author": "Efosa Udinmwen",
+      "description": "A new browser attack can identify the website you're visiting with 95% accuracy in just five seconds.",
+      "image": "https://cdn.mos.cms.futurecdn.net/gqcnvTaWX8TaWF4LSNsEMj-970-80.jpg",
+      "category": "其他音訊",
+      "articleType": "其他"
+    },
+    {
+      "source": "Engadget",
+      "title": "This Hollywood actress helped pave the way for Wi-Fi and Bluetooth - Engadget",
+      "url": "https://www.engadget.com/2356528/hedy-lamarr-hollywood-actress-invented-wifi-bluetooth/",
+      "publishedAt": "2026-12-31T15:45:00.000Z",
+      "author": "Nimrod Aldea",
+      "description": "Hedy Lamarr and George Antheil patented a frequency-hopping system in 1941 that would eventually power Bluetooth and early versions of Wi-Fi.",
+      "image": "https://www.engadget.com/img/gallery/this-hollywood-actress-helped-pave-the-way-for-wi-fi-and-bluetooth/l-intro-1798004732.jpg",
+      "category": "其他音訊",
+      "articleType": "其他"
+    },
+    {
+      "source": "TechRadar",
+      "title": "I'm swapping surround sound for AirPods Max in 2027 — spatial audio and dynamic head tracking makes them perfect for 'downsizing'",
+      "url": "https://www.techradar.com/televisions/home-theater/im-swapping-my-5-1-2-surround-setup-for-the-airpods-max-in-2027-because-im-blown-away-by-their-spatial-audio-and-dynamic-head-tracking",
+      "publishedAt": "2026-12-31T12:00:00.000Z",
+      "author": "Carrie Marshall",
+      "description": "Spatial audio plus head tracking makes the best headphones a serious alternative to surround speakers, especially for solo TV bingeing and movie watching.",
+      "image": "https://cdn.mos.cms.futurecdn.net/seWEN5q7SWJFtsc7HxERyF-2000-80.jpg",
+      "category": "耳機",
+      "articleType": "其他"
+    },
+    {
+      "source": "Tom's Guide",
+      "title": "Nothing's new milk carton Bluetooth speaker has impressive style and connectivity, but one thing left a slightly sour taste in my mouth",
+      "url": "https://www.tomsguide.com/audio/bluetooth-speakers/cmf-speaker-s-review",
+      "publishedAt": "2026-12-31T11:30:00.000Z",
+      "author": "",
+      "description": "The CMF Speaker S certainly has the looks, but rivals offer a more complete package for similar money.",
+      "image": "https://cdn.mos.cms.futurecdn.net/PAx4UQHgvtbFyqTmxiTHxE-1920-80.jpg",
+      "category": "喇叭",
+      "articleType": "評測"
+    },
+    {
+      "source": "TechRadar",
+      "title": "Live in the US and own Galaxy Buds 3 Pro or 4 Pro? You can now get useful hearing features on the buds",
+      "url": "https://www.techradar.com/audio/earbuds-airpods/a-long-awaited-new-feature-has-come-to-certain-samsung-galaxy-buds-and-it-may-pay-off-massively-if-you-use-your-earbuds-frequently",
+      "publishedAt": "2026-12-31T11:20:12.000Z",
+      "author": "Tom Bedford",
+      "description": "Samsung is rolling out several hearing-related features to earbuds for certain owners, and owners should check them out.",
+      "image": "https://cdn.mos.cms.futurecdn.net/LFayNXBwowzrVYtsSAiqwF-1600-80.jpg",
+      "category": "耳機",
+      "articleType": "其他"
+    },
+    {
+      "source": "What Hi-Fi?",
+      "title": "Winners and losers of 2026: which audio and home cinema companies and products made Santa's naughty list this year?",
+      "url": "https://www.whathifi.com/hi-fi/winners-and-losers-of-2026-which-audio-and-home-cinema-companies-and-products-made-santas-naughty-list-this-year",
+      "publishedAt": "2026-12-31T09:00:00.000Z",
+      "author": "Joe Svetlik",
+      "description": "Who had a great year, and who an annus horribilis?",
+      "image": "https://cdn.mos.cms.futurecdn.net/SBQzRGUsYWdZg6gUJmPsDn-1248-80.jpg",
+      "category": "其他音訊",
+      "articleType": "其他"
+    },
+    {
+      "source": "What Hi-Fi?",
+      "title": "Hi-fi engineers discuss whether a CD comeback is on the cards to match the vinyl revival",
+      "url": "https://www.whathifi.com/hi-fi/cds-offer-a-lot-of-the-same-physical-connection-combined-with-the-clarity-and-precision-offered-by-digital-audio-hi-fi-engineers-discuss-whether-a-cd-comeback-is-on-the-cards-to-match-the-vinyl-revival",
+      "publishedAt": "2026-12-31T07:00:00.000Z",
+      "author": "Andy Madden",
+      "description": "Is it time to start snapping up cheap CDs?",
+      "image": "https://cdn.mos.cms.futurecdn.net/6i47zrAFnVpUUouXtvE3LQ-1920-80.jpg",
+      "category": "黑膠／唱盤",
+      "articleType": "其他"
+    },
+    {
+      "source": "Tom's Guide",
+      "title": "I almost forgot Sony released the $649 1000X The Collexion headphones in 2026 — here's why they flopped against the $459 WH-1000XM6 and Bowers & Wilkins",
+      "url": "https://www.tomsguide.com/audio/over-ear-headphones/sony-released-premium-headphones-this-year-and-everyone-forgot-about-them-what-happened",
+      "publishedAt": "2026-12-31T06:00:00.000Z",
+      "author": "Erin Bashford",
+      "description": "Sony released \"premium\" over-ear headphones earlier in the year, but no one seemed to notice. What went wrong?",
+      "image": "https://cdn.mos.cms.futurecdn.net/CCPLm5v3Tzxf6kGZgkQWRg-2000-80.jpg",
+      "category": "耳機",
+      "articleType": "新聞"
+    },
     {
       "source": "SoundGuys",
       "title": "The best soundbars I'd recommend buying in 2027",
@@ -2572,7 +2682,7 @@
       "url": "https://www.bgr.com/2339327/pros-cons-earbuds-for-workouts/",
       "publishedAt": "2026-12-11T18:17:00.000Z",
       "author": "Ian Garland",
-      "description": "Earbuds are some of the most common audio devices you'll see at the gym, but are they really the ideal solution for listening to music while you workout?",
+      "description": "Earbuds are some of the most common audio devices you'll see at the gym, but are they really the ideal solution for listening to music while you work out?",
       "image": "https://www.bgr.com/img/gallery/the-pros-and-cons-of-using-earbuds-for-your-workouts/l-intro-1796745183.jpg",
       "category": "耳機",
       "articleType": "其他"
@@ -3338,17 +3448,6 @@
     },
     {
       "source": "TechRadar",
-      "title": "Nothing unveils the Nothing Ear (Note), AI audio hardware that’s all business",
-      "url": "https://www.techradar.com/ai-platforms-assistants/nothing-unveils-nothing-ear-note",
-      "publishedAt": "2026-12-08T16:00:00.000Z",
-      "author": "Lance Ulanoff",
-      "description": "The Nothing Ear (Note) are high-powered Bluetooth earbuds that are also an AI audio-recording and transcription device, made for the prosumer business market.",
-      "image": "https://cdn.mos.cms.futurecdn.net/fUz3mWmqCDoThdhT3JFtii-1920-80.jpg",
-      "category": "耳機",
-      "articleType": "新聞"
-    },
-    {
-      "source": "TechRadar",
       "title": "Linn 343 Exakt Integrated active speaker system review: stunningly complete and convincing floorstanders",
       "url": "https://www.techradar.com/audio/speakers/linn-exact-integrated-active-speaker-review",
       "publishedAt": "2026-12-08T16:00:00.000Z",
@@ -3357,6 +3456,17 @@
       "image": "https://cdn.mos.cms.futurecdn.net/ucnuZyjYZAe2dDna4Msmqd-2560-80.jpg",
       "category": "喇叭",
       "articleType": "評測"
+    },
+    {
+      "source": "TechRadar",
+      "title": "Nothing unveils the Nothing Ear (Note), AI audio hardware that’s all business",
+      "url": "https://www.techradar.com/ai-platforms-assistants/nothing-unveils-nothing-ear-note",
+      "publishedAt": "2026-12-08T16:00:00.000Z",
+      "author": "Lance Ulanoff",
+      "description": "The Nothing Ear (Note) are high-powered Bluetooth earbuds that are also an AI audio-recording and transcription device, made for the prosumer business market.",
+      "image": "https://cdn.mos.cms.futurecdn.net/fUz3mWmqCDoThdhT3JFtii-1920-80.jpg",
+      "category": "耳機",
+      "articleType": "新聞"
     },
     {
       "source": "SoundGuys",
@@ -4479,204 +4589,6 @@
       "image": "https://www.soundguys.com/wp-content/uploads/2026/11/3-AirPods-Pro-3-alternatives-2-scaled.jpeg",
       "category": "耳機",
       "articleType": "新聞"
-    },
-    {
-      "source": "Tom's Guide",
-      "title": "Samsung Galaxy S27 Ultra shown off on video — and it looks a lot like the iPhone 18 Pro Max",
-      "url": "https://www.tomsguide.com/audio/airpods/samsung-galaxy-s27-ultra-shown-off-on-video-and-it-looks-a-heck-of-a-lot-like-the-iphone-18-pro-max",
-      "publishedAt": "2026-12-01T21:17:46.000Z",
-      "author": "Scott Younker",
-      "description": "A familiar looking camera plateau",
-      "image": "https://cdn.mos.cms.futurecdn.net/EBnDDuQNvd8WUkBSjwUnSe-2000-80.jpg",
-      "category": "耳機",
-      "articleType": "其他"
-    },
-    {
-      "source": "SoundGuys",
-      "title": "Apple's new (RED) line was a great chance to give AirPods some color",
-      "url": "https://www.soundguys.com/apples-new-red-line-was-a-great-chance-to-give-airpods-some-color-167155/",
-      "publishedAt": "2026-12-01T20:23:42.000Z",
-      "author": "Adam Birney",
-      "description": "Apple's (RED) AirPods Pro 3 are still white earbuds with a red strap. Here's why the (RED) line was a great chance to give AirPods some color.",
-      "image": "https://www.soundguys.com/wp-content/uploads/2026/12/Apple-RED-product-lineup-scaled.jpg",
-      "category": "耳機",
-      "articleType": "其他"
-    },
-    {
-      "source": "BGR",
-      "title": "Samsung Galaxy Buds On Review: Open Earbuds For Galaxy Owners - BGR",
-      "url": "https://www.bgr.com/2332472/samsung-galaxy-buds-on-review/",
-      "publishedAt": "2026-12-01T17:52:08.000Z",
-      "author": "Christian de Looper",
-      "description": "Samsung's Galaxy Buds On provide great battery life and decent sound for open earbuds, but they're a tough sell if you aren't committed to Samsung's ecosystem.",
-      "image": "https://www.bgr.com/img/gallery/samsung-galaxy-buds-on-review-open-earbuds-for-galaxy-owners/l-intro-1796147315.jpg",
-      "category": "耳機",
-      "articleType": "評測"
-    },
-    {
-      "source": "SoundGuys",
-      "title": "Save $30 on the Nothing Ear (3a), Nothing's 45dB ANC earbuds",
-      "url": "https://www.soundguys.com/nothing-ear-3a-amazon-deal-167139/",
-      "publishedAt": "2026-12-01T16:51:42.000Z",
-      "author": "Matt Horne",
-      "description": "The Nothing Ear (3a) noise canceling earbuds are down to $69 on Amazon, the same low price they've held since mid-November.",
-      "image": "https://www.soundguys.com/wp-content/uploads/2026/07/nothing-ear-3a-case-buds.jpg",
-      "category": "耳機",
-      "articleType": "其他"
-    },
-    {
-      "source": "SoundGuys",
-      "title": "Binge-watch in peace: Sonos Ace are 34% off",
-      "url": "https://www.soundguys.com/sonos-ace-deal-2-167138/",
-      "publishedAt": "2026-12-01T16:30:33.000Z",
-      "author": "Matt Horne",
-      "description": "The black Sonos Ace noise canceling headphones are $229 on Amazon, with spatial audio, TV Audio Swap, and up to 30 hours of battery.",
-      "image": "https://www.soundguys.com/wp-content/uploads/2024/05/DSC00016-scaled.jpg",
-      "category": "耳機",
-      "articleType": "其他"
-    },
-    {
-      "source": "SoundGuys",
-      "title": "Heading home for the holidays? The Sony WH-1000XM6 are $119 off",
-      "url": "https://www.soundguys.com/sony-wh-1000xm6-amazon-deal-167137/",
-      "publishedAt": "2026-12-01T16:21:22.000Z",
-      "author": "Matt Horne",
-      "description": "Sony's WH-1000XM6 noise canceling headphones are 26% off on Amazon, with up to 30 hours of battery and a foldable, travel-friendly design.",
-      "image": "https://www.soundguys.com/wp-content/uploads/2025/05/sony-wh-1000xm6-case-side.jpg",
-      "category": "耳機",
-      "articleType": "其他"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "Exposure's CD player pledges a \"detailed, natural sound\" that will \"bring your CDs back to life\"",
-      "url": "https://www.whathifi.com/hi-fi/cd-players/exposures-cd-player-pledges-a-detailed-natural-sound-that-will-bring-your-cds-back-to-life",
-      "publishedAt": "2026-12-01T16:12:13.000Z",
-      "author": "Harry McKerrell",
-      "description": "The Exposure CDAC clocks in at £4700",
-      "image": "https://cdn.mos.cms.futurecdn.net/tTgAGxg7mwHHS5Zc4XyeCR-1602-80.jpg",
-      "category": "DAC／擴大機",
-      "articleType": "其他"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "Panasonic announces new noise-cancelling over-ear headphones and clip-on wireless earbuds",
-      "url": "https://www.whathifi.com/headphones/wireless-headphones/panasonic-expands-its-audio-lineup-with-new-noise-cancelling-over-ear-headphones-and-clip-on-wireless-earbuds",
-      "publishedAt": "2026-12-01T15:18:27.000Z",
-      "author": "Ioan Hazell",
-      "description": "The new HJ800 headphones boast a 100-hour battery life",
-      "image": "https://cdn.mos.cms.futurecdn.net/2rACUjxuXzhzRNY7AV4bbA-2560-80.jpg",
-      "category": "耳機",
-      "articleType": "新聞"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "Grado’s latest open-back headphones aim to “bring listeners closer to the music they love”",
-      "url": "https://www.whathifi.com/headphones/wired-headphones/grados-latest-open-back-headphones-aim-to-bring-listeners-closer-to-the-music-they-love",
-      "publishedAt": "2026-12-01T14:00:00.000Z",
-      "author": "Ioan Hazell",
-      "description": "The Signature S350 will be available from mid-December",
-      "image": "https://cdn.mos.cms.futurecdn.net/fMTtzrqBtzbxKGB3pbxGjD-2000-80.jpg",
-      "category": "耳機",
-      "articleType": "其他"
-    },
-    {
-      "source": "TechRadar",
-      "title": "Apple's hotly anticipated PRODUCT (RED) AirPods Max 2 are silver, and that's a shame",
-      "url": "https://www.techradar.com/audio/earbuds-airpods/apple-has-finally-unveiled-its-hotly-anticipated-product-red-airpods-max-2-headphones-and-sadly-theyre-not-actually-red",
-      "publishedAt": "2026-12-01T13:33:12.000Z",
-      "author": "Tom Bedford",
-      "description": "Apple has continued its partnership with PRODUCT (RED), but the AirPods Max 2 version feels a little half-hearted",
-      "image": "https://cdn.mos.cms.futurecdn.net/uQdiV7KKaPMvLNY6PDSs8Y-614-80.jpg",
-      "category": "耳機",
-      "articleType": "新聞"
-    },
-    {
-      "source": "TechRadar",
-      "title": "Casio has launched two new animal-themed watches, complete with Bluetooth skills, long-lasting batteries, and colorful finishes",
-      "url": "https://www.techradar.com/health-fitness/smartwatches/casios-new-solar-g-shock-watches-come-with-backlight-animations-and-bluetooth-to-help-you-find-your-phone",
-      "publishedAt": "2026-12-01T13:11:20.000Z",
-      "author": "James Rogerson",
-      "description": "Casio's new G-Shock watches take inspiration from Galápagos wildlife, and come with smart Bluetooth features.",
-      "image": "https://cdn.mos.cms.futurecdn.net/f6A4upyxmUxecVbYnoksBX-1074-80.jpg",
-      "category": "其他音訊",
-      "articleType": "新聞"
-    },
-    {
-      "source": "TechRadar",
-      "title": "Cyber Monday AirPods deals still live now: AirPods 5 still discounted, plus a lowest-seen price on AirPods Max 2 and more",
-      "url": "https://www.techradar.com/audio/earbuds-airpods/airpods-cyber-tuesday-2026-dec-1",
-      "publishedAt": "2026-12-01T13:03:31.000Z",
-      "author": "Becky Scarrott",
-      "description": "Behold! The deals still live the day after Cyber Monday — it's not too late!",
-      "image": "https://cdn.mos.cms.futurecdn.net/bRqxGNdTVBJchDTuaFCWX7-1920-80.jpg",
-      "category": "耳機",
-      "articleType": "其他"
-    },
-    {
-      "source": "TechRadar",
-      "title": "Apple Music Replay 2026 has landed, and if you genuinely want to know what you were streaming in 2017, you'll love it — I'm just not so sure",
-      "url": "https://www.techradar.com/audio/apple-music/apple-music-replay-2026s-new-all-time-offering-is-the-2017-time-capsule-i-didnt-need-why-does-apple-think-were-obsessed-with-the-first-ever-track-we-streamed",
-      "publishedAt": "2026-12-01T12:18:49.000Z",
-      "author": "Becky Scarrott",
-      "description": "I've actually been an Apple Music subscriber since 2015, so I'm not sure where those two years went…",
-      "image": "https://cdn.mos.cms.futurecdn.net/nCxENXTruwjUcXMcmatwhK-2000-80.jpg",
-      "category": "串流播放器",
-      "articleType": "其他"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "This incredible half-price Cyber Monday headphone deal is still live – five-star headphones with over £150 off",
-      "url": "https://www.whathifi.com/headphones/wireless-headphones/sennheiser-momentum-4-half-price-deal",
-      "publishedAt": "2026-12-01T11:22:35.000Z",
-      "author": "Daniel Furn",
-      "description": "Get 60 hours of battery life thanks to one of Cyber Monday's best deals",
-      "image": "https://cdn.mos.cms.futurecdn.net/cw2NC6hQC4BEt6xZWvxXGW-1000-80.jpg",
-      "category": "耳機",
-      "articleType": "其他"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "I’ve been testing Beats’ fun, modular 360 wireless headphones – but does their sound quality impress as much as the stylish design?",
-      "url": "https://www.whathifi.com/headphones/wireless-headphones/beats-360",
-      "publishedAt": "2026-12-01T11:07:01.000Z",
-      "author": "",
-      "description": "Modular design, muscular bass",
-      "image": "https://cdn.mos.cms.futurecdn.net/zEPhtXv9P3qPHPYnzhGXVk-1920-80.jpg",
-      "category": "耳機",
-      "articleType": "其他"
-    },
-    {
-      "source": "Tom's Guide",
-      "title": "Apple launches new (RED) products for the first time in 3 years, including AirPods Max 2, HomePod mini 2 and Apple Watch Series 12",
-      "url": "https://www.tomsguide.com/audio/airpods/apple-launches-new-red-products-for-the-first-time-in-3-years-including-airpods-max-2-homepod-mini-2-and-apple-watch-series-12",
-      "publishedAt": "2026-12-01T10:38:55.000Z",
-      "author": "Jeff Parsons",
-      "description": "Proceeds from sales will go towards fighting AIDS",
-      "image": "https://cdn.mos.cms.futurecdn.net/PRjFreRR75frMQJ8hFiBA7-2560-80.jpg",
-      "category": "耳機",
-      "articleType": "新聞"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "Rega's moving magnet phono stage promises a \"detailed, accurate and natural musical performance\" for your vinyl",
-      "url": "https://www.whathifi.com/hi-fi/phono-preamps/regas-new-phono-stage-is-built-to-bring-out-the-best-from-the-brands-established-range-of-moving-magnet-cartridges",
-      "publishedAt": "2026-12-01T10:36:21.000Z",
-      "author": "Harry McKerrell",
-      "description": "The Aos MM acts as a counterpart to the Aos MC",
-      "image": "https://cdn.mos.cms.futurecdn.net/z2ipiBFx7vCE7Hc6cLEhf6-1800-80.jpg",
-      "category": "黑膠／唱盤",
-      "articleType": "其他"
-    },
-    {
-      "source": "The Verge",
-      "title": "Ikea’s new Bluetooth speaker looks like a curvy sculpture wrapped in shiny chrome",
-      "url": "https://www.theverge.com/tech/1046778/ikea-kulturell-bluetooth-speaker-billy-kallax-shelf",
-      "publishedAt": "2026-12-01T10:00:00.000Z",
-      "author": "Andrew Liszewski",
-      "description": "The Kulturell fits inside the storage cubes of Ikea’s Kallax bookshelf.",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/ikea2.jpg?quality=90&strip=all&crop=0%2C10.740836125969%2C100%2C78.518327748063&w=1200",
-      "category": "喇叭",
-      "articleType": "其他"
     }
   ]
 }
