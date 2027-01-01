@@ -1,8 +1,85 @@
 {
-  "generatedAt": "2027-01-01T03:37:37.786Z",
+  "generatedAt": "2027-01-01T23:15:16.043Z",
   "days": 30,
-  "count": 417,
+  "count": 402,
   "articles": [
+    {
+      "source": "What Hi-Fi?",
+      "title": "How to watch The Traitors series 5 for *FREE* online from anywhere",
+      "url": "https://www.whathifi.com/streaming-entertainment/how-to-watch/how-to-watch-the-traitors-series-5-free",
+      "publishedAt": "2027-01-01T17:12:27.000Z",
+      "author": "Krishi Chowdhary",
+      "description": "Claudia Winkleman promises a different game as The Traitors returns for series 5",
+      "image": "https://cdn.mos.cms.futurecdn.net/ZYWtP8iLy4nfSuWjTVsn8F-1376-80.jpg",
+      "category": "串流播放器",
+      "articleType": "其他"
+    },
+    {
+      "source": "Tom's Guide",
+      "title": "New brainwave-adaptive earbuds that improve sleep to launch at CES 2027",
+      "url": "https://www.tomsguide.com/wellness/sleep-tech/ces-2027-synavelle-to-launch-new-earbuds-that-adapt-to-your-brainwaves-and-improve-sleep",
+      "publishedAt": "2027-01-01T15:52:13.000Z",
+      "author": "Lauren Jeffries",
+      "description": "Earbuds that adapt to your brainwaves to keep you in deeper sleep to launch at this year's CES event",
+      "image": "https://cdn.mos.cms.futurecdn.net/5UQfmKihdRpjSqqPMRHnsB-1920-80.png",
+      "category": "耳機",
+      "articleType": "新聞"
+    },
+    {
+      "source": "BGR",
+      "title": "Bluetooth Vs. USB-C iPad Keyboards: Here's Which One To Pick - BGR",
+      "url": "https://www.bgr.com/2359087/ipad-bluetooth-vs-usb-c-keyboard/",
+      "publishedAt": "2027-01-01T13:47:00.000Z",
+      "author": "Trevor Mogg",
+      "description": "Choosing between Bluetooth and USB-C for your iPad keyboard comes down to your needs. Bluetooth is more flexible, while USB-C tends to provide more stability.",
+      "image": "https://www.bgr.com/img/gallery/bluetooth-vs-usb-c-ipad-keyboards-heres-which-one-to-pick/l-intro-1798565393.jpg",
+      "category": "其他音訊",
+      "articleType": "其他"
+    },
+    {
+      "source": "What Hi-Fi?",
+      "title": "How to watch World Darts Championship Quarter-Finals 2027: live stream for FREE",
+      "url": "https://www.whathifi.com/streaming-entertainment/how-to-watch/world-darts-championship-quarter-finals-2027",
+      "publishedAt": "2027-01-01T11:48:01.000Z",
+      "author": "Adam Marshall",
+      "description": "Littler's tilt at a third straight title continues as seven others try to stop him at Ally Pally",
+      "image": "https://cdn.mos.cms.futurecdn.net/hYqDtMQNcSGHyy2NwLRe66-1920-80.jpg",
+      "category": "串流播放器",
+      "articleType": "其他"
+    },
+    {
+      "source": "TechRadar",
+      "title": "After 16 years, I finally ditched Spotify for Qobuz to escape AI music",
+      "url": "https://www.techradar.com/audio/spotify/i-finally-ditched-spotify-for-qobuz-after-16-years-because-i-hate-ai-music",
+      "publishedAt": "2027-01-01T11:00:00.000Z",
+      "author": "Sophie Charara",
+      "description": "It took me months to finally leave Spotify — but when I ported my precious playlists to Qobuz, I got excellent audio quality and human curation.",
+      "image": "https://cdn.mos.cms.futurecdn.net/ocoSiwDoMvJygsbYcA4Pxc-1208-80.jpg",
+      "category": "其他音訊",
+      "articleType": "其他"
+    },
+    {
+      "source": "Tom's Guide",
+      "title": "Got vinyl for Christmas? Stop ruining your new records — how to set your turntable tracking force, clean the stylus and store sleeves",
+      "url": "https://www.tomsguide.com/audio/everything-you-need-to-know-about-taking-care-of-your-new-vinyl-records-and-turntable",
+      "publishedAt": "2027-01-01T10:30:00.000Z",
+      "author": "Ashley Thieme",
+      "description": "If you got new vinyl records for Christmas, looking after them can seem like a minefield, but these tips can help you take the best care of your music.",
+      "image": "https://cdn.mos.cms.futurecdn.net/HQsUcg8gvG5z94pG9WRPyd-1920-80.jpg",
+      "category": "黑膠／唱盤",
+      "articleType": "其他"
+    },
+    {
+      "source": "Tom's Guide",
+      "title": "Samsung's humanoid robot, an electric BMW M3 and earbuds with cameras — I scoured hundreds of CES 2027 pitches, and these 7 tech trends will steal the show",
+      "url": "https://www.tomsguide.com/tech-events/ces-2027-7-biggest-tech-trends-to-watch-including-samsungs-humanoid-robot-agentic-ai-tvs-camera-earbuds-and-the-electric-bmw-m3",
+      "publishedAt": "2027-01-01T06:15:00.000Z",
+      "author": "Mark Spoonauer",
+      "description": "Expect fewer gimmick gadgets and more purpose-built AI, next-gen smart glasses, and the biggest humanoid robot leap yet.",
+      "image": "https://cdn.mos.cms.futurecdn.net/QVsg5DyYow8Q4fcASv6kZJ-2560-80.png",
+      "category": "耳機",
+      "articleType": "其他"
+    },
     {
       "source": "TechRadar",
       "title": "How to add music, voiceover and sound effects to one video in under 10 minutes with Adobe Firefly",
@@ -4347,248 +4424,6 @@
       "image": "https://www.bgr.com/img/gallery/do-this-if-you-think-your-earbuds-are-getting-a-little-too-old/l-intro-1796075972.jpg",
       "category": "耳機",
       "articleType": "其他"
-    },
-    {
-      "source": "SoundGuys",
-      "title": "This TOZO HT3 deal gets you noise canceling headphones under $35",
-      "url": "https://www.soundguys.com/tozo-ht3-deal-167224/",
-      "publishedAt": "2026-12-02T19:17:40.000Z",
-      "author": "Matt Horne",
-      "description": "The TOZO HT3 noise canceling headphones are $16 off on Amazon, bringing adaptive ANC and a 90-hour battery down to $33.96.",
-      "image": "https://www.soundguys.com/wp-content/uploads/2026/12/TOZO-HT3-Featured-1.jpg",
-      "category": "耳機",
-      "articleType": "其他"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "From MiniDisc to vinyl to CD – What Hi-Fi? readers argue the case for their favourite physical music format",
-      "url": "https://www.whathifi.com/hi-fi/while-cds-are-great-if-im-going-to-actually-break-out-physical-media-it-is-records-what-hi-fi-readers-argue-the-case-for-their-favourite-physical-music-format",
-      "publishedAt": "2026-12-02T17:04:52.000Z",
-      "author": "Kashfia Kabir",
-      "description": "There was plenty of nostalgia and affection for formats of yesteryear, too",
-      "image": "https://cdn.mos.cms.futurecdn.net/fR4XkTknm5bSPkBHfrjWnJ-1920-80.png",
-      "category": "黑膠／唱盤",
-      "articleType": "其他"
-    },
-    {
-      "source": "SoundGuys",
-      "title": "Baseus BC2s LDAC clip-on earbuds match their lowest price at $37.99",
-      "url": "https://www.soundguys.com/baseus-bc2s-deal-167211/",
-      "publishedAt": "2026-12-02T16:18:43.000Z",
-      "author": "Matt Horne",
-      "description": "Save $22 on the Baseus BC2s clip-on earbuds on Amazon. They weigh 4.8g, support LDAC, and last up to 40 hours with the case.",
-      "image": "https://www.soundguys.com/wp-content/uploads/2026/12/Baseus-BC2s-Clip-On-Earbuds-Featured-2.jpg",
-      "category": "耳機",
-      "articleType": "其他"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "3 new vinyl movie soundtracks I can’t wait to spin at home this month",
-      "url": "https://www.whathifi.com/hi-fi/vinyl/3-new-vinyl-movie-soundtracks-i-cant-wait-to-spin-at-home-this-month",
-      "publishedAt": "2026-12-02T15:48:32.000Z",
-      "author": "Robyn Quick",
-      "description": "From sci-fi to stop-motion",
-      "image": "https://cdn.mos.cms.futurecdn.net/PpRS5i3xM9eQLqhx7aKhUW-946-80.jpg",
-      "category": "黑膠／唱盤",
-      "articleType": "其他"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "Is it a question mark? Is it a worm mid-wriggle? No, it's IKEA's latest Bluetooth speaker!",
-      "url": "https://www.whathifi.com/speakers/wireless-speakers/is-it-a-question-mark-is-it-a-worm-mid-wriggle-no-its-ikeas-latest-budget-bluetooth-speaker",
-      "publishedAt": "2026-12-02T15:46:20.000Z",
-      "author": "Harry McKerrell",
-      "description": "IKEA lifts the lid on the distinctive Kulturell speaker",
-      "image": "https://cdn.mos.cms.futurecdn.net/yHEJWc6MFMgEXTgRcJ5i3c-1080-80.jpg",
-      "category": "喇叭",
-      "articleType": "其他"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "10 of the best The Rolling Stones songs to test your hi-fi system",
-      "url": "https://www.whathifi.com/streaming-entertainment/10-of-the-best-the-rolling-stones-songs-to-test-your-hi-fi-system",
-      "publishedAt": "2026-12-02T15:43:28.000Z",
-      "author": "Ioan Hazell",
-      "description": "Wild horses couldn't drag us away from these tracks",
-      "image": "https://cdn.mos.cms.futurecdn.net/NvJ79Ydix2EAd8q6EWEuxb-973-80.jpg",
-      "category": "串流播放器",
-      "articleType": "其他"
-    },
-    {
-      "source": "SoundGuys",
-      "title": "JBL Charge 6 falls to $139.95 with 30% off on Amazon",
-      "url": "https://www.soundguys.com/jbl-charge-6-speaker-deal-3-167206/",
-      "publishedAt": "2026-12-02T15:37:01.000Z",
-      "author": "Matt Horne",
-      "description": "JBL's Charge 6 is $60 off on Amazon. It's IP68 rated, plays for up to 28 hours, and doubles as a power bank for your phone.",
-      "image": "https://www.soundguys.com/wp-content/uploads/2025/02/Charge-6-17-scaled.jpeg",
-      "category": "喇叭",
-      "articleType": "其他"
-    },
-    {
-      "source": "Tom's Guide",
-      "title": "Spotify Wrapped 2026 introduces Audio Twin, Listening Place, Sound Status and Time Machine — here’s what they mean",
-      "url": "https://www.tomsguide.com/entertainment/music-streaming/spotify-wrapped-2026-features-explained",
-      "publishedAt": "2026-12-02T14:56:37.000Z",
-      "author": "Nikita Achanta",
-      "description": "Are you in a committed relationship with your music? And what environment suits your taste the most?",
-      "image": "https://cdn.mos.cms.futurecdn.net/MV5Q3T2RbYJ8QWEsaijBoZ-2000-80.jpg",
-      "category": "串流播放器",
-      "articleType": "其他"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "Hi-fi beginner? These Elac speakers are some of the cheapest standmounters we recommend – and won five Awards in a row",
-      "url": "https://www.whathifi.com/speakers/hi-fi-speakers/elac-debut-b52-deal-december-2026",
-      "publishedAt": "2026-12-02T14:25:38.000Z",
-      "author": "Daniel Furn",
-      "description": "Superb starter hi-fi speakers, still at their Cyber Monday price",
-      "image": "https://cdn.mos.cms.futurecdn.net/TzbQsDg9bgcYEWUxvXstDe-1920-80.jpg",
-      "category": "喇叭",
-      "articleType": "新聞"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "The physical media resurgence continues! Blu-rays are returning to this major retailer two years after it stopped selling them",
-      "url": "https://www.whathifi.com/tv-home-cinema/blu-ray-players/the-physical-media-resurgence-continues-blu-rays-are-returning-to-this-major-retailer-two-years-after-it-stopped-selling-them",
-      "publishedAt": "2026-12-02T14:04:56.000Z",
-      "author": "Joe Svetlik",
-      "description": "You'll find them in \"most\" of its stores",
-      "image": "https://cdn.mos.cms.futurecdn.net/SFbpsXuq2qYsjhjpJCgoV8-2165-80.jpg",
-      "category": "其他音訊",
-      "articleType": "其他"
-    },
-    {
-      "source": "Tom's Guide",
-      "title": "I just got my Spotify Wrapped 2026 — here’s what I predicted vs. what showed up, and the stats I’m most shocked by",
-      "url": "https://www.tomsguide.com/entertainment/music-streaming/spotify-wrapped-2026-what-i-predicted-and-what-i-got",
-      "publishedAt": "2026-12-02T13:21:35.000Z",
-      "author": "Nikita Achanta",
-      "description": "Another year of surprises",
-      "image": "https://cdn.mos.cms.futurecdn.net/JqsWvxvpkqAaohmWXdNYzm-2000-80.jpg",
-      "category": "串流播放器",
-      "articleType": "其他"
-    },
-    {
-      "source": "Tom's Guide",
-      "title": "Spotify Wrapped 2026 not showing up? Try this quick fix right now",
-      "url": "https://www.tomsguide.com/entertainment/music-streaming/spotify-wrapped-2026-not-showing-up-try-this-quick-fix-right-now",
-      "publishedAt": "2026-12-02T13:09:42.000Z",
-      "author": "Erin Bashford",
-      "description": "How to see your Spotify Wrapped in 1... 2...",
-      "image": "https://cdn.mos.cms.futurecdn.net/DHXPkjue8EjHPH44eybr5X-2000-80.jpg",
-      "category": "串流播放器",
-      "articleType": "其他"
-    },
-    {
-      "source": "TechRadar",
-      "title": "Can't find your Spotify Wrapped 2026? These tried-and-tested fixes to help it to show up",
-      "url": "https://www.techradar.com/audio/spotify/spotify-wrapped-2026-not-working-try-these-3-fixes-to-help-it-show-up",
-      "publishedAt": "2026-12-02T13:00:00.000Z",
-      "author": "Mark Wilson",
-      "description": "Spotify Wrapped 2026 is rolling out now, but what if you can't see your recap? Try these potential fixes to help you join the party.",
-      "image": "https://cdn.mos.cms.futurecdn.net/z8roqBoyBfedvkhv4ZryzT-2000-80.jpg",
-      "category": "其他音訊",
-      "articleType": "評測"
-    },
-    {
-      "source": "TechRadar",
-      "title": "My 5 favorite Spotify Wrapped 2026 features in this year's recap — from Time Machine to Sound Status",
-      "url": "https://www.techradar.com/audio/spotify/spotify-wrapped-2026-is-live-heres-how-to-find-it-and-my-5-favorite-new-features",
-      "publishedAt": "2026-12-02T13:00:00.000Z",
-      "author": "David Nield",
-      "description": "Spotify users, you now have the opportunity to look back on the year that was, and remember what you listened to.",
-      "image": "https://cdn.mos.cms.futurecdn.net/TdCLwWkepvudMpMuAnF8Jj-2560-80.jpg",
-      "category": "其他音訊",
-      "articleType": "其他"
-    },
-    {
-      "source": "Tom's Guide",
-      "title": "Spotify Wrapped 2026 just dropped — here’s where to find yours",
-      "url": "https://www.tomsguide.com/entertainment/music-streaming/spotify-wrapped-2026-just-dropped-heres-where-to-find-yours-and-how-to-make-it-appear-if-its-missing",
-      "publishedAt": "2026-12-02T12:41:57.000Z",
-      "author": "Kaycee Hill",
-      "description": "Spotify Wrapped 2026 is officially here. Find out where to view your personalized listening stats right now, plus quick fixes if it is missing from your app.",
-      "image": "https://cdn.mos.cms.futurecdn.net/GWSDVNBnqyh77QHSc6zEMd-2000-80.jpg",
-      "category": "串流播放器",
-      "articleType": "其他"
-    },
-    {
-      "source": "TechRadar",
-      "title": "IKEA introduces its new Kulturell Bluetooth speaker that 'flows like a sound wave' and 'has something from the 1970s'",
-      "url": "https://www.techradar.com/audio/wireless-bluetooth-speakers/sound-wave-question-mark-or-fishing-hook-the-new-ikea-kulturell-bluetooth-speaker-comes-with-a-distinctive-shape-and-spotify-tap-support",
-      "publishedAt": "2026-12-02T11:36:26.000Z",
-      "author": "David Nield",
-      "description": "IKEA has a new Bluetooth speaker for your consideration, designed in partnership with Johanna Jelinek.",
-      "image": "https://cdn.mos.cms.futurecdn.net/jqpdxsh8Y8nSxdfpwV4fem-2000-80.jpg",
-      "category": "喇叭",
-      "articleType": "其他"
-    },
-    {
-      "source": "TechRadar",
-      "title": "How much would you pay for open-back, audiophile-grade headphones? Grado wants to make sure it's covered every price",
-      "url": "https://www.techradar.com/audio/headphones/our-favorite-open-back-headphone-maker-just-added-to-its-budget-line-well-depending-on-how-you-define-budget-with-a-rare-mid-range-set-of-on-ears",
-      "publishedAt": "2026-12-02T11:30:00.000Z",
-      "author": "Tom Bedford",
-      "description": "Meet the Grado Signature S350, sitting in the massive gap between the audiophile brand's budget pick and its mid-range option.",
-      "image": "https://cdn.mos.cms.futurecdn.net/cnzxBKF6USXtUZxYqCnCV8-1451-80.jpg",
-      "category": "耳機",
-      "articleType": "其他"
-    },
-    {
-      "source": "Tom's Guide",
-      "title": "When is Spotify Wrapped 2026? Everything we know and when to expect your results",
-      "url": "https://www.tomsguide.com/entertainment/music-streaming/when-is-spotify-wrapped-2026-everything-we-know-and-when-to-expect-your-results",
-      "publishedAt": "2026-12-02T11:11:25.000Z",
-      "author": "Jeff Parsons",
-      "description": "Get ready for your Spotify retrospective",
-      "image": "https://cdn.mos.cms.futurecdn.net/L4JXRRDrGg6AjcFQZcLv3V-2000-80.jpg",
-      "category": "串流播放器",
-      "articleType": "其他"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "Upgrading your separates? Growing your vinyl record and CD collections? We want to know what your 2027 hi-fi resolution is",
-      "url": "https://www.whathifi.com/hi-fi/upgrading-your-separates-growing-your-vinyl-and-cd-collections-whats-your-2027-hi-fi-resolution",
-      "publishedAt": "2026-12-02T10:55:09.000Z",
-      "author": "Alastair Stevenson",
-      "description": "Our editor’s is to stop listening to Baby Metal during high-end demos…",
-      "image": "https://cdn.mos.cms.futurecdn.net/jcDr34VZ6ySvx2MWNLvF6K-1920-80.png",
-      "category": "黑膠／唱盤",
-      "articleType": "其他"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "Pro-Ject's colourful muaic systems are designed to take the hassle out of separates hi-fi",
-      "url": "https://www.whathifi.com/hi-fi/pro-jects-colourful-music-systems-are-designed-to-take-the-hassle-out-of-separates-hi-fi",
-      "publishedAt": "2026-12-02T10:47:16.000Z",
-      "author": "Harry McKerrell",
-      "description": "One traditional, one wireless",
-      "image": "https://cdn.mos.cms.futurecdn.net/fRzFADbaGAuA8Md9iPKjfF-2560-80.png",
-      "category": "其他音訊",
-      "articleType": "其他"
-    },
-    {
-      "source": "What Hi-Fi?",
-      "title": "I thought Cyber Monday was over - but these 9 hi-fi and home cinema deals are still live",
-      "url": "https://www.whathifi.com/headphones/cyber-monday-2026-deals-still-live",
-      "publishedAt": "2026-12-02T10:14:17.000Z",
-      "author": "Daniel Furn",
-      "description": "All the best expert-approved deals still live",
-      "image": "https://cdn.mos.cms.futurecdn.net/Jn4KRfgUzkBeewNvGTuqfc-2560-80.jpg",
-      "category": "耳機",
-      "articleType": "其他"
-    },
-    {
-      "source": "SoundGuys",
-      "title": "3 earbuds I'd buy instead of the AirPods Pro 3",
-      "url": "https://www.soundguys.com/airpods-pro-3-alternatives-167115/",
-      "publishedAt": "2026-12-02T10:00:19.000Z",
-      "author": "Dave Carr",
-      "description": "Here are three AirPods Pro 3 alternatives I'd buy instead, whether you're looking to save money or get more out of your new earbuds.",
-      "image": "https://www.soundguys.com/wp-content/uploads/2026/11/3-AirPods-Pro-3-alternatives-2-scaled.jpeg",
-      "category": "耳機",
-      "articleType": "新聞"
     }
   ]
 }
