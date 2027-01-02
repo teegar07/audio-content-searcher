@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2027-01-02T00:25:12.094Z",
+  "generatedAt": "2027-01-02T01:01:22.749Z",
   "days": 30,
-  "count": 400,
+  "count": 403,
   "articles": [
     {
       "source": "TechRadar",
@@ -202,6 +202,28 @@
       "articleType": "新聞"
     },
     {
+      "source": "SoundGuys",
+      "title": "The best soundbars I'd recommend buying in 2027",
+      "url": "https://www.soundguys.com/best-soundbars-6617/",
+      "publishedAt": "2026-12-30T20:32:44.000Z",
+      "author": "Dave Carr",
+      "description": "Looking for the best soundbar? Here are our top soundbar picks in 2026 for Dolby Atmos, deep bass, compact spaces, and more.",
+      "image": "https://www.soundguys.com/wp-content/uploads/2026/09/Sonos-Beam-Ultra-1-scaled.jpeg",
+      "category": "Soundbar",
+      "articleType": "其他"
+    },
+    {
+      "source": "SoundGuys",
+      "title": "The best USB-C to 3.5mm adapters in 2026: Top picks for iPhone and Android",
+      "url": "https://www.soundguys.com/best-usb-c-headphone-adapter-101302/",
+      "publishedAt": "2026-12-30T17:24:14.000Z",
+      "author": "Adam Birney",
+      "description": "The best USB-C to 3.5mm adapters for iPhone and Android, with picks for charging, hi-res audio, and tight budgets.",
+      "image": "https://www.soundguys.com/wp-content/uploads/2025/04/Meze-Alba-IEMs-with-dongle-and-case-SG-Wordpress.jpg",
+      "category": "耳機",
+      "articleType": "其他"
+    },
+    {
       "source": "TechRadar",
       "title": "Bose Noise Cancelling Wired Earbuds vs Sennheiser CX 80U: I put the top 2 cheap wired earbuds of 2026 head-to-head — and yes, I found a clear winner",
       "url": "https://www.techradar.com/audio/earbuds-airpods/bose-noise-cancelling-wired-earbuds-vs-sennheiser-cx-80u",
@@ -288,6 +310,17 @@
       "image": "https://cdn.mos.cms.futurecdn.net/vogpTJum2rFQv8UkNmKsoX-2560-80.jpg",
       "category": "其他音訊",
       "articleType": "其他"
+    },
+    {
+      "source": "SoundGuys",
+      "title": "I've tested sleep earbuds for years, and these are the best headphones for sleeping in 2026",
+      "url": "https://www.soundguys.com/best-headphones-for-sleeping-2-164435/",
+      "publishedAt": "2026-12-29T21:44:31.000Z",
+      "author": "Adam Birney",
+      "description": "The best earbuds and headphones for sleeping in 2026, from noise canceling sleep buds to soft headbands, picked for comfort and quiet.",
+      "image": "https://www.soundguys.com/wp-content/uploads/2026/01/anker-soundcore-sleep-a30-special-two-pairs-in-hand-scaled-e1767768228527.jpg",
+      "category": "耳機",
+      "articleType": "評測"
     },
     {
       "source": "TechRadar",
@@ -3503,17 +3536,6 @@
     },
     {
       "source": "TechRadar",
-      "title": "Linn 343 Exakt Integrated active speaker system review: stunningly complete and convincing floorstanders",
-      "url": "https://www.techradar.com/audio/speakers/linn-exact-integrated-active-speaker-review",
-      "publishedAt": "2026-12-08T16:00:00.000Z",
-      "author": "",
-      "description": "Linn has crammed all of its very many bespoke technologies into a remarkably compact pair of active loudspeakers with the aim of producing a system worthy of the description ‘reference’...",
-      "image": "https://cdn.mos.cms.futurecdn.net/ucnuZyjYZAe2dDna4Msmqd-2560-80.jpg",
-      "category": "喇叭",
-      "articleType": "評測"
-    },
-    {
-      "source": "TechRadar",
       "title": "Nothing unveils the Nothing Ear (Note), AI audio hardware that’s all business",
       "url": "https://www.techradar.com/ai-platforms-assistants/nothing-unveils-nothing-ear-note",
       "publishedAt": "2026-12-08T16:00:00.000Z",
@@ -3522,6 +3544,17 @@
       "image": "https://cdn.mos.cms.futurecdn.net/fUz3mWmqCDoThdhT3JFtii-1920-80.jpg",
       "category": "耳機",
       "articleType": "新聞"
+    },
+    {
+      "source": "TechRadar",
+      "title": "Linn 343 Exakt Integrated active speaker system review: stunningly complete and convincing floorstanders",
+      "url": "https://www.techradar.com/audio/speakers/linn-exact-integrated-active-speaker-review",
+      "publishedAt": "2026-12-08T16:00:00.000Z",
+      "author": "",
+      "description": "Linn has crammed all of its very many bespoke technologies into a remarkably compact pair of active loudspeakers with the aim of producing a system worthy of the description ‘reference’...",
+      "image": "https://cdn.mos.cms.futurecdn.net/ucnuZyjYZAe2dDna4Msmqd-2560-80.jpg",
+      "category": "喇叭",
+      "articleType": "評測"
     },
     {
       "source": "SoundGuys",
